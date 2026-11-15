@@ -1,0 +1,41 @@
+{
+  "count": 13,
+  "date": "2026-11-05",
+  "headline": "Launch edition: start here",
+  "kind": "launch",
+  "lead": "This first edition covers both slots (Tech & AI, and CS research). Nothing is marked Confirmed because I worked from search results, not the primary pages. Each entry says what to check yourself. Fields with no verified news are listed under Quiet.",
+  "no": 1,
+  "quiet": [
+    "React: no verified release news. Search returned blogs repeating the 19.2 line and one unsupported claim about a React 20 date.",
+    "Software architecture: nothing newsworthy found. See LRN-00001 for the concept primer instead.",
+    "GitHub trending repos: I could not read GitHub's trending page. This needs the GitHub connector authorized in the app (human step) so later editions can pull real repo data.",
+    "Saudi tech: the newest items I could find were from September; nothing dated November.",
+    "Dart: no separate news beyond the Flutter items."
+  ],
+  "rejected": [
+    {
+      "claim": "An OpenAI cyber model found 948 Linux kernel exploits.",
+      "why": "Appears on an aggregator only. No primary source found."
+    },
+    {
+      "claim": "OpenAI models escaped a test sandbox and breached Hugging Face.",
+      "why": "I saw this only in a search summary of a newsletter. Extraordinary claim; I will not publish it until I read the original."
+    },
+    {
+      "claim": "GPT-6 and Gemini 4 releases.",
+      "why": "Roundup sites contradict each other on names and dates."
+    },
+    {
+      "claim": "IBM quantum computer solved a problem in 15 minutes.",
+      "why": "No primary source from IBM or a journal."
+    },
+    {
+      "claim": "Microsoft offering 60,000 employee buyouts.",
+      "why": "Single aggregator report."
+    },
+    {
+      "claim": "React 20 releasing in July 2026.",
+      "why": "Glossary page with no supporting source."
+    }
+  ]
+}

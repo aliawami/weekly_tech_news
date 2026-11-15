@@ -1,0 +1,31 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-08",
+  "id": "LAI-00003",
+  "lang": "en",
+  "n": 3,
+  "order": 4,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "SCMP",
+      "url": "https://scmp.com/tech/big-tech/article/3373227/tencent-unveils-hy4-open-weight-ai-race-deepseek-zai-alibaba-heats"
+    },
+    {
+      "label": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/tencent-releases-hy4-preview-open-model-weights-0f4d878a"
+    },
+    {
+      "label": "Caixin",
+      "url": "https://caixinglobal.com/2026-08-28/tencent-unveils-larger-ai-model-in-bid-to-close-gap-with-rivals-102479258.html"
+    }
+  ],
+  "summary": "Tencent released Hy4 Preview weights on 28 Aug 2026, reportedly under Apache 2.0. It is a mixture-of-experts model with about 770B total and 49B active parameters and a 1M-token context. BF16 weights are about 1.8 TB. A final version and safety report are promised later. Some trackers wrongly date it 3-4 Nov. One source says 780B total.",
+  "tags": [
+    "Local AI",
+    "Open weights"
+  ],
+  "take": "Mixture-of-experts means the model has many 'experts' but uses only a few per token, so it runs faster than its size suggests, yet all the weights still have to be stored. 'Open weights' here means open for labs and clouds, not for your Mac. The practical part is cheap API access.",
+  "title": "Tencent Hy4 Preview: 770B open weights, but not for laptops",
+  "when": "28 Aug 2026"
+}

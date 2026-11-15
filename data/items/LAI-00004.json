@@ -1,0 +1,34 @@
+{
+  "confidence": "unverified",
+  "edition": "2026-11-08",
+  "human": "Authorize the GitHub connector in the app so I can read real release and star data. Until then repo stats are not covered.",
+  "id": "LAI-00004",
+  "lang": "en",
+  "n": 4,
+  "opportunity": "Benchmark your Mac with and without MLX and publish the numbers.",
+  "order": 7,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "Releasebot: Ollama",
+      "url": "https://releasebot.io/updates/ollama"
+    },
+    {
+      "label": "Classmethod: Ollama MLX deep dive",
+      "url": "https://dev.classmethod.jp/en/articles/apple-mlx-ollama-deep-dive/"
+    },
+    {
+      "label": "Ollama release history",
+      "url": "https://freedom.tech/project/ollama/"
+    }
+  ],
+  "summary": "Trackers say Ollama v0.40.0 made MLX default for supported models on Apple silicon, and release notes mention Liquid AI's LFM3 family and DFlash2 draft-model support. Pages disagree on the latest tag (v0.40.5, v0.40.12 or v0.40.14). I found no llama.cpp or MLX release directly. GitHub trending data was not available.",
+  "tags": [
+    "Local AI",
+    "Ollama",
+    "MLX"
+  ],
+  "take": "Speculative decoding means a small draft model guesses tokens and the big model checks them, which speeds generation. The concept matters more than the tag number. I would not quote a version until you run ollama --version.",
+  "title": "Ollama: MLX is now the default engine on Apple silicon, but version numbers conflict",
+  "when": "Oct-Nov 2026"
+}

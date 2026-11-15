@@ -1,0 +1,34 @@
+{
+  "count": 9,
+  "date": "2026-11-08",
+  "headline": "Xcode 27 changes how iOS apps launch",
+  "kind": "sunday",
+  "lead": "A short edition, since only three days passed since launch. Nothing is marked confirmed: I could not open primary pages this run, only search results. Items marked unverified say what to check.",
+  "no": 2,
+  "quiet": [
+    "Local AI repos: GitHub connector not authorized, so no trending or star data. Ali must authorize it in the app.",
+    "React: no verified news; search returned only 2025 items.",
+    "Architecture: nothing newsworthy found.",
+    "DevOps: KubeCon NA runs 9-12 Nov (listings disagree on the start day); no announcements exist yet, so next edition should cover them.",
+    "General tech and quantum: nothing verified beyond last edition.",
+    "Dart: no separate news."
+  ],
+  "rejected": [
+    {
+      "claim": "Tencent Hy4 released 3-4 Nov, GPT Image 2.6 Flare and DeepSeek V4 Flash 0731 released Nov 4-5 (model trackers).",
+      "why": "Reports show Hy4 Preview weights on 28 Aug and DeepSeek V4-Flash-0731 on 31 Jul, so these trackers misdate releases. Tracker pages are not primary sources."
+    },
+    {
+      "claim": "Flutter 3.50 and formal Material/Cupertino deprecation expected in November.",
+      "why": "Third-party blogs only; no official source seen."
+    },
+    {
+      "claim": "xAI/Humain 500 MW data center as new November news.",
+      "why": "Announced in Nov 2025; republished (included only as a correction, KSA-00003)."
+    },
+    {
+      "claim": "Saudi ranked third among G20 in AI adoption.",
+      "why": "Aggregator, no official source."
+    }
+  ]
+}

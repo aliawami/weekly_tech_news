@@ -1,0 +1,31 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-12",
+  "id": "AI-00008",
+  "lang": "en",
+  "n": 8,
+  "order": 2,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Google blog (not opened)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+    },
+    {
+      "label": "9to5Google",
+      "url": "https://9to5google.com/2026/10/28/gemini-4-carbon-announcement/"
+    },
+    {
+      "label": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/business/google-launches-gemini-4-carbon-ai-model-with-cybersecurity-focus-2"
+    }
+  ],
+  "summary": "Google announced Gemini 4 Carbon on 28 Oct, two weeks after Gemini 4 Argon. Access starts with cyber defenders, then expands through Google's Fairwind Program, with no confirmed date for the Gemini app or public developer platforms. Introductory API price is reported as $2 per million input and $10 per million output tokens. Google says it ranks first on the Artificial Analysis Intelligence Index with 59.",
+  "tags": [
+    "AI",
+    "Models"
+  ],
+  "take": "This is a late catch: it predates last edition and I missed it. Two labs now release their best model to security people first. That is a pattern: cyber capability is the dual-use worry, so staged access is the new launch style. Self-reported rankings are marketing until independent evals agree; one reviewer says Google's own table shows Carbon losing two rows.",
+  "title": "Google's Gemini 4 Carbon: strongest model, staged access, cyber defenders first",
+  "when": "28 Oct 2026"
+}

@@ -1,0 +1,32 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-12",
+  "id": "AI-00009",
+  "lang": "en",
+  "n": 9,
+  "opportunity": "If you build agents, design a planner/worker split now so you can swap the cheap worker model freely.",
+  "order": 3,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "The New Stack",
+      "url": "https://thenewstack.io/meta-muse-ember-launch/"
+    },
+    {
+      "label": "Vercel changelog",
+      "url": "https://vercel.com/changelog/muse-ember-now-available-on-ai-gateway"
+    },
+    {
+      "label": "Vals AI",
+      "url": "https://www.vals.ai/models/meta_muse-ember"
+    }
+  ],
+  "summary": "Meta Superintelligence Labs released Muse Ember on 9 Nov. It is Meta's lightest and cheapest Muse model, closed-weight, reachable via the Meta Model API, Muse Code and Vercel AI Gateway (id muse-ember-1.0). One aggregator lists a 1M-token context and $0.10 / $0.50 per million input/output tokens. Vals AI ranks it #13 of 36 on its index.",
+  "tags": [
+    "AI",
+    "Models"
+  ],
+  "take": "The pattern matters more than the model: a big model plans, a small cheap one does file reads, test runs and small fixes. That cuts agent cost a lot. Meta's comparisons come from its own materials; the independent ranking is middling. Prices come from an aggregator, so check before budgeting.",
+  "title": "Meta's Muse Ember: a small, cheap, closed model for agent sub-tasks",
+  "when": "9 Nov 2026"
+}

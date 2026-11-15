@@ -1,0 +1,33 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "human": "Opting out is your policy decision. I could not confirm the exact token name from a primary announcement, so check each company's own page before pasting it into a live robots.txt.",
+  "id": "AI-00001",
+  "lang": "en",
+  "n": 1,
+  "opportunity": "If you publish on aliawami.com, adding the rule costs two lines and states your position. Decide first whether you want out: being read by AI tools can also bring you visitors.",
+  "order": 1,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "The Next Web",
+      "url": "https://thenextweb.com/news/ai-training-opt-out-robots-txt-google-openai-microsoft-anthropic"
+    },
+    {
+      "label": "Search Engine Journal",
+      "url": "https://searchenginejournal.com/google-microsoft-openai-shared-ai-training-opt-out/595387"
+    },
+    {
+      "label": "Resultsense summary",
+      "url": "https://www.resultsense.com/news/2026-11-02-ai-firms-shared-robots-training-signal/"
+    }
+  ],
+  "summary": "On 30 Oct the four companies said they will honor one shared robots.txt token for refusing AI training, instead of a separate rule per crawler. The reported syntax is a group with User-Agent: __usage_ai-training and Disallow: /. Timelines differ: Anthropic says it has started, OpenAI says within months, Microsoft names 1 Feb 2027, Google says 2027. It does not remove content already in training data, and Google's AI Overviews have a separate control.",
+  "tags": [
+    "AI",
+    "Policy"
+  ],
+  "take": "Useful but weaker than it sounds. It is a voluntary promise with a 2027 finish line that covers only future training. The real win is that a shared standard now exists, which puts pressure on other labs to adopt it.",
+  "title": "Google, Microsoft, OpenAI and Anthropic back one robots.txt opt-out for AI training",
+  "when": "30 Oct 2026"
+}

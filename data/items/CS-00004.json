@@ -1,0 +1,23 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-12",
+  "id": "CS-00004",
+  "lang": "en",
+  "n": 4,
+  "order": 5,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv 2607.02443",
+      "url": "https://arxiv.org/abs/2607.02443"
+    }
+  ],
+  "summary": "Kadria, Roditty and Vassilevska Williams present an approximation algorithm for n-pairs shortest paths in weighted undirected graphs, with a (2 − α)k approximation in Õ(mn^(1/k) + n^(1+2/k)) time, per the abstract. The new idea removes the dependence on the heaviest edge along a path. I saw only the search summary of the abstract.",
+  "tags": [
+    "CS research",
+    "Algorithms"
+  ],
+  "take": "Approximation means answers are guaranteed within a factor of the true distance in exchange for speed. This is how real distance-oracle research trades accuracy for time. Niche for app developers; a good read if you want to see what current graph theory looks like.",
+  "title": "Approximate all-pairs-style shortest paths with a 'heavy-edge' trick (arXiv, Jul 2026)",
+  "when": "Jul 2026"
+}

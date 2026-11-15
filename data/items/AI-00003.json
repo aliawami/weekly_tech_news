@@ -1,0 +1,25 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "human": "I only saw a search summary of the bulletin. Read the original before repeating the number.",
+  "id": "AI-00003",
+  "lang": "en",
+  "n": 3,
+  "opportunity": "Dependency hygiene and security triage for small teams is a skill gap worth owning.",
+  "order": 3,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Risky Bulletin",
+      "url": "https://news.risky.biz/risky-bulletin-linux-kernel-discloses-442-cves-as-ai-bugpocalypse-settles-in/"
+    }
+  ],
+  "summary": "Risky Bulletin reports the Linux kernel project disclosed 442 vulnerabilities over three days and says AI bug-hunting tools are the likely cause, though that is not confirmed. A separate viral claim of 948 kernel exploits from an OpenAI model has no solid source and is not published here.",
+  "tags": [
+    "AI",
+    "Security"
+  ],
+  "take": "The signal is real even if the exact cause is not: AI bug-finding is moving from demos to volume, and maintainers become the bottleneck. Expect faster patch cadence in your dependencies. Automated dependency updates stop being optional.",
+  "title": "Linux kernel disclosed 442 CVEs in three days, likely AI-found",
+  "when": "Oct 2026"
+}

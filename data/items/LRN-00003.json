@@ -1,0 +1,19 @@
+{
+  "confidence": "background",
+  "edition": "2026-11-12",
+  "human": "No external source; this is my own knowledge. Cross-check with Brewer's and Kleppmann's writing.",
+  "id": "LRN-00003",
+  "lang": "en",
+  "n": 3,
+  "order": 9,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "When data lives on several machines, the network between them can fail (a partition). During a partition you must pick: stay consistent (refuse some requests so everyone sees the same data) or stay available (answer, maybe with stale data). Without a partition you can have both. It is not a 'choose any two' menu.",
+  "tags": [
+    "Learn",
+    "Distributed systems"
+  ],
+  "take": "Popular summaries get this wrong. The real day-to-day trade is latency versus consistency. Banking ledgers lean consistent; social feeds and likes lean available and fix up later (eventual consistency). Ask of every feature: what is the cost of a stale read?",
+  "title": "CAP theorem: what a distributed database gives up when the network breaks",
+  "when": "Evergreen"
+}

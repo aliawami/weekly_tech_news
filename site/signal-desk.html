@@ -1,0 +1,308 @@
+<title>Signal Desk</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: a lab-notebook ledger. Left rail lists editions, right column holds numbered entries.
+   Every entry leads with its monospace ID, the handle used to ask for deeper research. */
+:root{
+  --bg:#F2F5F4; --surface:#FFFFFF; --ink:#132220; --muted:#566663; --line:#D3DCDA;
+  --accent:#0B6E69; --accent-soft:#DDEFED;
+  --ok:#1D7439; --ok-soft:#E0F1E5; --rep:#2B5A99; --rep-soft:#E2EBF8;
+  --warn:#9A5600; --warn-soft:#FBEBD3; --note:#566663; --note-soft:#E8EEED;
+  --f-body:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-head:'IBM Plex Sans Condensed','IBM Plex Sans',system-ui,sans-serif;
+  --f-mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+  --f-ar:'IBM Plex Sans Arabic','IBM Plex Sans',system-ui,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1514; --surface:#162120; --ink:#E3EDEB; --muted:#93A6A2; --line:#2A3A38;
+  --accent:#5FC9BF; --accent-soft:#173533;
+  --ok:#6FD08C; --ok-soft:#17301F; --rep:#8DB4EE; --rep-soft:#1A2A42;
+  --warn:#F0B25A; --warn-soft:#3A2A10; --note:#93A6A2; --note-soft:#1F2D2B;
+  color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0E1514; --surface:#162120; --ink:#E3EDEB; --muted:#93A6A2; --line:#2A3A38;
+  --accent:#5FC9BF; --accent-soft:#173533;
+  --ok:#6FD08C; --ok-soft:#17301F; --rep:#8DB4EE; --rep-soft:#1A2A42;
+  --warn:#F0B25A; --warn-soft:#3A2A10; --note:#93A6A2; --note-soft:#1F2D2B;
+  color-scheme:dark;}
+
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body);
+  padding-block:8px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));}
+.wrap{max-width:1100px;margin:0 auto}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.mast{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:flex-end;padding-block:28px 16px;border-bottom:2px solid var(--ink)}
+h1{font:600 clamp(2.2rem,6vw,3.4rem)/.95 var(--f-head);letter-spacing:-.01em;margin:0}
+.sched{margin:8px 0 0;font:400 12px/1.6 var(--f-mono);color:var(--muted)}
+.jump{display:flex;gap:8px;align-items:center}
+.jump label{font:500 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.jump input{width:11ch;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font:500 14px var(--f-mono);text-transform:uppercase}
+
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:36px;padding-top:24px}
+.rail{min-width:0}
+.rail h2{font:500 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.eds{display:flex;flex-direction:column;gap:6px;margin-bottom:24px}
+.ed{text-align:left;padding:9px 12px;border:1px solid var(--line);background:var(--surface);border-radius:6px;cursor:pointer;display:grid;gap:1px}
+.ed b{font:500 13px var(--f-mono)}
+.ed span{font-size:13px;color:var(--muted)}
+.ed[aria-current="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{padding:5px 9px;border:1px solid var(--line);border-radius:999px;background:transparent;cursor:pointer;font:500 12px var(--f-mono)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.legend{margin-top:20px;font-size:12px;color:var(--muted);line-height:1.5}
+.legend dt{font:500 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;margin-top:8px;color:var(--ink)}
+.legend dd{margin:0}
+@media (max-width:820px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:20px}
+  .eds{flex-direction:row;overflow-x:auto;margin-bottom:16px;padding-bottom:4px}
+  .ed{flex:0 0 auto}
+  .legend{display:none}
+}
+
+.main{min-width:0}
+.ed-head{margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.ed-head .meta{font:500 12px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.ed-head h2{font:600 1.7rem/1.15 var(--f-head);margin:6px 0 8px;text-wrap:balance}
+.ed-head p{margin:0;max-width:68ch;color:var(--muted)}
+
+.item{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px 22px;margin-bottom:16px;scroll-margin-top:16px}
+.item.flash{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.top{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.id{font:500 13px var(--f-mono);padding:3px 8px;border:1px solid var(--accent);color:var(--accent);background:var(--accent-soft);border-radius:4px;cursor:pointer}
+.tag{font:500 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pill{font:500 11px/1 var(--f-mono);padding:5px 8px;border-radius:999px;margin-inline-start:auto}
+.pill.confirmed{background:var(--ok-soft);color:var(--ok)}
+.pill.reported{background:var(--rep-soft);color:var(--rep)}
+.pill.unverified{background:var(--warn-soft);color:var(--warn)}
+.pill.background{background:var(--note-soft);color:var(--note)}
+.when{font:400 12px var(--f-mono);color:var(--muted)}
+.title{font:600 1.3rem/1.28 var(--f-body);margin:12px 0 8px;text-wrap:balance}
+.summary{margin:0;max-width:68ch}
+.blk{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);max-width:68ch}
+.blk p{margin:4px 0 0}
+.lab{font:500 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.lab.human{color:var(--warn)}
+.srcs{margin:6px 0 0;padding-inline-start:18px;font-size:14px}
+.srcs a{color:var(--accent);overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;cursor:pointer;font:500 12px var(--f-mono)}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.rtl{direction:rtl;text-align:right}
+.rtl .title,.rtl .summary,.rtl .blk p{font-family:var(--f-ar);line-height:1.85}
+.rtl .title{line-height:1.5}
+.rtl .srcs{direction:ltr;text-align:left}
+
+details.fold{margin:8px 0 16px;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+details.fold summary{cursor:pointer;font:500 12px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+details.fold ul{margin:10px 0 0;padding-inline-start:18px}
+details.fold li{margin-bottom:6px;max-width:68ch}
+
+.state{padding:40px 24px;border:1px dashed var(--line);border-radius:8px;text-align:center;color:var(--muted)}
+.state b{display:block;font:600 1.15rem var(--f-head);color:var(--ink);margin-bottom:6px}
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;font:500 13px var(--f-mono);opacity:0;pointer-events:none;transition:opacity .15s}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <h1>Signal Desk</h1>
+      <p class="sched">SUN · Tech &amp; AI &nbsp;/&nbsp; THU · CS &amp; algorithms &nbsp;/&nbsp; Riyadh time</p>
+    </div>
+    <form class="jump" id="jump">
+      <label for="jid">Jump to ID</label>
+      <input id="jid" placeholder="AI-00001" autocomplete="off" spellcheck="false" maxlength="12">
+    </form>
+  </header>
+  <div class="layout">
+    <nav class="rail" aria-label="Editions and filters">
+      <h2>Editions</h2>
+      <div class="eds" id="eds"></div>
+      <h2>Field</h2>
+      <div class="chips" id="chips"></div>
+      <dl class="legend">
+        <dt>Confirmed</dt><dd>Primary source checked.</dd>
+        <dt>Reported</dt><dd>Credible outlets, no primary source.</dd>
+        <dt>Unverified</dt><dd>Circulating, could not confirm.</dd>
+        <dt>Background</dt><dd>My own knowledge, no fresh source.</dd>
+      </dl>
+    </nav>
+    <main class="main" id="main">
+      <div class="state"><b>Opening the archive</b>Loading editions.</div>
+    </main>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var PREFIXES=[['AI','AI'],['LAI','Local AI'],['TEC','Tech'],['KSA','Saudi'],['DEV','Flutter · iOS · Web'],['ARC','Architecture'],['OPS','DevOps'],['ROB','Robots · Sensors'],['CS','CS research'],['LRN','Learn']];
+  var CONF={confirmed:['Confirmed','Primary source checked'],reported:['Reported','Credible outlets, no primary source'],unverified:['Unverified','Circulating, could not confirm'],background:['Background','From my own knowledge, no fresh source']};
+  var KIND={launch:'Launch edition',sunday:'Sunday · Tech & AI',thursday:'Thursday · CS & algorithms'};
+  var LBL={en:{take:'My take',opp:'Opportunity',human:'Needs a human',src:'Sources'},ar:{take:'رأيي',opp:'الفرصة',human:'يحتاج تدخّلك',src:'المصادر'}};
+  var ID_RE=/^[A-Z]{2,4}-\d{5}$/, DATE_RE=/^\d{4}-\d{2}-\d{2}$/;
+  var state={status:'loading',editions:[],items:[],sel:null,filter:'ALL',pending:null,lastItemsKey:null};
+  var db=null, unsubItems=null, loadTimer=null, toastTimer=null;
+  var $=function(id){return document.getElementById(id)};
+
+  function el(tag,cls,text){var n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
+  function safeUrl(u){try{var x=new URL(u);return (x.protocol==='https:'||x.protocol==='http:')?x.href:null}catch(e){return null}}
+  function fmtDate(d){try{return new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}catch(e){return d}}
+  function toast(msg){var t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove('on')},1800)}
+  function copy(text){
+    var done=function(ok){toast(ok?'Copied':'Copy failed. Select the text manually.')};
+    var fallback=function(){var ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;opacity:0;top:0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}ta.remove();done(ok)};
+    try{navigator.clipboard.writeText(text).then(function(){done(true)},fallback)}catch(e){fallback()}
+  }
+  function researchPrompt(it,ed){
+    var s=(it.sources||[]).map(function(x){return '- '+x.label+': '+x.url}).join('\n');
+    return 'Research '+it.id+': "'+it.title+'"\n\nContext from Signal Desk (edition '+(ed||it.edition)+', confidence: '+it.confidence+'):\n'+it.summary+'\n\nSources I started from:\n'+s+'\n\nTask: verify the claim against primary sources, fill in what is missing, say plainly what stays uncertain, and tell me what, if anything, I should do about it.';
+  }
+
+  function renderNav(){
+    var eds=$('eds');eds.replaceChildren();
+    state.editions.forEach(function(e){
+      var b=el('button','ed');b.type='button';
+      b.append(el('b',null,e.id),el('span',null,(KIND[e.kind]||e.kind||'')+(e.count?' · '+e.count+' items':'')));
+      if(e.id===state.sel)b.setAttribute('aria-current','true');
+      b.addEventListener('click',function(){location.hash=e.id});
+      eds.append(b);
+    });
+    var chips=$('chips');chips.replaceChildren();
+    var present={};state.items.forEach(function(i){present[i.prefix]=1});
+    var mk=function(key,label){
+      var c=el('button','chip',label);c.type='button';c.setAttribute('aria-pressed',String(state.filter===key));
+      c.addEventListener('click',function(){state.filter=key;renderNav();renderMain()});
+      chips.append(c);
+    };
+    mk('ALL','All');
+    PREFIXES.forEach(function(p){if(present[p[0]])mk(p[0],p[1])});
+  }
+
+  function card(it,edId){
+    var rtl=it.lang==='ar', L=LBL[rtl?'ar':'en'];
+    var a=el('article','item'+(rtl?' rtl':''));a.id='item-'+it.id;
+    var top=el('div','top');
+    var idb=el('button','id',it.id);idb.type='button';idb.title='Copy ID';idb.addEventListener('click',function(){copy(it.id)});
+    top.append(idb);
+    (it.tags||[]).forEach(function(t){top.append(el('span','tag',t))});
+    if(it.when)top.append(el('span','when',it.when));
+    var c=CONF[it.confidence]||CONF.reported;
+    var p=el('span','pill '+(CONF[it.confidence]?it.confidence:'reported'),c[0]);p.title=c[1];
+    top.append(p);
+    a.append(top,el('h3','title',it.title),el('p','summary',it.summary));
+    var blk=function(label,text,cls){var b=el('div','blk');b.append(el('span','lab'+(cls?' '+cls:''),label),el('p',null,text));a.append(b)};
+    if(it.take)blk(L.take,it.take);
+    if(it.opportunity)blk(L.opp,it.opportunity);
+    if(it.human)blk(L.human,it.human,'human');
+    if(it.sources&&it.sources.length){
+      var b=el('div','blk');b.append(el('span','lab',L.src));
+      var ul=el('ul','srcs');
+      it.sources.forEach(function(s){
+        var li=el('li'),u=safeUrl(s.url);
+        if(u){var l=el('a',null,s.label||u);l.href=u;l.target='_blank';l.rel='noopener noreferrer';li.append(l)}else li.textContent=s.label||'';
+        ul.append(li);
+      });
+      b.append(ul);a.append(b);
+    }
+    var acts=el('div','acts');
+    var b1=el('button','btn','Copy ID');b1.type='button';b1.addEventListener('click',function(){copy(it.id)});
+    var b2=el('button','btn','Copy research prompt');b2.type='button';b2.addEventListener('click',function(){copy(researchPrompt(it,edId))});
+    acts.append(b1,b2);a.append(acts);
+    return a;
+  }
+
+  function stateBox(h,t){var s=el('div','state');s.append(el('b',null,h),document.createTextNode(t));return s}
+
+  function renderMain(){
+    var m=$('main');m.replaceChildren();
+    if(!db){m.append(stateBox('The archive needs Claude','Open this page from claude.ai to load the editions.'));return}
+    if(state.status==='slow'&&!state.editions.length){m.append(stateBox('Still waiting on the archive','The database has not answered yet. This page keeps trying.'));return}
+    if(state.status==='error'){m.append(stateBox('The archive could not be read','Reload the page. If it keeps failing, ask Claude to check the artifact.'));return}
+    if(state.status==='loading'){m.append(stateBox('Opening the archive','Loading editions.'));return}
+    var ed=state.editions.find(function(e){return e.id===state.sel});
+    if(!ed){m.append(stateBox('No editions yet','The first one arrives on the next Sunday or Thursday.'));return}
+    var h=el('div','ed-head');
+    h.append(el('div','meta','Edition '+String(ed.no||'').padStart(3,'0')+' · '+fmtDate(ed.id)+' · '+(KIND[ed.kind]||'')));
+    if(ed.headline)h.append(el('h2',null,ed.headline));
+    if(ed.lead)h.append(el('p',null,ed.lead));
+    m.append(h);
+    var list=state.items.filter(function(i){return state.filter==='ALL'||i.prefix===state.filter});
+    if(!list.length)m.append(stateBox(state.items.length?'Nothing in this field':'Loading entries',state.items.length?'Pick another field or choose All.':'Fetching this edition.'));
+    list.forEach(function(it){m.append(card(it,ed.id))});
+    var fold=function(title,rows,fmt){
+      if(!rows||!rows.length)return;
+      var d=el('details','fold');d.append(el('summary',null,title));
+      var ul=el('ul');rows.forEach(function(r){var li=el('li');fmt(li,r);ul.append(li)});
+      d.append(ul);m.append(d);
+    };
+    fold('Quiet this edition',ed.quiet,function(li,r){li.textContent=r});
+    fold('Checked and not published',ed.rejected,function(li,r){var b=el('b',null,r.claim+' ');li.append(b,document.createTextNode(r.why))});
+    if(state.pending){
+      var t=document.getElementById('item-'+state.pending);
+      if(t){t.scrollIntoView({block:'start'});t.classList.add('flash');setTimeout(function(){t.classList.remove('flash')},2500);state.pending=null}
+    }
+  }
+
+  function subscribeItems(edId){
+    if(unsubItems){unsubItems();unsubItems=null}
+    state.items=[];
+    unsubItems=db.collection('items').where('edition','==',edId).onSnapshot(function(snap){
+      state.items=snap.docs.map(function(d){return Object.assign({id:d.id},d.data())}).sort(function(a,b){return (a.order||0)-(b.order||0)});
+      renderNav();renderMain();
+    },function(){});
+  }
+
+  function select(id){
+    if(state.sel===id)return;
+    state.sel=id;state.filter='ALL';
+    subscribeItems(id);renderNav();renderMain();
+  }
+
+  function route(){
+    var h=decodeURIComponent(location.hash.slice(1)).toUpperCase();
+    if(!db)return;
+    if(ID_RE.test(h)){
+      db.doc('items/'+h).get().then(function(s){
+        if(!s.exists){toast('No item with ID '+h);return}
+        var d=s.data();state.pending=h;
+        if(state.sel===d.edition){renderMain()}else{select(d.edition)}
+      },function(){toast('Could not look up '+h)});
+      return;
+    }
+    var raw=location.hash.slice(1);
+    if(DATE_RE.test(raw)&&state.editions.some(function(e){return e.id===raw})){select(raw);return}
+    if(!state.sel&&state.editions.length)select(state.editions[0].id);
+  }
+
+  $('jump').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var v=$('jid').value.trim().toUpperCase();
+    if(ID_RE.test(v)){location.hash=v;$('jid').value=''}else toast('Use the form AI-00001');
+  });
+  window.addEventListener('hashchange',route);
+
+  renderNav();renderMain();
+  var start=function(ns){
+    db=ns;
+    if(!db){renderMain();return}
+    loadTimer=setTimeout(function(){if(state.status==='loading'){state.status='slow';renderMain()}},10000);
+    db.collection('editions').orderBy('date','desc').limit(200).onSnapshot(function(snap){
+      clearTimeout(loadTimer);
+      state.status='ready';
+      state.editions=snap.docs.map(function(d){return Object.assign({id:d.id},d.data())});
+      renderNav();
+      var raw=location.hash.slice(1);
+      if(!state.sel||(DATE_RE.test(raw)&&state.sel!==raw))route();else renderMain();
+    },function(){clearTimeout(loadTimer);state.status='error';renderMain()});
+  };
+  try{
+    if(window.claude&&window.claude.use){window.claude.use('db').then(start,function(){start(null)})}else{start(null)}
+  }catch(e){start(null)}
+})();
+</script>

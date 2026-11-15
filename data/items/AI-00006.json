@@ -1,0 +1,32 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-08",
+  "human": "If you ship in the EU, someone must read the official text. I did not open it.",
+  "id": "AI-00006",
+  "lang": "en",
+  "n": 6,
+  "order": 3,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Addleshaw Goddard",
+      "url": "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/technology/eu-ai-act-ai-omnibus-formally-adopted/"
+    },
+    {
+      "label": "Sidley Data Matters",
+      "url": "https://datamatters.sidley.com/2026/06/22/eu-lawmakers-reach-provisional-agreement-to-delay-key-eu-ai-act-obligations/"
+    },
+    {
+      "label": "Akin Gump tracker",
+      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/european-parliament-votes-to-simplify-ai-regulation"
+    }
+  ],
+  "summary": "Law-firm briefings say the EU 'Digital Omnibus on AI' was adopted around June-July 2026. Standalone high-risk systems (Annex III) now apply from 2 Dec 2027 and those embedded in regulated products from 2 Aug 2028, instead of Aug 2026 and Aug 2027. Sources disagree on which transparency duties are delayed and on the exact Council vote date. Two new prohibitions are reported from 2 Dec 2026.",
+  "tags": [
+    "AI",
+    "Regulation"
+  ],
+  "take": "A delay, not a pause. If you ship AI features to EU users, the work is the same, you just get more time. Do not rely on a blog for exact obligations; read the adopted text.",
+  "title": "EU AI Act: high-risk rules pushed back to Dec 2027 and Aug 2028",
+  "when": "Jun-Jul 2026"
+}

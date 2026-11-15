@@ -1,0 +1,33 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-08",
+  "human": "Read Apple's current Xcode 27 release notes and try a build on a branch. I cannot run your projects, and Xcode 27 was described as beta in one source.",
+  "id": "DEV-00003",
+  "lang": "en",
+  "n": 3,
+  "opportunity": "Audit your Flutter iOS projects now: Flutter version, custom AppDelegate code, and plugins. A short checklist post on this would be useful to others.",
+  "order": 1,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Very Good Ventures: WWDC 2026 through a Flutter lens",
+      "url": "https://verygood.ventures/blog/wwdc-2026-through-a-flutter-lens/"
+    },
+    {
+      "label": "Customer.io: iOS 27 UIScene migration",
+      "url": "https://docs.customer.io/integrations/sdk/ios/whats-new/ios-27-uiscene-migration/"
+    },
+    {
+      "label": "Pushwoosh: iOS 27 UISceneDelegate",
+      "url": "https://www.pushwoosh.com/blog/ios-27-uiscenedelegate-push-notifications/"
+    }
+  ],
+  "summary": "Reports say an app built against the iOS 27 SDK in Xcode 27 will not launch unless it adopts the UIScene lifecycle (a scene manifest plus a SceneDelegate). Already shipped builds keep launching on iOS 27. Flutter has had UIScene support since 3.38 and auto-migrates unmodified AppDelegates, but custom AppDelegates and old plugins still need work. Xcode 27 is Apple-silicon only. A Japanese article says App Store submissions need the iOS 27 SDK from April 2027; I could not confirm that date.",
+  "tags": [
+    "iOS",
+    "Flutter"
+  ],
+  "take": "Old iOS apps had one window owned by the AppDelegate. UIScene splits 'the app process' from 'a window', which is what iPad multi-window needs. The rule bites at build time, so the danger is the day you upgrade Xcode, not the day users upgrade iOS. Check this before you touch Xcode 27, not after.",
+  "title": "Apps built with the iOS 27 SDK must use the UIScene lifecycle",
+  "when": "Xcode 27 / iOS 27 SDK"
+}

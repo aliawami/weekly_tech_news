@@ -1,0 +1,34 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "human": "I cannot run your hardware. Benchmark on your own machine.",
+  "id": "LAI-00001",
+  "lang": "en",
+  "n": 1,
+  "opportunity": "Run ollama --version, try an MLX-backed model on your Mac and record tokens per second. That makes a solid portfolio post.",
+  "order": 4,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "Ollama releases (primary, check this)",
+      "url": "https://github.com/ollama/ollama/releases"
+    },
+    {
+      "label": "llama.cpp release history",
+      "url": "https://freedom.tech/project/llama-cpp/"
+    },
+    {
+      "label": "Ollama release history",
+      "url": "https://freedom.tech/project/ollama/"
+    }
+  ],
+  "summary": "Release trackers list Ollama v0.40.14 as stable on 3 Nov (OpenAI-API compatibility fixes, faster MLX on long sequences) with v0.40.15 in pre-release, and llama.cpp build b12121 on 5 Nov adding NVFP4 CUDA matmul fusion. Version numbers differ between trackers, so treat exact tags as provisional.",
+  "tags": [
+    "Local AI",
+    "Ollama",
+    "llama.cpp"
+  ],
+  "take": "Quiet but important: local AI is settling on two engines, llama.cpp (GGUF files) and Apple's MLX, wrapped in friendly tools. NVFP4 is a 4-bit floating-point format for newer NVIDIA GPUs. MLX is the Apple-silicon path, which matters on your Mac.",
+  "title": "Ollama v0.40.14 and llama.cpp b12121 ship, with NVFP4 and MLX work continuing",
+  "when": "3-5 Nov 2026"
+}

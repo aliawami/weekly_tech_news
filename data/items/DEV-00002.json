@@ -1,0 +1,32 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "id": "DEV-00002",
+  "lang": "en",
+  "n": 2,
+  "opportunity": "If you maintain shared Swift packages, simplifying availability checks is a quick cleanup.",
+  "order": 8,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "InfoQ: Swift 6.4 beta features",
+      "url": "https://infoq.com/news/2026/06/swift-6-4-beta-features"
+    },
+    {
+      "label": "Kodeco: What's new in Swift 6.4",
+      "url": "https://www.kodeco.com/53754585-what-s-new-in-swift-6-4"
+    },
+    {
+      "label": "Apple developer news",
+      "url": "https://developer.apple.com/news/releases/?id=09142026h"
+    }
+  ],
+  "summary": "anyAppleOS replaces listing all five platforms in @available and #if. @diagnose lets you silence a warning, promote it to an error, or downgrade a future error. defer can now contain async code, and XCTest failures surface inside Swift Testing. Reported as source compatible. Apple's developer news lists Xcode 27 (27A266a) on 14 Sep. I could not confirm the iOS 27 release date.",
+  "tags": [
+    "Swift",
+    "iOS"
+  ],
+  "take": "anyAppleOS is the one you will feel daily: fewer availability annotations across iOS, macOS, watchOS and visionOS. @diagnose lets a team adopt strictness gradually instead of all at once.",
+  "title": "Swift 6.4 with Xcode 27: anyAppleOS, @diagnose, async defer",
+  "when": "Xcode 27, Sep 2026"
+}

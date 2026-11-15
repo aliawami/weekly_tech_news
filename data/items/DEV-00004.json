@@ -1,0 +1,28 @@
+{
+  "confidence": "unverified",
+  "edition": "2026-11-08",
+  "human": "Confirm on a test build whether your symbol file contains Dart debug info.",
+  "id": "DEV-00004",
+  "lang": "en",
+  "n": 4,
+  "order": 5,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Shorebird: Flutter versions",
+      "url": "https://docs.shorebird.dev/getting-started/flutter-version/"
+    },
+    {
+      "label": "Shorebird issues (unconfirmed match)",
+      "url": "https://github.com/shorebirdtech/shorebird/issues"
+    }
+  ],
+  "summary": "Shorebird's version page lists Flutter 3.47.9 as the newest stable (29 Oct) and a 2 Nov note: iOS release builds made with Xcode 27 and Flutter 3.47.5-3.47.9 produce a split-debug-info file without Dart debug info, so crash reports show Dart frames without names. The suggested workaround is building release with Xcode 26. I only saw this through a search summary, not the page.",
+  "tags": [
+    "Flutter",
+    "iOS"
+  ],
+  "take": "Split-debug-info strips symbol names to shrink the app, and you keep a separate file to translate crash addresses back to function names. If that file is empty, crashes become unreadable. Check before an Xcode 27 production release.",
+  "title": "Flutter 3.47.9 reportedly loses Dart function names in iOS crash reports under Xcode 27",
+  "when": "29 Oct - 2 Nov 2026"
+}

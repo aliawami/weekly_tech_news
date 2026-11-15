@@ -1,0 +1,29 @@
+{
+  "count": 9,
+  "date": "2026-11-12",
+  "headline": "Claude Fable 5.2 and Mythos 5.2 launch; Gemini 4 Carbon was missed last time",
+  "kind": "thursday",
+  "lead": "A lean Thursday edition: three model releases, two CS items, two ops items and two concept primers. Nothing is marked confirmed because I worked from search results and did not open primary pages. Disclosure: the top story concerns Anthropic, which makes me.",
+  "no": 3,
+  "quiet": [
+    "CS: no new November 2026 papers surfaced; search returned only older arXiv pages, so CS items are July and February preprints.",
+    "Security research: only one secondary summary found; no verified standout finding.",
+    "Local AI repos: GitHub connector is not authorized; Ali must authorize it in the app for trending and star data.",
+    "KubeCon: event is ongoing; no keynote recap yet. Next Sunday should cover it.",
+    "Dev, KSA, architecture: outside Thursday scope; not searched."
+  ],
+  "rejected": [
+    {
+      "claim": "Gemini 4 Carbon released 10 Nov (model tracker).",
+      "why": "Google announced it 28 Oct; the tracker date is wrong. Covered with the right date in AI-00008."
+    },
+    {
+      "claim": "Cognition SWE-2 Flash, Thinking Machines Inkling 2 Small and Baidu ERNIE 5.5 Flash Preview as new releases.",
+      "why": "Seen only on model-tracker pages with conflicting dates; no primary source."
+    },
+    {
+      "claim": "Windows Shell security feature bypass CVE-2026-96951 exploited in the wild.",
+      "why": "Appeared in a newsletter snippet with no clear date or source."
+    }
+  ]
+}

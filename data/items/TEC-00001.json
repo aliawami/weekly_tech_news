@@ -1,0 +1,29 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "human": "Read Google's Nature paper and IBM's roadmap yourself before trusting any 2026 blog claim.",
+  "id": "TEC-00001",
+  "lang": "en",
+  "n": 1,
+  "opportunity": "The practical move for developers is post-quantum cryptography. NIST finalized ML-KEM (FIPS 203) in 2024. Find which of your apps rely on RSA or elliptic curves for secrets that must stay secret for years.",
+  "order": 6,
+  "prefix": "TEC",
+  "sources": [
+    {
+      "label": "Spinquanta overview (secondary)",
+      "url": "https://www.spinquanta.com/news-detail/quantum-computing-advances"
+    },
+    {
+      "label": "Error-correction blog (secondary)",
+      "url": "https://kelexine.is-a.dev/blog/quantum-computing-2026-error-correction"
+    }
+  ],
+  "summary": "The meaningful progress is error correction. Google's Willow chip showed errors shrinking as qubits were added (late 2024, from my own background knowledge), and IBM's public roadmap targets fault-tolerant machines by 2029. 2026 coverage adds claims such as an IBM 'solved in 15 minutes' result and a Microsoft topological-qubit leap. I could not trace either to a primary source.",
+  "tags": [
+    "Tech",
+    "Quantum"
+  ],
+  "take": "A qubit is a quantum bit, and qubits are fragile. You need many noisy physical ones to make one reliable 'logical' qubit, and useful machines need thousands of those. Nothing here breaks your encryption this year.",
+  "title": "Quantum computing in 2026: error correction is the story, the rest is noise",
+  "when": "2026"
+}

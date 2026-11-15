@@ -1,0 +1,27 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-12",
+  "id": "OPS-00002",
+  "lang": "en",
+  "n": 2,
+  "order": 6,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "CNCF schedule announcement",
+      "url": "https://www.cncf.io/announcements/2026/08/10/cncf-reveals-kubecon-cloudnativecon-north-america-2026-schedule-adds-new-ai-inference-agentic-track/"
+    },
+    {
+      "label": "Cloud Native Now news wire",
+      "url": "https://cloudnativenow.com/tag/kubecon-na-2026-news-wire/"
+    }
+  ],
+  "summary": "KubeCon + CloudNativeCon North America runs 9-12 Nov in Salt Lake City, with a new AI Inference + Agentic track plus platform engineering and security sessions. Early vendor news includes Cloudsmith's registry for AI agent skills and groundcover's eBPF sensor linking app requests to SQL queries. I found no roundup of the CNCF keynote announcements yet.",
+  "tags": [
+    "DevOps",
+    "Cloud native"
+  ],
+  "take": "The signal is the track itself: Kubernetes is repositioning as the place to run AI workloads. eBPF means small programs running safely inside the Linux kernel to observe traffic without changing your app. Wait for the post-event recaps before drawing conclusions.",
+  "title": "KubeCon NA is this week: AI inference and agents get their own track",
+  "when": "9-12 Nov 2026"
+}

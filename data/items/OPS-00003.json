@@ -1,0 +1,24 @@
+{
+  "confidence": "unverified",
+  "edition": "2026-11-12",
+  "human": "Check Chrome and Android release notes directly, and the CISA KEV list, before acting on specific CVE numbers.",
+  "id": "OPS-00003",
+  "lang": "en",
+  "n": 3,
+  "order": 7,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "TechJack weekly briefing (secondary)",
+      "url": "https://techjacksolutions.com/security/briefing/weekly-security-intelligence-briefing-week-of-2026-11-09/"
+    }
+  ],
+  "summary": "One vendor-summary site reports Google's November Android bulletin fixing 216 bugs including a critical CVE, Chrome 157 fixing 213 with seven critical, and critical CVEs in identity systems and AI-orchestration tools such as Langflow and Kubeflow Pipelines. It says none are exploited. I saw this in a single secondary source and did not check any advisory.",
+  "tags": [
+    "Security",
+    "Patching"
+  ],
+  "take": "Treat the counts as unconfirmed. The durable point: AI orchestration tools are now a normal target and are often exposed without much hardening. Update browsers and phones, and do not expose self-hosted AI tools to the internet.",
+  "title": "Big November patch round: Android, Chrome and AI-tooling CVEs",
+  "when": "Early Nov 2026"
+}

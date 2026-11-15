@@ -1,0 +1,33 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-08",
+  "human": "افتح صفحة مناطق Azure الرسمية وتحقق هل المنطقة متاحة اليوم.",
+  "id": "KSA-00002",
+  "lang": "ar",
+  "n": 2,
+  "opportunity": "طلب الإقامة المحلية للبيانات سيزيد الطلب على مطورين يعرفون Azure وتصميم أنظمة تلتزم بنظام حماية البيانات.",
+  "order": 8,
+  "prefix": "KSA",
+  "sources": [
+    {
+      "label": "Microsoft News (EMEA)",
+      "url": "https://news.microsoft.com/source/emea/2026/02/microsoft-confirms-saudi-arabia-datacenter-region-available-for-customers-to-run-cloud-workloads-from-q4-2026/"
+    },
+    {
+      "label": "W.Media",
+      "url": "https://w.media/microsofts-saudi-arabia-east-data-center-region-to-be-available-in-november-2026/"
+    },
+    {
+      "label": "DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/microsoft-to-launch-saudi-arabia-east-region-in-q4-2026/"
+    }
+  ],
+  "summary": "أعلنت مايكروسوفت أن منطقة مراكز البيانات Saudi Arabia East في المنطقة الشرقية ستكون متاحة لتشغيل أحمال العمل من الربع الرابع 2026، وقال تقرير لاحق إن الموعد نوفمبر. تضم ثلاث مناطق توافر (Availability Zones). لم أجد خبراً يؤكد أن المنطقة فُتحت فعلاً.",
+  "tags": [
+    "السعودية",
+    "السحابة"
+  ],
+  "take": "المنطقة السحابية المحلية تعني أن بياناتك تبقى داخل المملكة وأن زمن الاستجابة أقل، وهذا ما تطلبه الجهات الحكومية والبنوك. لكنه إعلان موعد وليس إطلاقاً مؤكداً. تحقق من صفحة مناطق Azure قبل التخطيط.",
+  "title": "مايكروسوفت: منطقة Saudi Arabia East السحابية مُعلنة للإتاحة في نوفمبر 2026",
+  "when": "نوفمبر 2026 (موعد مُعلن)"
+}

@@ -1,0 +1,21 @@
+{
+  "confidence": "background",
+  "edition": "2026-11-12",
+  "human": "No external source; this is my own knowledge. Cross-check with Stripe's idempotency docs.",
+  "id": "LRN-00002",
+  "lang": "en",
+  "n": 2,
+  "opportunity": "Audit one write endpoint in your own apps for retry safety.",
+  "order": 8,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "An operation is idempotent if doing it once or ten times leaves the same result. Setting a value to 5 is idempotent; adding 5 is not. Networks fail and clients retry, so a payment or order endpoint may receive the same request twice. The standard fix is an idempotency key: the client sends a unique id, and the server stores it and returns the first result for repeats.",
+  "tags": [
+    "Learn",
+    "Backend",
+    "Reliability"
+  ],
+  "take": "You meet this the first time a user double-taps Pay. Use it for any call that creates or charges something, and for background jobs and webhooks, which are delivered at least once. On mobile, generate the key when the user starts the action, not on each retry.",
+  "title": "Idempotency: why the same request twice must be safe",
+  "when": "Evergreen"
+}

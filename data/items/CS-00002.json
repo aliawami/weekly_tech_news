@@ -1,0 +1,28 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "id": "CS-00002",
+  "lang": "en",
+  "n": 2,
+  "order": 12,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/undergraduate-upends-a-40-year-old-data-science-conjecture-20250210/"
+    },
+    {
+      "label": "The Register",
+      "url": "https://www.theregister.com/2025/02/13/hash_table_breakthrough/"
+    }
+  ],
+  "summary": "Andrew Krapivin, then a Rutgers undergraduate, found a new way to organize open-addressed hash tables while working on 'tiny pointers'. It disproved Yao's 1985 conjecture that uniform probing is optimal. With Farach-Colton and Kuszmaul he showed worst-case query and insertion time of (log x)^2, where x measures how full the table is, and that this is optimal for the class. It applies to greedy open addressing without reordering.",
+  "tags": [
+    "CS research",
+    "Data structures",
+    "Hash tables"
+  ],
+  "take": "A good story for the reason you gave: forty years of 'everyone knows' was wrong. The practical effect is small, because real hash tables resize long before they get nearly full. The lesson is that optimality claims are only true inside the model they were proven in.",
+  "title": "A student disproved a 40-year-old hash table conjecture",
+  "when": "Feb 2025 (older, still worth knowing)"
+}

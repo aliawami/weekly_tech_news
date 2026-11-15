@@ -1,0 +1,21 @@
+{
+  "confidence": "background",
+  "edition": "2026-11-05",
+  "human": "No external source: this is my own knowledge. Cross-check against Apple's and Martin Fowler's writing before quoting it.",
+  "id": "LRN-00001",
+  "lang": "en",
+  "n": 1,
+  "opportunity": "A short post building the same small feature in all three would make a strong portfolio piece.",
+  "order": 13,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "All three separate what the screen shows from what the app knows. MVC splits Model, View and Controller; on iOS the controller tends to swallow everything (the 'Massive View Controller'). MVVM adds a ViewModel that exposes display-ready state, so the view only binds to it and logic can be tested without UI. VIPER goes further: View, Interactor, Presenter, Entity, Router, with strict boundaries.",
+  "tags": [
+    "Learn",
+    "Architecture",
+    "iOS"
+  ],
+  "take": "They differ in how much structure you pay for. For Flutter or SwiftUI, MVVM-style state objects (or Riverpod, Bloc, Observable) cover most needs. VIPER's ceremony pays off mainly on large teams. Pick by team size and testing needs, not fashion.",
+  "title": "MVC, MVVM, VIPER: one problem, three answers",
+  "when": "Evergreen"
+}

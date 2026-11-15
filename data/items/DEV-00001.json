@@ -1,0 +1,33 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "human": "Read the official migration guide and try it on a branch. I cannot run your apps.",
+  "id": "DEV-00001",
+  "lang": "en",
+  "n": 1,
+  "opportunity": "Migrate one of your apps early and write it up. Few people have.",
+  "order": 7,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Flutter migration guide (primary)",
+      "url": "https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui.md"
+    },
+    {
+      "label": "Flutter what's new",
+      "url": "https://docs.flutter.dev/release/whats-new"
+    },
+    {
+      "label": "freeCodeCamp handbook",
+      "url": "https://www.freecodecamp.org/news/how-to-work-with-material-and-cupertino-decoupling-in-flutter-full-handbook/"
+    }
+  ],
+  "summary": "Standalone material_ui and cupertino_ui packages reach 1.0 on pub.dev from Flutter 3.47 (12 Aug 2026). The in-framework libraries are frozen (reported since 7 Apr 2026) and importing package:flutter/material.dart shows deprecation warnings. The date of formal deprecation is not confirmed: sources say a fall release, an August one, or the next stable.",
+  "tags": [
+    "Flutter",
+    "Dart"
+  ],
+  "take": "The biggest structural change to Flutter in years. Design libraries can ship fixes without waiting for an SDK release. The cost is a migration in every app.",
+  "title": "Flutter is splitting Material and Cupertino out of the SDK",
+  "when": "Flutter 3.47, 12 Aug 2026"
+}

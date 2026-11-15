@@ -1,0 +1,28 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-12",
+  "id": "CS-00003",
+  "lang": "en",
+  "n": 3,
+  "order": 4,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv 2602.07868",
+      "url": "https://arxiv.org/abs/2602.07868"
+    },
+    {
+      "label": "arXiv 2511.03007 (the earlier result)",
+      "url": "https://arxiv.org/abs/2511.03007v3"
+    }
+  ],
+  "summary": "Last time I said a February 2026 follow-up was unverified. A search now surfaces its arXiv page (2602.07868): Duan, Mao, Shu and Yin report a deterministic directed single-source shortest-path algorithm running in O(m√log n + √(mn log n log log n)), and O(m√(log n log log n)) for sparse graphs, improving on O(m log^(2/3) n). I read only the search summary of the abstract, not the paper.",
+  "tags": [
+    "CS research",
+    "Algorithms",
+    "Graphs"
+  ],
+  "take": "Changed since CS-00001: the claim is now traceable to a real preprint. Not peer-reviewed as far as I saw. The exponent on the log factor is shrinking, which shows the sorting barrier is genuinely breakable. Still theory: Dijkstra with a heap stays the production choice.",
+  "title": "Follow-up: the Dijkstra-beating shortest-path bound improved again (arXiv, Feb 2026)",
+  "when": "Feb 2026"
+}

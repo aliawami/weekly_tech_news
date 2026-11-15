@@ -1,0 +1,28 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "human": "Check the official schedule. The listings I found conflict.",
+  "id": "OPS-00001",
+  "lang": "en",
+  "n": 1,
+  "order": 9,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "Platform Engineering events",
+      "url": "https://platformengineering.org/events/what-day-2-kubernetes-looks-like-when-it-s-done-right-2026-11-19"
+    },
+    {
+      "label": "Platform Engineering Day listing",
+      "url": "https://website.vcluster.com/events/platform-engineering-day-north-america-2026"
+    }
+  ],
+  "summary": "Co-located events including BackstageCon, Platform Engineering Day and Kubernetes on Edge Day run 9 to 10 Nov. This is an upcoming event, not news yet. Listings disagree on some details.",
+  "tags": [
+    "DevOps",
+    "Platform engineering"
+  ],
+  "take": "Platform engineering, meaning internal developer platforms such as Backstage, is where DevOps is heading: fewer people hand-writing YAML, more building paved roads for developers. Next Sunday's edition should report what was actually announced.",
+  "title": "KubeCon + CloudNativeCon North America opens 10 Nov in Salt Lake City",
+  "when": "9-10 Nov 2026"
+}

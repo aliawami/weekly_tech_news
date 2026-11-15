@@ -1,0 +1,33 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-05",
+  "id": "CS-00001",
+  "lang": "en",
+  "n": 1,
+  "opportunity": "To relearn data structures properly: implement Dijkstra with a binary heap, then read the paper's introduction to see which step it avoids.",
+  "order": 11,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "Tsinghua IIIS announcement",
+      "url": "https://iiis.tsinghua.edu.cn/en/info/1018/2438.htm"
+    },
+    {
+      "label": "arXiv abstract cited by coverage",
+      "url": "https://arxiv.org/abs/2511.03007v3"
+    },
+    {
+      "label": "Faster than Dijkstra? (explainer)",
+      "url": "https://www.danilchenko.dev/posts/faster-than-dijkstra/"
+    }
+  ],
+  "summary": "A Tsinghua team led by Ran Duan won best paper at STOC 2025 for a deterministic algorithm for directed single-source shortest paths running in O(m log^(2/3) n), faster than Dijkstra's classic bound on sparse graphs. It avoids fully sorting vertices by distance by mixing ideas from Bellman-Ford with recursive partial ordering. A Feb 2026 follow-up claiming a still better bound was reported, and I could not verify it.",
+  "tags": [
+    "CS research",
+    "Algorithms",
+    "Graphs"
+  ],
+  "take": "This is the 'sorting barrier' result: Dijkstra is limited by having to order vertices, and this shows full ordering is not required. It is theory, not a drop-in. Constant factors are large, so routing code will keep using Dijkstra with a good heap for years. Some headlines call it a sorting algorithm. It is not.",
+  "title": "A shortest-path algorithm that beats Dijkstra on sparse graphs",
+  "when": "STOC 2025"
+}
