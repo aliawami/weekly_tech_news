@@ -1,0 +1,32 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-15",
+  "id": "AI-00010",
+  "lang": "en",
+  "n": 10,
+  "opportunity": "If you run agent or coding loops, price a day of your real traffic on Hydrogen versus your current model before switching.",
+  "order": 2,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "9to5Google",
+      "url": "https://9to5google.com/2026/11/12/gemini-4-hydrogen-launch/"
+    },
+    {
+      "label": "VentureBeat",
+      "url": "https://venturebeat.com/technology/google-launches-gemini-4-hydrogen-a-faster-smarter-pricier-flash-successor"
+    },
+    {
+      "label": "Google blog (not opened)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+    }
+  ],
+  "summary": "Several outlets, including 9to5Google and VentureBeat, report Google released Gemini 4 Hydrogen on 12 Nov. Google's blog post exists, but I did not open it. Reported claims: 2.5x faster than Gemini 3.8 Flash, 1M-token context, $1.50 per million input tokens and $7.50 output, available in the Gemini app, API and AI Studio.",
+  "tags": [
+    "AI",
+    "Models"
+  ],
+  "take": "Third Google model in a month after Argon and Carbon (AI-00008). The labels matter: Carbon is the frontier model, Hydrogen is the cheap fast one for agent loops. Note VentureBeat's own headline calls it 'pricier' than the Flash it replaces. Speed and price numbers are Google's; wait for independent evals before moving workloads.",
+  "title": "Google releases Gemini 4 Hydrogen, a fast and pricier 'Flash' model for agents",
+  "when": "12 Nov 2026"
+}

@@ -1,0 +1,28 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-19",
+  "id": "LAI-00007",
+  "lang": "en",
+  "n": 7,
+  "opportunity": "If you ever wrap llama.cpp in a Swift package for an iOS or macOS app, pin to v1.0.0 now and enjoy a stable API instead of chasing weekly breaks.",
+  "order": 3,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "GitHub: llama.cpp v1.0.0 release",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0"
+    },
+    {
+      "label": "GitHub: ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    }
+  ],
+  "summary": "Last edition (LAI-00005) said GitHub showed only numbered builds. The GitHub Releases page now shows v1.0.0, published 13 Nov 2026, marked Latest. The notes say it removes the deprecated public API (about 35 functions), promotes the NextN API into llama.h, adds FP8 KV caches and a host-memory MoE expert cache, adds a /v1/audio/speech server endpoint with security hardening (SSRF, CORS, DNS rebinding), and a redesigned web UI. The repo has about 135,700 stars (GitHub API).",
+  "tags": [
+    "llama.cpp",
+    "Local AI"
+  ],
+  "take": "What changed since last time: a blog claim became a real tag. A '1.0' here mainly signals 'we are now willing to promise API stability' under semantic versioning, which is what matters if you link against llama.h from Swift or C. The flip side: anything using the removed functions will not compile. Stars show popularity, not quality, but llama.cpp is the engine under much of the local-AI world, including Ollama.",
+  "title": "Follow-up: llama.cpp v1.0.0 is a real milestone release, not an auto-numbered build",
+  "when": "13 Nov 2026"
+}

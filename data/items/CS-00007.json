@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-19",
+  "id": "CS-00007",
+  "lang": "en",
+  "n": 7,
+  "order": 6,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2611.24386",
+      "url": "https://arxiv.org/abs/2611.24386"
+    }
+  ],
+  "summary": "arXiv:2611.24386 (Chen, Mao, Zhang) shows that any polynomial saving for (min,+)-convolution transfers to integer programs with d equality constraints and coefficients bounded by N. If convolution takes Õ(m^ρ), the program runs in Õ(n + N^((max{ρ,3/2}+ε)d)). With recent subquadratic convolution algorithms this gives a deterministic Õ(n+N^(1.99986d)) and a randomized Õ(n+N^(1.9602d)) algorithm, versus almost N^(2d) before.",
+  "tags": [
+    "Algorithms",
+    "Optimization"
+  ],
+  "take": "The headline looks tiny (1.99986 vs 2) and deterministic gains are tiny indeed. The real message is structural: this whole family of problems is now tied to one simpler building block, (min,+) convolution, so progress on that block automatically becomes progress here. That kind of reduction is how theory compresses many open problems into one. Preprint.",
+  "title": "Bounded integer programming: any speedup for (min,+) convolution carries over",
+  "when": "18 Nov 2026"
+}

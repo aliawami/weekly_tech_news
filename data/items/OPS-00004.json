@@ -1,0 +1,31 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-15",
+  "id": "OPS-00004",
+  "lang": "en",
+  "n": 4,
+  "order": 6,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "DEV Community: live report",
+      "url": "https://dev.to/saaro_net/kubecon-na-2026-live-the-identity-crisis-of-ai-agents-and-the-first-announcements-from-salt-lake-2fdg"
+    },
+    {
+      "label": "DEV Community: summary",
+      "url": "https://dev.to/saaro_net/kubecon-na-2026-kubernetes-becomes-the-operating-platform-for-production-ai-and-agents-17k5"
+    },
+    {
+      "label": "CNCF schedule announcement",
+      "url": "https://www.cncf.io/announcements/2026/08/10/cncf-reveals-kubecon-cloudnativecon-north-america-2026-schedule-adds-new-ai-inference-agentic-track/"
+    }
+  ],
+  "summary": "KubeCon NA ran 9-12 Nov in Salt Lake City. Blog coverage says Red Hat introduced OpenShift 5.0 with a built-in MCP server, Cloudsmith showed a registry for AI agent skills, and Uber's open-source Michelangelo AI platform was highlighted. Themes: AI inference, agent identity, platform engineering. Featured projects include vLLM, KServe, Ray and OpenTelemetry. I found no official CNCF post-event release notes.",
+  "tags": [
+    "DevOps",
+    "Kubernetes"
+  ],
+  "take": "The theme is consistent with last edition: Kubernetes wants to be where models are served and agents run. 'Agent identity' is the plain problem: when an AI agent calls your API, who is it, and what may it do? Expect this to become a standard security question. Details above come from community blogs, so the vendor claims are unchecked.",
+  "title": "KubeCon NA recap: Kubernetes pitched as the platform for production AI agents",
+  "when": "9-12 Nov 2026"
+}

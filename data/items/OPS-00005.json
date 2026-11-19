@@ -1,0 +1,29 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-19",
+  "human": "Whoever runs your Java servers must check the JDK build and patch. Red Hat and Ubuntu had no fix on 18 Nov per Tenable; verify your distribution's status yourself.",
+  "id": "OPS-00005",
+  "lang": "en",
+  "n": 5,
+  "opportunity": "If you run any Java service (Jenkins, Keycloak, Kafka, Elasticsearch), checking CPU flags and JVM build is a ten-minute job that makes you the person who knew first. Also read LRN-00004 for the underlying bug class.",
+  "order": 2,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "Tenable: Java4Shell FAQ (17-18 Nov 2026)",
+      "url": "https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability"
+    },
+    {
+      "label": "SecurityWeek: Java4Shell (18 Nov 2026)",
+      "url": "https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover/"
+    }
+  ],
+  "summary": "OpenJDK has a CPU-specific shortcut for decoding Base64 on x86-64 chips with AVX-512 VBMI (Intel Ice Lake and newer, AMD Zen 4 and newer). On invalid input it can write past the end of its output buffer. Calif (finder: Quang Luong) says this led to code execution in Keycloak, Jira, Confluence, Artifactory, Jenkins and PingFederate before login. Oracle shipped fixes on 17 Nov (for example 17.0.21.1, 21.0.13.1, 25.0.5.1). Oracle rates it CVSS 3.1 8.1; Calif says 9.2 on CVSS 4.0. ARM64 is not affected. As of 18 Nov, GreyNoise saw attempts but no confirmed success, and it was not in CISA's KEV list.",
+  "tags": [
+    "Security",
+    "Java"
+  ],
+  "take": "This is a classic memory-safety bug hiding inside a 'safe' language runtime: Java protects your code, not the native fast paths underneath it. Real exploitation needs per-application work, so panic is premature, but crashing servers is easy and attackers will scan. The odd detail is that it only bites on certain CPUs, which is why many people will wrongly assume they are fine. Calif's interim mitigation is the JVM flag -XX:-UseBASE64Intrinsics, but patch rather than rely on it.",
+  "title": "Java4Shell (CVE-2026-114938): a Base64 bug in OpenJDK can mean remote code execution",
+  "when": "17-18 Nov 2026"
+}

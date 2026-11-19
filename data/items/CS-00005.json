@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-19",
+  "id": "CS-00005",
+  "lang": "en",
+  "n": 5,
+  "order": 4,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2611.24526",
+      "url": "https://arxiv.org/abs/2611.24526"
+    }
+  ],
+  "summary": "arXiv:2611.24526 (Luo, Wang, Wang, Yu) gives two deterministic (2+ε)-approximation algorithms for Minimum Spanning Tree Interdiction, running in N^O(1/ε) time and respecting the original budget. The previous best factor was 4. The abstract also says that under the Small Set Expansion Hypothesis and P≠NP no deterministic polynomial-time (2-δ)-approximation exists, and it derives a (4+ε)-approximation for metric-TSP interdiction.",
+  "tags": [
+    "Algorithms",
+    "Graphs"
+  ],
+  "take": "Plain version: an 'interdiction' problem is a two-player game where an attacker spends a limited budget to damage a network so that your best plan gets as bad as possible. Approximation means 'not optimal, but provably within a factor of the optimum'. The interesting part is not the 2, it is the matching lower bound: the authors say you cannot do much better than 2 unless a famous conjecture fails. That is rare and tells you the problem is now nearly settled. Preprint, not yet peer reviewed.",
+  "title": "Spanning-tree interdiction: approximation factor improved from 4 to 2+ε, and shown nearly optimal",
+  "when": "18 Nov 2026"
+}

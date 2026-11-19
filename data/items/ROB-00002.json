@@ -1,0 +1,23 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-19",
+  "id": "ROB-00002",
+  "lang": "en",
+  "n": 2,
+  "order": 8,
+  "prefix": "ROB",
+  "sources": [
+    {
+      "label": "GitHub: General-Sequences/sequence-ai",
+      "url": "https://github.com/General-Sequences/sequence-ai"
+    }
+  ],
+  "summary": "General-Sequences/sequence-ai (created 17 Nov 2026, about 21 stars, Apache-2.0 per its README) is an open-source framework for running robot policies (openpi, LeRobot, GR00T, Octo) on a remote GPU over wide-area networks. The README describes CUDA-graph replay, batching several robots' requests, and keeping the TCP congestion window open across pauses so a 24 KB upload takes one round trip instead of two.",
+  "tags": [
+    "Robotics",
+    "Edge"
+  ],
+  "take": "The concept: big robot models do not fit on the robot, so the robot sends camera frames to a GPU and gets actions back, and latency becomes the real enemy. Worth knowing as a pattern, same as cloud-rendered games. Caveats: it is a 1-day-old repo with 21 stars, the performance numbers are the authors' own, and the company behind it sells GPUs, so it is also marketing. I only read the README.",
+  "title": "sequence-ai: serving robot brains from a remote GPU over the internet",
+  "when": "created 17 Nov 2026"
+}

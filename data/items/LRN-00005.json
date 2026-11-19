@@ -1,0 +1,19 @@
+{
+  "confidence": "background",
+  "edition": "2026-11-19",
+  "id": "LRN-00005",
+  "lang": "en",
+  "n": 5,
+  "opportunity": "Add a request id to your own app's API calls and logs. It turns 'it broke for a user' into something you can actually trace.",
+  "order": 10,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "Logs are time-stamped records of events ('payment 42 failed'). Metrics are numbers over time ('error rate 3%'). Traces follow one request across services ('this tap took 900 ms, 700 of them in the database'). Observability means you can ask new questions about a running system without shipping new code.",
+  "tags": [
+    "DevOps",
+    "Basics"
+  ],
+  "take": "Use metrics to notice a problem, traces to find where, and logs to learn why. Most beginners start with logs only and drown in text. Common mistake: collecting everything and paying for it. Start with three things: error rate, latency and a request id attached to every log line. On mobile, crash reporting and breadcrumbs play the same role, so the idea carries over to your Flutter and iOS apps.",
+  "title": "Observability: logs, metrics and traces, and what each answers",
+  "when": "concept"
+}

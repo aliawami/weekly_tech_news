@@ -1,0 +1,39 @@
+{
+  "count": 8,
+  "date": "2026-11-15",
+  "headline": "Flutter 3.50 is out: Material and Cupertino deprecated, CocoaPods clock ticking",
+  "id": "2026-11-15",
+  "kind": "sunday",
+  "lead": "A lean Sunday edition of 8 items. I opened Ollama's GitHub releases page (one item is confirmed); the rest rely on search results and some official pages I could only partly read. Disclosure: no item here is about Anthropic, but one rejected claim is.",
+  "no": 4,
+  "quiet": [
+    "Architecture: nothing newsworthy found.",
+    "General tech / quantum: nothing verified this week.",
+    "React: no verified news; search returned nothing current.",
+    "Local AI repos: GitHub connector is still not authorized, so no trending or star data. Ali must authorize it in the app.",
+    "Saudi: only a ranking and re-run cloud dates; no hard November launch confirmed.",
+    "AI models beyond Gemini 4 Hydrogen: Fable 5.2, Mythos 5.2 and Muse Ember were covered last edition."
+  ],
+  "rejected": [
+    {
+      "claim": "Anthropic has launched its IPO, valuation about $1.4 trillion, raising about $90.4 billion, prospectus at ipo.anthropic.com.",
+      "why": "One forum digest relaying 'foreign media'. No financial outlet, SEC filing or Anthropic page seen. Extraordinary claim; not published. Disclosure: it concerns Anthropic."
+    },
+    {
+      "claim": "Google launched 'Gemini Decision 1' and a Gemini Decisions API on 11 Nov.",
+      "why": "Appeared in one search summary; a follow-up search found no matching result."
+    },
+    {
+      "claim": "Gemini 4 Carbon rolled out to developers on 10 Nov.",
+      "why": "Single tracker summary; the announcement date of 28 Oct (AI-00008) is better sourced. Staged-access details unclear."
+    },
+    {
+      "claim": "Flutter has stopped testing on Intel Macs and will soon require Apple silicon.",
+      "why": "Appeared in one search summary; not on either page I read."
+    },
+    {
+      "claim": "CocoaPods trunk goes read-only in December 2026 (exact wording).",
+      "why": "Only Very Good Ventures says updates stop in December 2026; no CocoaPods source seen, so I used their wording."
+    }
+  ]
+}

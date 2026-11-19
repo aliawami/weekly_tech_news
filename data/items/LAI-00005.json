@@ -1,0 +1,28 @@
+{
+  "confidence": "unverified",
+  "edition": "2026-11-15",
+  "human": "Open github.com/ggml-org/llama.cpp/tags and check for a v1.0.0 tag. Also authorize the GitHub connector in the app so I can read repo data directly.",
+  "id": "LAI-00005",
+  "lang": "en",
+  "n": 5,
+  "order": 4,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "freakyjolly blog (claim)",
+      "url": "https://freakyjolly.com/llama-cpp-v1-0-guide/"
+    },
+    {
+      "label": "llama.cpp GitHub releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases"
+    }
+  ],
+  "summary": "A blog (freakyjolly, dated 14 Nov) says llama.cpp and ggml reached v1.0.0 on 13 Nov with semantic versioning, 35 deprecated functions removed and an FP8 KV cache. I read GitHub's releases page: it lists numbered builds up to b12411 on 15 Nov, and I saw no 1.0.0 tag in the part I could read (the page was cut off). The blog cites a Hugging Face post I did not open.",
+  "tags": [
+    "Local AI",
+    "llama.cpp"
+  ],
+  "take": "Treat as unverified. The numbered build scheme (bNNNN) is how llama.cpp has always shipped, one tag per merge, so a move to semantic versions would be real news, but one SEO-style blog is not proof. The KV cache stores past tokens' attention data so the model need not recompute it; FP8 would shrink it.",
+  "title": "llama.cpp '1.0.0' is claimed by one blog; GitHub shows only numbered builds",
+  "when": "13-15 Nov 2026"
+}

@@ -1,0 +1,32 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-15",
+  "human": "Check Apple's Swift 6.4 and Xcode 27 release notes before relying on any item here, especially the @State change.",
+  "id": "DEV-00006",
+  "lang": "en",
+  "n": 6,
+  "order": 5,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "AlternativeTo: Swift 6.4",
+      "url": "https://alternativeto.net/news/2026/9/swift-6-4-brings-better-interoperability-faster-performance-and-swift-build-by-default/"
+    },
+    {
+      "label": "InfoQ: Swift 6.4 beta features",
+      "url": "https://infoq.com/news/2026/06/swift-6-4-beta-features"
+    },
+    {
+      "label": "Kodeco: What's new in Swift 6.4",
+      "url": "https://www.kodeco.com/53754585-what-s-new-in-swift-6-4"
+    }
+  ],
+  "summary": "Secondary sources say Swift 6.4 ships with Xcode 27: async calls allowed inside defer bodies, a ~Sendable marker for types that must not cross threads, an anyAppleOS shorthand in availability checks, and an @C attribute for C interop. Swift Build becomes the default build system. One source says SwiftUI's @State is now a macro. I read search summaries only, not Apple's release notes.",
+  "tags": [
+    "Swift",
+    "iOS"
+  ],
+  "take": "Mostly quality-of-life, none described as breaking. Sendable means 'safe to hand to another thread'; the compiler keeps getting stricter about it, which is why old code gets warnings. The @State macro claim is the one to verify, since it touches almost every SwiftUI view. Pair with DEV-00003: the UIScene rule is the part that can actually block your build.",
+  "title": "Swift 6.4 and Xcode 27: what actually changed for app code",
+  "when": "Jun-Sep 2026"
+}

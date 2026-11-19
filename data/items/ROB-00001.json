@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-19",
+  "id": "ROB-00001",
+  "lang": "en",
+  "n": 1,
+  "opportunity": "MuJoCo runs on a laptop and the plugin supports simulation only. A cheap way to touch robotics without buying hardware, if you are curious.",
+  "order": 7,
+  "prefix": "ROB",
+  "sources": [
+    {
+      "label": "GitHub: google-deepmind/robotics-antigravity-plugin",
+      "url": "https://github.com/google-deepmind/robotics-antigravity-plugin"
+    }
+  ],
+  "summary": "The repo google-deepmind/robotics-antigravity-plugin was created 16 Nov 2026 and has about 118 stars (GitHub API). Its README says an agent writes a controller, tests it in MuJoCo simulation, and runs the same code on a real robot arm; simulation-only use needs no hardware. Examples include a cookie-sorting arm (I2RT YAM Pro) and prompts for LeRobot SO-101 and Franka arms.",
+  "tags": [
+    "Robotics",
+    "Agents"
+  ],
+  "take": "The idea is 'vibe coding for robots': describe the task, let an agent generate control code, rehearse it in a physics simulator. The simulator step is the honest part, since it catches crashes before hardware does. Expect demos to be easier than real kitchens: contact, friction and sensor noise are where such pipelines break. Early repo; treat it as a signal, not a product.",
+  "title": "Google DeepMind publishes a robotics plugin that lets a coding agent write and test robot controllers",
+  "when": "created 16 Nov 2026"
+}

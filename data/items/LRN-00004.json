@@ -1,0 +1,18 @@
+{
+  "confidence": "background",
+  "edition": "2026-11-19",
+  "id": "LRN-00004",
+  "lang": "en",
+  "n": 4,
+  "order": 9,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "A program stores data in buffers: fixed-size blocks of memory. A buffer overflow happens when code writes more than fits, spilling into neighbouring memory. Neighbours can hold other data or pointers that control what the program does next, so an attacker who controls the overflow can change behaviour or run their own code. Languages like Swift, Java and Rust check bounds for you; C and C++ often do not.",
+  "tags": [
+    "Security",
+    "Basics"
+  ],
+  "take": "Key idea for you as an iOS developer: 'safe language' means your own code is checked, but native libraries, runtimes and system frameworks underneath may not be. Java4Shell (OPS-00005) is exactly that: Java code is fine, a native shortcut in the runtime is not. Rule of thumb: bounds checking, address randomisation and sandboxing make exploits harder, not impossible. Memory-unsafe code remains a major source of serious vulnerabilities.",
+  "title": "Memory safety: why one buffer overflow can own a server",
+  "when": "concept"
+}

@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-15",
+  "id": "LAI-00006",
+  "lang": "en",
+  "n": 6,
+  "opportunity": "If your Mac has 64 GB or more, try Ripple Preview against your own code tasks and publish honest numbers.",
+  "order": 3,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "Ollama GitHub releases",
+      "url": "https://github.com/ollama/ollama/releases"
+    }
+  ],
+  "summary": "I read Ollama's GitHub releases page. v0.40.16 (marked Latest, 9 Nov) adds Ripple Preview (65B dense model for agentic coding, ollama run ripple-preview) and cuts Qwen3.8 Flash Next memory use by about 27 GiB on Apple silicon. Also: /v1/responses no longer truncates silently, and ollama launch claude routes Claude Code to the selected model. A v0.40.17 release candidate (10 Nov) adds concurrent MLX generation.",
+  "tags": [
+    "Local AI",
+    "Ollama"
+  ],
+  "take": "This settles the version confusion from LAI-00004: the latest stable tag on GitHub is v0.40.16. A 65B dense model needs a lot of memory (roughly 40 GB or more when quantized, my estimate), so it is for big-RAM Macs. The memory fix is the bigger news for ordinary laptops. Silent truncation is a classic bug: the server drops part of your prompt and answers anyway.",
+  "title": "Ollama v0.40.16: Ripple Preview coding model and big Apple-silicon memory savings",
+  "when": "9-10 Nov 2026"
+}

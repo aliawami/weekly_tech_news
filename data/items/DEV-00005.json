@@ -1,0 +1,30 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-15",
+  "human": "Open the official 3.50 release notes and the Material migration guide before upgrading. Test an Xcode 27 build; I cannot run your projects. Earlier crash-symbol worries (DEV-00004) are not resolved by this item.",
+  "id": "DEV-00005",
+  "lang": "en",
+  "n": 5,
+  "opportunity": "Upgrade one small Flutter app on a branch, run the dart fix migration, and write down what breaks. A migration checklist is useful to others.",
+  "order": 1,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Flutter docs: what's new",
+      "url": "https://docs.flutter.dev/release/whats-new"
+    },
+    {
+      "label": "Very Good Ventures: Flutter 3.50 and Dart 3.14",
+      "url": "https://verygood.ventures/blog/flutter-3-50-dart-3-14/"
+    }
+  ],
+  "summary": "Flutter's docs list Release 3.50 on 11 Nov 2026 (I read the page, but its tail was truncated, so the date rests partly on an extracted summary). Very Good Ventures reports that the built-in Material and Cupertino libraries are now deprecated in favor of standalone material_ui and cupertino_ui packages, with a fix command (dart fix --apply --code=migrate_design_widgets). It also says CocoaPods stops accepting updates in December 2026, Flutter 3.50 warns when Swift Package Manager is off, and it is the first stable release since Xcode 27. The legacy dart:html, dart:js and package:js libraries are deprecated too.",
+  "tags": [
+    "Flutter",
+    "Dart",
+    "iOS"
+  ],
+  "take": "Update to last edition: I rejected 'Flutter 3.50 expected in November' as blog-only; it is now on the official docs. 'Deprecated' is not 'removed', so nothing breaks today, but new projects already use the new packages. The real deadline is CocoaPods: a package manager is the tool that downloads and links native iOS dependencies, and Swift Package Manager is Apple's built-in replacement. If your plugins still need Pods, plan the move now.",
+  "title": "Flutter 3.50 and Dart 3.14 ship: Material and Cupertino deprecated, CocoaPods deadline",
+  "when": "11 Nov 2026"
+}

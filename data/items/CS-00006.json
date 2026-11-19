@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-19",
+  "id": "CS-00006",
+  "lang": "en",
+  "n": 6,
+  "order": 5,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2611.05982",
+      "url": "https://arxiv.org/abs/2611.05982"
+    }
+  ],
+  "summary": "arXiv:2611.05982 (Soh Kumabe, single author) gives a deterministic O*(2^O(k)) algorithm for Minimum Bisection, where k is the cut size, and it also counts all feasible bisections. The abstract says this improves the earlier 2^O(k log k) bound of Cygan et al., which itself improved a 2^O(k^3) algorithm. The same techniques with color coding give O*(2^O(k)) for Matching Cut. The paper introduces a new edge-unbreakable decomposition.",
+  "tags": [
+    "Algorithms",
+    "Parameterized"
+  ],
+  "take": "Minimum Bisection means splitting a graph into two equal halves while cutting as few edges as possible; it is NP-hard, so theorists ask: if the answer k is small, can it be fast? That is 'fixed-parameter tractable' (FPT). Going from k log k to k in the exponent removes a long-standing gap. Nobody will ship this code, since constants are huge, but it is how the theory of graph partitioning (think chip layout, load balancing) moves forward. Preprint.",
+  "title": "Minimum Bisection solved in single-exponential time in the cut size",
+  "when": "4 Nov 2026"
+}
