@@ -1,0 +1,20 @@
+{
+  "confidence": "background",
+  "edition": "2026-11-26",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00007",
+  "lang": "en",
+  "n": 7,
+  "order": 12,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "The kernel is the core of the operating system; programs reach hardware and the network through it. eBPF lets you load small, verified programs into a running Linux kernel to watch or filter what happens, without rebooting. A virtual patch is a rule that blocks the dangerous input or action while the vulnerable software is still running.",
+  "tags": [
+    "Learn",
+    "Security",
+    "Linux"
+  ],
+  "take": "Use it to buy time, not to skip the real patch: the bug is still there and a different input may get around the rule. You may already know the web version, a web application firewall rule. Many monitoring and network tools now use eBPF because it sees everything without changing application code.",
+  "title": "eBPF and virtual patching: blocking a bug before you can fix it",
+  "when": "concept"
+}

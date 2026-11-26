@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-26",
+  "id": "AI-00017",
+  "lang": "en",
+  "n": 17,
+  "order": 6,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "OpenAI: GPT-6 protein design",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+    }
+  ],
+  "summary": "OpenAI reports lab tests of protein designs from its GPT-6 models. In one set, 35 of 322 small binders (10.9%) bound their targets across five targets. In another, 75 of 88 designs bound MDM2, but only 8 of 59 bound PD-1. OpenAI says predicting full protein structure remains a clear weakness, and the pipeline relied on specialised models to filter candidates. The work is described in OpenAI's own preprint.",
+  "tags": [
+    "AI",
+    "Science"
+  ],
+  "take": "Confirmed means OpenAI says it, not that others reproduced it. The interesting part is that a general model does work that needed purpose-built tools, with those tools still checking the output. Binding is the first step of a very long road to a medicine. The pattern to copy: a generator proposes, an independent checker filters, reality decides.",
+  "title": "OpenAI says GPT-6 models can design proteins that bind in the lab",
+  "when": "24 Nov 2026"
+}

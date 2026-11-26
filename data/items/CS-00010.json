@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-26",
+  "id": "CS-00010",
+  "lang": "en",
+  "n": 10,
+  "order": 10,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2611.31738",
+      "url": "https://arxiv.org/abs/2611.31738"
+    }
+  ],
+  "summary": "arXiv:2611.31738 (Mingyu Xiao) gives an O(1.9967^n) algorithm for Directed Multiway Cut, and O*(1.9985^n) for the weighted version, where n is the number of vertices. The abstract says this answers the question of beating the trivial 2^n bound. The paper's note says an initial version was presented at ESA 2024.",
+  "tags": [
+    "Algorithms",
+    "Graphs"
+  ],
+  "take": "Do not read the posting date as the discovery date: an earlier version appeared in 2024. The problem is cutting a directed network so that chosen terminals can no longer reach each other. Beating 2^n at all shows that brute force is not optimal here, even if the gain is tiny (see LRN-00008).",
+  "title": "Directed Multiway Cut solved faster than trying every vertex subset",
+  "when": "posted 24 Nov 2026"
+}

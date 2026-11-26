@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-26",
+  "id": "CS-00009",
+  "lang": "en",
+  "n": 9,
+  "order": 9,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2611.32605",
+      "url": "https://arxiv.org/abs/2611.32605"
+    }
+  ],
+  "summary": "arXiv:2611.32605 (Aggarwal, Morolia) claims the first single-exponential-time algorithm for the exact Closest Vector Problem in the ℓp norm for 1 < p < 2. Before, this was known for the ordinary Euclidean norm, or with an extra promise about the target. The abstract says the question had been open since 2010, and also gives 2^(O(n)) time for the shortest-vector problem for every p in [1,2).",
+  "tags": [
+    "Algorithms",
+    "Lattices"
+  ],
+  "take": "A lattice is an endless regular grid of points in many dimensions; the problem is finding the grid point nearest a target. It underlies much post-quantum cryptography. This does not break anything: exponential time in the dimension is still hopeless at cryptographic sizes. 'Open since 2010' is the authors' wording and the paper is not peer reviewed.",
+  "title": "Closest Vector Problem: first single-exponential exact algorithm claimed for norms between 1 and 2",
+  "when": "24 Nov 2026"
+}

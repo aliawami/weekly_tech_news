@@ -1,0 +1,21 @@
+{
+  "confidence": "background",
+  "edition": "2026-11-22",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00006",
+  "lang": "en",
+  "n": 6,
+  "opportunity": "Log tokens per finished task in your own agent tools for a week. A post with real numbers from a Flutter project would stand out.",
+  "order": 7,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "Price per token is what the API charges for each piece of text in and out. Cost per task is what you actually pay to get one job done: all the tokens across every step, retry and tool call until the result is correct. A model with cheaper tokens that thinks longer, writes more or needs three attempts can cost more per task than a pricier model that finishes in one pass.",
+  "tags": [
+    "Learn",
+    "AI",
+    "Cost"
+  ],
+  "take": "This week all three labs moved their marketing from token prices to cost per task (OpenAI's Sol at 'one-fifth the cost', Google's Neon '32% lower than Carbon'). That is the right metric, but they measure it on their own benchmarks. Measure it on your own work: count total tokens per finished task, and count a wrong answer as a failure, not as a cheap success. Cached input (repeated context such as a codebase) is often discounted 80-95%, which matters a lot for coding agents.",
+  "title": "Cost per task vs price per token: why the cheaper model can cost more",
+  "when": "concept"
+}

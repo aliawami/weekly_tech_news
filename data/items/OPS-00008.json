@@ -1,0 +1,32 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-26",
+  "id": "OPS-00008",
+  "lang": "en",
+  "n": 8,
+  "order": 4,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "OpenAI: Introducing Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo/"
+    },
+    {
+      "label": "GitHub: shirudo-dev/shirudo",
+      "url": "https://github.com/shirudo-dev/shirudo"
+    },
+    {
+      "label": "shirudo.dev",
+      "url": "https://shirudo.dev/"
+    }
+  ],
+  "summary": "OpenAI announced Shirudo, an open-source eBPF-based runtime that protects running Linux systems while patches roll out. In OpenAI's controlled test, a Codex-written shield blocked a Java4Shell attempt (see OPS-00005) against a running Elasticsearch without a restart. The README calls it pre-release: production targets need special kernel patches and a TPM 2.0 chip. GitHub API: about 2,300 stars, repo created 13 Oct, BSD-2-Clause.",
+  "tags": [
+    "Security",
+    "eBPF",
+    "Linux"
+  ],
+  "take": "The idea matters more than the product today: attackers move in hours, patching takes weeks, so you put a small filter in front of the bug in between. AI makes writing that filter fast, and a wrong filter in the kernel path can break things just as fast. With custom kernel patches required, this is not for your servers yet. Try it in the VM quickstart if curious. See LRN-00007 for the concept.",
+  "title": "Shirudo: OpenAI and Cisco back a tool that blocks exploits on running Linux systems",
+  "when": "23 Nov 2026"
+}

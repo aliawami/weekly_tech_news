@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-26",
+  "id": "CS-00008",
+  "lang": "en",
+  "n": 8,
+  "opportunity": "Relearning exercise: write the O(n²) table version, then the O(n log n) 'patience sorting' version, and compare memory.",
+  "order": 8,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2611.31831",
+      "url": "https://arxiv.org/abs/2611.31831"
+    }
+  ],
+  "summary": "arXiv:2611.31831 (Matsumoto, Kiyomi) gives deterministic algorithms that find the length of a longest increasing subsequence, and can output one, in O(n^(2+ε)) time using o(√n) bits of working memory: O(√n / 2^(δ√log n)). The abstract says this answers an open question by Kiyomi and co-authors. 12 pages, preprint.",
+  "tags": [
+    "Algorithms",
+    "Space"
+  ],
+  "take": "Longest increasing subsequence is a classic interview problem: the usual solution is O(n log n) time but keeps an array that can grow with n. This asks the opposite question: how little memory can you use if you accept more time? Square root looked like a natural wall and the authors say it is not. You will not use it in an app; the time-for-memory trade is the idea to keep.",
+  "title": "Longest increasing subsequence solved using less than square-root memory",
+  "when": "24 Nov 2026"
+}

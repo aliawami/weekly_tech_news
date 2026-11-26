@@ -1,0 +1,24 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-26",
+  "id": "AI-00018",
+  "lang": "en",
+  "n": 18,
+  "order": 7,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "The Decoder",
+      "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/"
+    }
+  ],
+  "summary": "The Decoder, citing the Financial Times and its three unnamed sources, reports that Nvidia told partners including Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia. It follows new US export rules meant to stop Chinese firms renting compute abroad; cloud providers have 90 days to apply for a licence. No company confirmation is reported, and it is unclear whether the pause is temporary.",
+  "tags": [
+    "AI",
+    "Chips",
+    "Cloud"
+  ],
+  "take": "Included because it changes where you can rent GPUs. Compute is now licensed by location and by who the end user is. If your product depends on a GPU region in these countries, have a second region ready. Do not read more into it until Nvidia or the regulator says something on the record.",
+  "title": "Nvidia reportedly pauses AI server shipments to four Southeast Asian countries",
+  "when": "26 Nov 2026"
+}

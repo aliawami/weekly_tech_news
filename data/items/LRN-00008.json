@@ -1,0 +1,19 @@
+{
+  "confidence": "background",
+  "edition": "2026-11-26",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00008",
+  "lang": "en",
+  "n": 8,
+  "order": 13,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "Many problems can be solved by trying every subset of n things, which is 2^n tries. For some of them no efficient method is known, so progress means lowering the base of the exponent. At n = 100, 1.9967^n is only about 15% fewer steps than 2^n; at n = 1,000 it is about 5 times fewer (my arithmetic).",
+  "tags": [
+    "Learn",
+    "Algorithms"
+  ],
+  "take": "The speedup is nearly useless in practice. The point is the proof that 2^n is not a wall, which often opens the door to bigger improvements. In your own code the same lesson is simpler: changing the growth rate beats tuning constants, but check the real input size before choosing the clever algorithm.",
+  "title": "Why theorists celebrate going from 2^n to 1.9967^n",
+  "when": "concept"
+}

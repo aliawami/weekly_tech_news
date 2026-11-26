@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-26",
+  "human": "Anyone building it needs real hardware testing and should read the safety document first.",
+  "id": "ROB-00003",
+  "lang": "en",
+  "n": 3,
+  "order": 14,
+  "prefix": "ROB",
+  "sources": [
+    {
+      "label": "GitHub: YaolinDong/infrabot",
+      "url": "https://github.com/YaolinDong/infrabot"
+    }
+  ],
+  "summary": "The GitHub repo YaolinDong/infrabot (created 22 Nov, about 25 stars, Apache-2.0) publishes a 4.63 kg arm driven by an STM32H743 microcontroller that runs a 1 kHz control loop, with mechanical CAD, board files, firmware, a C++/Python SDK and a ROS 2 driver. The README says one person maintains it, this is the first release, and reach, payload and repeatability have not been measured.",
+  "tags": [
+    "Robotics",
+    "Open hardware",
+    "Embedded"
+  ],
+  "take": "A good specimen for learning how a robot is layered: fast safety-critical control on the microcontroller, planning on the PC, Ethernet in between. It is the same split as keeping time-critical work out of your UI thread. Do not buy parts on the strength of this yet; unmeasured payload and repeatability are the two numbers that matter.",
+  "title": "InfraBot: an open seven-axis robot arm with CAD, firmware and ROS 2 driver",
+  "when": "created 22 Nov 2026"
+}

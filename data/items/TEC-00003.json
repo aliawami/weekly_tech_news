@@ -1,0 +1,32 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-22",
+  "id": "TEC-00003",
+  "lang": "en",
+  "n": 3,
+  "order": 2,
+  "prefix": "TEC",
+  "sources": [
+    {
+      "label": "Bloomberg Government",
+      "url": "https://news.bgov.com/bloomberg-government-news/nvidia-stops-selling-ai-chips-to-china-despite-us-approval"
+    },
+    {
+      "label": "Reuters via Daily Sun",
+      "url": "https://www.daily-sun.com/world/909947"
+    },
+    {
+      "label": "Fox Business",
+      "url": "https://www.foxbusiness.com/fox-news-tech/nvidia-halts-china-ai-chip-shipments-despite-us-approval"
+    }
+  ],
+  "summary": "On Nvidia's 17 Nov earnings call, interim CEO Colette Kress said the company is no longer shipping licensed Hopper data-center products (including the H200) to China, and that its guidance includes none. Nvidia sold $2.4B of them to China in the quarter ended 25 Oct. She did not say why or whether the halt is permanent. Reports point to Beijing restricting H200 imports. Bloomberg and Reuters report Q3 revenue near $116B, and Q4 guidance of about $130B excluding China.",
+  "tags": [
+    "Tech",
+    "Nvidia",
+    "China"
+  ],
+  "take": "Nvidia had the US export licenses. China blocked the imports. That pushes Chinese labs further toward domestic chips, and Chinese open-weight models (Qwen, Hy4, DeepSeek) will increasingly be trained on non-Nvidia hardware. For Saudi Arabia this is mildly positive: export-licensed GPU capacity that would have gone to China becomes available to other buyers, including Gulf data centers.",
+  "title": "Nvidia stops shipping US-approved H200 chips to China and removes China from its forecast",
+  "when": "17 Nov 2026"
+}

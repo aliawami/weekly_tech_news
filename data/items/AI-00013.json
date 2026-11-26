@@ -1,0 +1,36 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-22",
+  "id": "AI-00013",
+  "lang": "en",
+  "n": 13,
+  "order": 4,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Google blog: Introducing Gemini 4 Neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    },
+    {
+      "label": "Antigravity blog",
+      "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+    },
+    {
+      "label": "9to5Google",
+      "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/"
+    },
+    {
+      "label": "Android Headlines (pricing change)",
+      "url": "https://androidheadlines.com/2026/11/google-gemini-4-neon-release-pricing-features.html"
+    }
+  ],
+  "summary": "I read Google's blog post. Gemini 4 Neon sits between Carbon (hardest work) and Hydrogen (fast, everyday). It is rolling out in the Gemini API (AI Studio, Android Studio), Gemini for business, Antigravity and the Gemini app for Pro and Ultra subscribers. API: $3 per million input tokens, $0.15 cached, $15 output, 1M-token context. Google claims #1 on the Artificial Analysis Coding Agent Index (58.6), #3 on its Intelligence Index (61), and a cost per task 32% below Carbon's. In Antigravity, Neon can act as the planner directing parallel Hydrogen sub-agents.",
+  "tags": [
+    "AI",
+    "Models",
+    "Google"
+  ],
+  "take": "This is the fourth Gemini 4 model in about a month (Argon, Carbon, Hydrogen, Neon), so the pattern from AI-00009 is now standard: a strong planner model directs cheap worker models. The benchmarks are Google's own claims. Android Studio availability matters to you: it is the first of these models built into a mobile IDE on day one. The press (Android Headlines) reports Carbon's introductory price ends on 1 Dec, which would make Neon cheaper than Carbon; that date is not on the page I read.",
+  "title": "Google's Gemini 4 Neon: the middle model, and Google says it is #1 for coding agents",
+  "when": "18 Nov 2026"
+}

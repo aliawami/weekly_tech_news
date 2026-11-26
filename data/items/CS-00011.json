@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-26",
+  "id": "CS-00011",
+  "lang": "en",
+  "n": 11,
+  "order": 11,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2611.20088",
+      "url": "https://arxiv.org/abs/2611.20088"
+    }
+  ],
+  "summary": "arXiv:2611.20088 (Dürr, Merino, Węgrzycki, Yingchareonthawornchai) claims an online binary search tree that serves any access sequence avoiding a fixed permutation pattern in linear total time, which matches the lower bound, without knowing the pattern in advance. The authors say it answers an open problem from 2016. The previous online bound was superlinear. Submitted to STOC 2027, not yet accepted.",
+  "tags": [
+    "Data structures",
+    "Trees"
+  ],
+  "take": "A normal balanced tree costs about log n per lookup whatever you ask for. Some access sequences have hidden order, and a good self-adjusting tree can exploit it to average constant cost. This is progress around the long-standing question of how adaptive a search tree can be. 'Online' means it decides without seeing future requests, which is the hard and realistic case.",
+  "title": "Binary search trees that adapt optimally to patterned access",
+  "when": "15 Nov 2026"
+}

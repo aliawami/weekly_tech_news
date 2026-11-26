@@ -1,0 +1,33 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-26",
+  "human": "Whoever runs your servers: check 'nginx -v' and the distro advisory, then upgrade or turn HTTP/2 off.",
+  "id": "OPS-00006",
+  "lang": "en",
+  "n": 6,
+  "opportunity": "If you or a client run NGINX, a same-day check plus a short written report is cheap, visible work.",
+  "order": 1,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "nginx.org security advisories",
+      "url": "https://nginx.org/en/security_advisories.html"
+    },
+    {
+      "label": "Wiz: NGINX HTTP/2 RCE",
+      "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"
+    },
+    {
+      "label": "Rapid7: CVE-2026-123007",
+      "url": "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed/"
+    }
+  ],
+  "summary": "nginx.org lists CVE-2026-123007 and CVE-2026-123633, both HTTP/2 bugs, as fixed in 1.30.7 and 1.31.9. A newer advisory there (CVE-2026-132779, high CPU use with TLS 1.3 early data) is fixed only in 1.30.8 and 1.31.10. Wiz rates the two HTTP/2 bugs 9.2 (CVSS 4.0) and says 123007 is exploitable in default configurations with HTTP/2 on. Rapid7 links a public proof of concept; its tested attack needed HTTP/2 with TLS and about 128 GB of traffic. Neither reports real-world exploitation.",
+  "tags": [
+    "Security",
+    "NGINX"
+  ],
+  "take": "NGINX sits in front of a huge share of apps, so assume yours is affected until you check. The 128 GB requirement makes the demonstrated attack slow and noisy, not impossible. If you cannot upgrade today, Wiz's workaround is 'http2 off'. Linux distributions often backport fixes without changing the version number, so read your distro's advisory too.",
+  "title": "NGINX HTTP/2 flaws can allow remote code execution; upgrade to 1.30.8 or 1.31.10",
+  "when": "18 Nov 2026 onward"
+}
