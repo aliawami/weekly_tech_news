@@ -1,0 +1,33 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "human": "Build one app with Xcode 27 on a branch and open it in the iPhone Duo simulator, closed and open.",
+  "id": "DEV-00008",
+  "lang": "en",
+  "n": 8,
+  "opportunity": "A paid 'April-ready' check for small teams: UIScene, SwiftPM, and a two-screen layout pass.",
+  "order": 4,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Apple: submissions open (SDK minimums)",
+      "url": "https://developer.apple.com/news/?id=k1mtkt1k"
+    },
+    {
+      "label": "Apple: iPhone Duo",
+      "url": "https://developer.apple.com/news/?id=kkphp5qo"
+    },
+    {
+      "label": "Apple releases",
+      "url": "https://developer.apple.com/news/releases/"
+    }
+  ],
+  "summary": "Apple's 9 September post says that starting April 2027, iOS and iPadOS apps uploaded to App Store Connect must be built with the iOS 27 SDK or later. Apple also says submissions from April 2027 need iPhone Duo screenshots. No exact day is given. Xcode 27.3 beta 2 appeared on 16 November.",
+  "tags": [
+    "iOS",
+    "App Store"
+  ],
+  "take": "Follow-up to DEV-00003: the April 2027 date I could not confirm is now confirmed from Apple. DEV-00003 also reported that an app built with this SDK will not launch unless it adopts the UIScene lifecycle; if so, this is a real deadline, about four months away. iPhone Duo also means layouts must survive a screen that changes size.",
+  "title": "Apple: from April 2027, uploads need the iOS 27 SDK, and iPhone Duo screenshots",
+  "when": "from April 2027"
+}

@@ -1,0 +1,26 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "human": "Check whether any script or app of yours lets a model call Workspace APIs, and read the new AI tools terms before accepting them.",
+  "id": "AI-00020",
+  "lang": "en",
+  "n": 20,
+  "opportunity": "Migrating small companies' Workspace automations to MCP or the CLI before February is concrete, short work.",
+  "order": 7,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+    }
+  ],
+  "summary": "Google made its Workspace MCP servers and CLI generally available and says AI agents must use them instead of calling Workspace REST APIs directly, with technical enforcement from 1 February 2027. MCP covers Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat and Tasks. Usage tiers start with Gmail, Drive and Calendar; billing above free daily allowances begins 1 April 2027, and Google says over 99% of active developers fall in the no-cost Standard tier.",
+  "tags": [
+    "AI agents",
+    "Google",
+    "MCP"
+  ],
+  "take": "MCP (Model Context Protocol) is a standard socket that lets an AI model discover and call tools. Google is turning it from a convenience into a gate: one door where it can apply limits, admin controls and billing to agents. Expect other platforms to copy this. If your agent reads Gmail or Drive through REST, it now has an end date.",
+  "title": "Google: AI agents must reach Workspace data through MCP or its CLI, not raw REST APIs",
+  "when": "announced 24 Nov 2026; enforced 1 Feb 2027"
+}

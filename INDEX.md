@@ -22,6 +22,9 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | AI-00016 | Claude Ship: agents that review, fix and approve pull requests | [2026-11-26](editions/2026-11-26.md) | Confirmed |
 | AI-00017 | OpenAI says GPT-6 models can design proteins that bind in the lab | [2026-11-26](editions/2026-11-26.md) | Confirmed |
 | AI-00018 | Nvidia reportedly pauses AI server shipments to four Southeast Asian countries | [2026-11-26](editions/2026-11-26.md) | Reported |
+| AI-00019 | Check your model IDs today: Gemini 2.5 gets rerouted on 1 December | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| AI-00020 | Google: AI agents must reach Workspace data through MCP or its CLI, not raw REST APIs | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| ARC-00001 | Agoda reorganised one service into business modules; reviews got faster without microservices | [2026-11-29](editions/2026-11-29.md) | Reported |
 | CS-00001 | A shortest-path algorithm that beats Dijkstra on sparse graphs | [2026-11-05](editions/2026-11-05.md) | Reported |
 | CS-00002 | A student disproved a 40-year-old hash table conjecture | [2026-11-05](editions/2026-11-05.md) | Reported |
 | CS-00003 | Follow-up: the Dijkstra-beating shortest-path bound improved again (arXiv, Feb 2026) | [2026-11-12](editions/2026-11-12.md) | Reported |
@@ -39,12 +42,17 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | DEV-00004 | Flutter 3.47.9 reportedly loses Dart function names in iOS crash reports under Xcode 27 | [2026-11-08](editions/2026-11-08.md) | Unverified |
 | DEV-00005 | Flutter 3.50 and Dart 3.14 ship: Material and Cupertino deprecated, CocoaPods deadline | [2026-11-15](editions/2026-11-15.md) | Reported |
 | DEV-00006 | Swift 6.4 and Xcode 27: what actually changed for app code | [2026-11-15](editions/2026-11-15.md) | Reported |
+| DEV-00007 | CocoaPods stops accepting new versions this Wednesday, 2 December | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| DEV-00008 | Apple: from April 2027, uploads need the iOS 27 SDK, and iPhone Duo screenshots | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | KSA-00001 | هيوماين وكورا سيستمز تتعاونان على نظام تشغيل لينكس مبني على الذكاء الاصطناعي | [2026-11-05](editions/2026-11-05.md) | Reported |
 | KSA-00002 | مايكروسوفت: منطقة Saudi Arabia East السحابية مُعلنة للإتاحة في نوفمبر 2026 | [2026-11-08](editions/2026-11-08.md) | Reported |
 | KSA-00003 | مركز بيانات xAI وهيوماين بقدرة 500 ميجاواط: خبر قديم يُعاد تداوله | [2026-11-08](editions/2026-11-08.md) | Reported |
 | KSA-00004 | السعودية تتقدم في تصنيف IMD للذكاء الاصطناعي: الثانية عالمياً في الأمن السيبراني | [2026-11-15](editions/2026-11-15.md) | Reported |
 | KSA-00005 | متابعة: منطقة Azure السعودية ومنطقة AWS الأولى ما زالتا بلا تأكيد إطلاق | [2026-11-15](editions/2026-11-15.md) | Unverified |
 | KSA-00006 | المملكة الأولى عالمياً في الخدمات الحكومية الرقمية ورابعة في مؤشر الأمم المتحدة لتطور الحكومة الإلكترونية | [2026-11-22](editions/2026-11-22.md) | Reported |
+| KSA-00007 | وكيل ذكاء اصطناعي لكل مستفيد عبر «توكلنا» في فبراير 2027 | [2026-11-29](editions/2026-11-29.md) | Reported |
+| KSA-00008 | متابعة: منطقة Azure السعودية ما زالت بحالة «معاينة» قبل نهاية نوفمبر | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| KSA-00009 | «هيوماين» تطلق منصة صوتية تفهم اللهجات العربية | [2026-11-29](editions/2026-11-29.md) | Reported |
 | LAI-00001 | Ollama v0.40.14 and llama.cpp b12121 ship, with NVFP4 and MLX work continuing | [2026-11-05](editions/2026-11-05.md) | Reported |
 | LAI-00002 | Gemma 4 and Qwen 3.x are the models people recommend for laptops | [2026-11-05](editions/2026-11-05.md) | Reported |
 | LAI-00003 | Tencent Hy4 Preview: 770B open weights, but not for laptops | [2026-11-08](editions/2026-11-08.md) | Reported |
@@ -52,6 +60,8 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | LAI-00005 | llama.cpp '1.0.0' is claimed by one blog; GitHub shows only numbered builds | [2026-11-15](editions/2026-11-15.md) | Unverified |
 | LAI-00006 | Ollama v0.40.16: Ripple Preview coding model and big Apple-silicon memory savings | [2026-11-15](editions/2026-11-15.md) | Confirmed |
 | LAI-00007 | Follow-up: llama.cpp v1.0.0 is a real milestone release, not an auto-numbered build | [2026-11-19](editions/2026-11-19.md) | Confirmed |
+| LAI-00008 | Inkling 2 Mini runs on a 32 GB Mac; llama.cpp v1.1.0 and Ollama 0.40.19 support it | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| LAI-00009 | ramgod: run a model bigger than your Mac's memory by streaming its experts from SSD | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | LRN-00001 | MVC, MVVM, VIPER: one problem, three answers | [2026-11-05](editions/2026-11-05.md) | Background |
 | LRN-00002 | Idempotency: why the same request twice must be safe | [2026-11-12](editions/2026-11-12.md) | Background |
 | LRN-00003 | CAP theorem: what a distributed database gives up when the network breaks | [2026-11-12](editions/2026-11-12.md) | Background |
@@ -68,9 +78,13 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | OPS-00006 | NGINX HTTP/2 flaws can allow remote code execution; upgrade to 1.30.8 or 1.31.10 | [2026-11-26](editions/2026-11-26.md) | Confirmed |
 | OPS-00007 | Drupal is being attacked now; PHP and Apache also shipped critical fixes | [2026-11-26](editions/2026-11-26.md) | Confirmed |
 | OPS-00008 | Shirudo: OpenAI and Cisco back a tool that blocks exploits on running Linux systems | [2026-11-26](editions/2026-11-26.md) | Confirmed |
+| OPS-00009 | Claude Code's "don't ask again" can save your passwords into a file that ends up public | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| OPS-00010 | AWS Lambda functions can now run for 30 minutes instead of 15 | [2026-11-29](editions/2026-11-29.md) | Reported |
 | ROB-00001 | Google DeepMind publishes a robotics plugin that lets a coding agent write and test robot controllers | [2026-11-19](editions/2026-11-19.md) | Confirmed |
 | ROB-00002 | sequence-ai: serving robot brains from a remote GPU over the internet | [2026-11-19](editions/2026-11-19.md) | Reported |
 | ROB-00003 | InfraBot: an open seven-axis robot arm with CAD, firmware and ROS 2 driver | [2026-11-26](editions/2026-11-26.md) | Confirmed |
+| ROB-00004 | Embo raises a $110M seed to build one 'world model' brain for robots | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| ROB-00005 | A 1M-parameter language model writing stories on an ESP32-S3 chip | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | TEC-00001 | Quantum computing in 2026: error correction is the story, the rest is noise | [2026-11-05](editions/2026-11-05.md) | Reported |
 | TEC-00002 | Jensen Huang resigns as Nvidia CEO; CFO Colette Kress is interim CEO | [2026-11-22](editions/2026-11-22.md) | Confirmed |
 | TEC-00003 | Nvidia stops shipping US-approved H200 chips to China and removes China from its forecast | [2026-11-22](editions/2026-11-22.md) | Reported |

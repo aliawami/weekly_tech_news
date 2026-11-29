@@ -1,0 +1,42 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "human": "Run: ollama run inkling-2-mini (about 20 GB download). I cannot benchmark your machine.",
+  "id": "LAI-00008",
+  "lang": "en",
+  "n": 8,
+  "opportunity": "If you have a 32 GB Mac, test it on real Flutter tasks and publish pass rate and tokens per second. Honest Mac numbers are still scarce.",
+  "order": 5,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "Hugging Face model card",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "label": "Ollama library",
+      "url": "https://ollama.com/library/inkling-2-mini"
+    },
+    {
+      "label": "llama.cpp v1.1.0",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0"
+    },
+    {
+      "label": "Ollama v0.40.19",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19"
+    },
+    {
+      "label": "MLX v0.32.5",
+      "url": "https://github.com/ml-explore/mlx/releases/tag/v0.32.5"
+    }
+  ],
+  "summary": "Thinking Machines released Inkling 2 Mini on 20 November under Apache 2.0: 26.4B parameters, 3.4B active, about 20 GB, for Macs with 32 GB or more. llama.cpp v1.1.0 (26 November) adds the Inkling 2 family and deprecates the old llama_batch API. Ollama 0.40.18 and 0.40.19 speed it up on Metal, and MLX v0.32.5 shipped on 25 November.",
+  "tags": [
+    "Local AI",
+    "Open weights",
+    "Mac"
+  ],
+  "take": "It is a 'looped' model: the middle layers run three times per token, so you get more thinking from the same stored weights, paid for in compute (5.4B effective per token). Its benchmark scores are the maker's own table, with some third-party index rows. The interesting part is a coding-capable model that fits an ordinary Pro laptop. If you call llama.cpp from Swift, plan the move to llama_batch_ext.",
+  "title": "Inkling 2 Mini runs on a 32 GB Mac; llama.cpp v1.1.0 and Ollama 0.40.19 support it",
+  "when": "20-26 Nov 2026"
+}

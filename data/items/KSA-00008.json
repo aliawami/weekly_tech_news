@@ -1,0 +1,29 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "human": "افتح بوابة Azure بحسابك وتحقق هل تظهر المنطقة saudiarabiaeast لإنشاء الموارد.",
+  "id": "KSA-00008",
+  "lang": "ar",
+  "n": 8,
+  "order": 9,
+  "prefix": "KSA",
+  "sources": [
+    {
+      "label": "Microsoft Learn: Azure regions list",
+      "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list"
+    },
+    {
+      "label": "Microsoft News: November 2026 availability",
+      "url": "https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/"
+    }
+  ],
+  "summary": "صفحة مناطق Azure الرسمية في Microsoft Learn (محدّثة في 22 نوفمبر) تعرض Saudi Arabia East في الدمام بثلاث مناطق توافر، بعلامة «قريباً» التي يعرّفها دليل الصفحة بأنها معاينة. كانت مايكروسوفت قد أعلنت أن المنطقة ستتاح في نوفمبر. لم أجد إعلان إتاحة عامة، والصفحة قد تتأخر عن الواقع.",
+  "tags": [
+    "السعودية",
+    "السحابة",
+    "Azure"
+  ],
+  "take": "ما الجديد مقارنة بـ KSA-00005: لدينا الآن مصدر رسمي للحالة بدلاً من تكرار المواعيد. بقي يوم واحد من نوفمبر. لا تعِد عميلاً بإقامة البيانات على هذه المنطقة حتى تظهر متاحة وتتأكد من توفر الخدمة التي تحتاجها.",
+  "title": "متابعة: منطقة Azure السعودية ما زالت بحالة «معاينة» قبل نهاية نوفمبر",
+  "when": "حالة الصفحة بتاريخ 22 نوفمبر 2026"
+}

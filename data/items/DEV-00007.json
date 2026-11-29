@@ -1,0 +1,30 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "human": "In each iOS project, open the Podfile.lock and list plugins with no Swift Package Manager version. Turn SwiftPM on in a branch and test a real build.",
+  "id": "DEV-00007",
+  "lang": "en",
+  "n": 7,
+  "opportunity": "Offer a CocoaPods-to-SwiftPM audit for Flutter and iOS apps: list each pod, whether a SwiftPM version exists, and what blocks the move.",
+  "order": 1,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "CocoaPods blog: trunk read-only plan",
+      "url": "https://blog.cocoapods.org/CocoaPods-Specs-Repo/"
+    },
+    {
+      "label": "Google Ads blog: prepare for read-only mode",
+      "url": "https://developers.google.com/ads/blog/posts/2026/11/prepare-for-cocoapods-read-only-mode"
+    }
+  ],
+  "summary": "The CocoaPods team's own post says trunk, the central registry, permanently stops accepting new Podspecs on 2 December 2026. Existing builds keep working while GitHub and the CDN stay up, but no new versions arrive through trunk. Google says it will stop publishing new Mobile Ads SDK and mediation adapter versions to CocoaPods after that date and recommends Swift Package Manager.",
+  "tags": [
+    "iOS",
+    "Flutter",
+    "Dependencies"
+  ],
+  "take": "Nothing breaks on Wednesday. That is the trap: your app keeps building while its dependencies silently stop getting fixes. A package registry is the shelf your build tool downloads libraries from; this shelf is being locked, not removed. Follow-up to DEV-00005: the date now has a primary source.",
+  "title": "CocoaPods stops accepting new versions this Wednesday, 2 December",
+  "when": "deadline 2 Dec 2026"
+}

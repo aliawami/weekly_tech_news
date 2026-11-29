@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "human": "If you try it, read the code first: it is new and unreviewed.",
+  "id": "LAI-00009",
+  "lang": "en",
+  "n": 9,
+  "order": 10,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "GitHub: Ri4dH/ramgod",
+      "url": "https://github.com/Ri4dH/ramgod"
+    }
+  ],
+  "summary": "Ri4dH/ramgod (created 27 November, 6 stars, PolyForm Noncommercial licence per its README) is built on llama.cpp and loads parts of a mixture-of-experts model from SSD as needed. The author reports gpt-oss-20b (11.6 GB) on an 8 GB M1 at 3.7 tokens per second against 0.72 for llama.cpp's best settings tried. The README says that if the model fits in memory, plain llama.cpp is much faster.",
+  "tags": [
+    "Local AI",
+    "Mac",
+    "GitHub"
+  ],
+  "take": "Confirmed means the repo says this, not that I reproduced it. A mixture-of-experts model uses only a few of its sub-networks for each token, so you do not need all of them in memory at once, like paging in an operating system. 3.7 tokens per second is usable for patience, not for work. It is a two-day-old project and you may not use it commercially.",
+  "title": "ramgod: run a model bigger than your Mac's memory by streaming its experts from SSD",
+  "when": "created 27 Nov 2026"
+}

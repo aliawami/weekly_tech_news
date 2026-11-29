@@ -1,0 +1,24 @@
+{
+  "confidence": "reported",
+  "edition": "2026-11-29",
+  "id": "OPS-00010",
+  "lang": "en",
+  "n": 10,
+  "order": 14,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "InfoQ: Lambda 30-minute timeout",
+      "url": "https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/"
+    }
+  ],
+  "summary": "InfoQ reports AWS doubled the maximum timeout for on-demand Lambda event functions to 30 minutes in all commercial regions at standard pricing. Web Functions stay at 15 minutes. If a queue feeds the function, the SQS visibility timeout should be at least six times the function timeout, and NAT gateways still drop idle connections after 350 seconds. The AWS post itself did not load for me.",
+  "tags": [
+    "Cloud",
+    "Serverless",
+    "AWS"
+  ],
+  "take": "Serverless means you hand over code and the cloud runs it per request, billing for run time. A longer limit removes some need to split jobs into pieces, but a job that hangs now costs twice as much before it dies. Raise the timeout per function, only where needed, and make the job safe to run twice.",
+  "title": "AWS Lambda functions can now run for 30 minutes instead of 15",
+  "when": "reported 25 Nov 2026"
+}

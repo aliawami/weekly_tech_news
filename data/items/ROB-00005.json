@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "id": "ROB-00005",
+  "lang": "en",
+  "n": 5,
+  "opportunity": "A good weekend path for relearning fundamentals: run the C code on your Mac first (the repo supports it), then buy a board only if you want more.",
+  "order": 12,
+  "prefix": "ROB",
+  "sources": [
+    {
+      "label": "GitHub: olanokhin/micro-qwen3-esp32",
+      "url": "https://github.com/olanokhin/micro-qwen3-esp32"
+    }
+  ],
+  "summary": "olanokhin/micro-qwen3-esp32 (created 23 November, 4 stars, Apache-2.0) runs a Qwen3-style model with 1,056,656 parameters offline on an ESP32-S3 board with 16 MB flash and 8 MB PSRAM, at about 72 tokens per second (author's figure). The weights take 0.68 MB in a 4-bit format, and the repo includes firmware, C inference code and training code.",
+  "tags": [
+    "Embedded",
+    "Tiny AI",
+    "ESP32"
+  ],
+  "take": "It writes children's-story text from a few words, not answers. Its value is that the whole chain is small enough to read: architecture, training, quantisation (storing weights in fewer bits) and C inference. It borrows the Qwen3 design only; it is not Alibaba's model.",
+  "title": "A 1M-parameter language model writing stories on an ESP32-S3 chip",
+  "when": "created 23 Nov 2026"
+}

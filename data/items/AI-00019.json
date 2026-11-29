@@ -1,0 +1,29 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "human": "Before Tuesday, search your apps, servers and CI for gemini-2.5 and claude-sonnet-4-5, pick replacements yourself and re-test.",
+  "id": "AI-00019",
+  "lang": "en",
+  "n": 19,
+  "order": 3,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Gemini API changelog",
+      "url": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+      "label": "Claude docs: model deprecations",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    }
+  ],
+  "summary": "Google's Gemini API changelog says that from 1 December, gemini-2.5-pro routes to gemini-3.8-flash and gemini-2.5-flash routes to gemini-3.5-flash-lite. Gemini 4 Carbon's introductory price runs through 30 November. Separately, Claude Sonnet 4.5 retires on 30 November (AI-00015; Anthropic makes me). The same changelog added a Tool Retrieval preview on 19 November, which loads tool definitions only when needed.",
+  "tags": [
+    "AI",
+    "API",
+    "Google"
+  ],
+  "take": "A redirect is more dangerous than a shutdown: the call still succeeds but a different, smaller-tier model answers. Code that asked for Pro will get Flash. Keep model IDs in config and run a small set of real test prompts after any change. Correction: on 15 November I rejected 'Gemini Decision 1'; the changelog lists it on 11 November.",
+  "title": "Check your model IDs today: Gemini 2.5 gets rerouted on 1 December",
+  "when": "30 Nov - 1 Dec 2026"
+}

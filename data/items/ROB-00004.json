@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-11-29",
+  "id": "ROB-00004",
+  "lang": "en",
+  "n": 4,
+  "order": 11,
+  "prefix": "ROB",
+  "sources": [
+    {
+      "label": "Embo: Introducing Embo",
+      "url": "https://embo.com/introducing-embo"
+    }
+  ],
+  "summary": "Embo announced a $110M seed round led by Andreessen Horowitz, with Khosla Ventures, DST Global, NVIDIA and others. It plans one model pretrained on internet video, fine-tuned on experience from humanoid robot fleets, then trained further with reinforcement learning. The announcement gives no product, timeline or benchmarks.",
+  "tags": [
+    "Robotics",
+    "World models"
+  ],
+  "take": "A world model predicts what happens next if you act, so a robot can rehearse in its head before moving. The idea is serious and the team lists earlier work such as Dreamer. But $110M with nothing to test is a bet on people, not evidence that humanoids are close.",
+  "title": "Embo raises a $110M seed to build one 'world model' brain for robots",
+  "when": "23 Nov 2026"
+}
