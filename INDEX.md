@@ -24,6 +24,8 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | AI-00018 | Nvidia reportedly pauses AI server shipments to four Southeast Asian countries | [2026-11-26](editions/2026-11-26.md) | Reported |
 | AI-00019 | Check your model IDs today: Gemini 2.5 gets rerouted on 1 December | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | AI-00020 | Google: AI agents must reach Workspace data through MCP or its CLI, not raw REST APIs | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| AI-00021 | Anthropic delays pretraining of its next model by at least six weeks, to January | [2026-12-03](editions/2026-12-03.md) | Confirmed |
+| AI-00022 | Amazon releases Ergo, a 1.1-trillion-parameter open-weight model for coding agents | [2026-12-03](editions/2026-12-03.md) | Reported |
 | ARC-00001 | Agoda reorganised one service into business modules; reviews got faster without microservices | [2026-11-29](editions/2026-11-29.md) | Reported |
 | CS-00001 | A shortest-path algorithm that beats Dijkstra on sparse graphs | [2026-11-05](editions/2026-11-05.md) | Reported |
 | CS-00002 | A student disproved a 40-year-old hash table conjecture | [2026-11-05](editions/2026-11-05.md) | Reported |
@@ -36,6 +38,11 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | CS-00009 | Closest Vector Problem: first single-exponential exact algorithm claimed for norms between 1 and 2 | [2026-11-26](editions/2026-11-26.md) | Confirmed |
 | CS-00010 | Directed Multiway Cut solved faster than trying every vertex subset | [2026-11-26](editions/2026-11-26.md) | Confirmed |
 | CS-00011 | Binary search trees that adapt optimally to patterned access | [2026-11-26](editions/2026-11-26.md) | Confirmed |
+| CS-00012 | The claimed AI refutation of the Exponential Time Hypothesis is now producing papers, and sceptics | [2026-12-03](editions/2026-12-03.md) | Reported |
+| CS-00013 | Report-and-Run: shortest paths between all pairs in sparse graphs in optimal time | [2026-12-03](editions/2026-12-03.md) | Confirmed |
+| CS-00014 | MAX SAT probably cannot be approximated better than 7/8 | [2026-12-03](editions/2026-12-03.md) | Confirmed |
+| CS-00015 | Leader election from plain registers: a new angle on a 'major open problem' | [2026-12-03](editions/2026-12-03.md) | Confirmed |
+| CS-00016 | Directed graphs can be compressed to near-optimal size, like undirected ones | [2026-12-03](editions/2026-12-03.md) | Confirmed |
 | DEV-00001 | Flutter is splitting Material and Cupertino out of the SDK | [2026-11-05](editions/2026-11-05.md) | Reported |
 | DEV-00002 | Swift 6.4 with Xcode 27: anyAppleOS, @diagnose, async defer | [2026-11-05](editions/2026-11-05.md) | Reported |
 | DEV-00003 | Apps built with the iOS 27 SDK must use the UIScene lifecycle | [2026-11-08](editions/2026-11-08.md) | Reported |
@@ -70,6 +77,8 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | LRN-00006 | Cost per task vs price per token: why the cheaper model can cost more | [2026-11-22](editions/2026-11-22.md) | Background |
 | LRN-00007 | eBPF and virtual patching: blocking a bug before you can fix it | [2026-11-26](editions/2026-11-26.md) | Background |
 | LRN-00008 | Why theorists celebrate going from 2^n to 1.9967^n | [2026-11-26](editions/2026-11-26.md) | Background |
+| LRN-00009 | Idempotency: why doing it twice must be safe | [2026-12-03](editions/2026-12-03.md) | Background |
+| LRN-00010 | Approximation ratios: what 'no 7/8 unless UGC' actually means | [2026-12-03](editions/2026-12-03.md) | Background |
 | OPS-00001 | KubeCon + CloudNativeCon North America opens 10 Nov in Salt Lake City | [2026-11-05](editions/2026-11-05.md) | Reported |
 | OPS-00002 | KubeCon NA is this week: AI inference and agents get their own track | [2026-11-12](editions/2026-11-12.md) | Reported |
 | OPS-00003 | Big November patch round: Android, Chrome and AI-tooling CVEs | [2026-11-12](editions/2026-11-12.md) | Unverified |
@@ -80,6 +89,7 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | OPS-00008 | Shirudo: OpenAI and Cisco back a tool that blocks exploits on running Linux systems | [2026-11-26](editions/2026-11-26.md) | Confirmed |
 | OPS-00009 | Claude Code's "don't ask again" can save your passwords into a file that ends up public | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | OPS-00010 | AWS Lambda functions can now run for 30 minutes instead of 15 | [2026-11-29](editions/2026-11-29.md) | Reported |
+| OPS-00011 | Rejetto HFS flaw (CVE-2026-61500) is being exploited; federal deadline is today | [2026-12-03](editions/2026-12-03.md) | Reported |
 | ROB-00001 | Google DeepMind publishes a robotics plugin that lets a coding agent write and test robot controllers | [2026-11-19](editions/2026-11-19.md) | Confirmed |
 | ROB-00002 | sequence-ai: serving robot brains from a remote GPU over the internet | [2026-11-19](editions/2026-11-19.md) | Reported |
 | ROB-00003 | InfraBot: an open seven-axis robot arm with CAD, firmware and ROS 2 driver | [2026-11-26](editions/2026-11-26.md) | Confirmed |

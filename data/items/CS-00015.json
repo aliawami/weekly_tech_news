@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-03",
+  "id": "CS-00015",
+  "lang": "en",
+  "n": 15,
+  "order": 6,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.04240",
+      "url": "https://arxiv.org/abs/2612.04240"
+    }
+  ],
+  "summary": "arXiv:2612.04240 (Alistarh, Ellen) gives a deterministic obstruction-free leader-election algorithm from read/write registers in which a process running alone from any reachable state finishes in a constant number of steps. The abstract says this shows earlier lower bounds depended on assuming limited contention, so any stronger lower bound for randomised algorithms must use contended runs. It does not solve the open problem of expected step complexity. 10 pages, preprint.",
+  "tags": [
+    "Distributed systems",
+    "Concurrency"
+  ],
+  "take": "Leader election and test-and-set are how several threads or machines agree that exactly one of them wins, the basis of locks. 'Obstruction-free' means you finish if nobody interferes with you. The result is about what proofs can and cannot show, not a faster lock you can use. Good fundamentals reading if you work with threads.",
+  "title": "Leader election from plain registers: a new angle on a 'major open problem'",
+  "when": "2 Dec 2026"
+}

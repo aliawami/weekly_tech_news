@@ -1,0 +1,19 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-03",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00010",
+  "lang": "en",
+  "n": 10,
+  "order": 10,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "Some problems have no known fast exact method, so we settle for a fast algorithm with a guarantee: an approximation ratio of 7/8 means the answer is at least 87.5% as good as the best possible, on every input. Hardness results say a better ratio is impossible unless something big is false. Such results are conditional, for example on P ≠ NP or the Unique Games Conjecture (UGC), a widely studied but unproven claim.",
+  "tags": [
+    "Learn",
+    "Algorithms"
+  ],
+  "take": "When you see 'assuming UGC', read it as 'a strong belief, not a proof'. Practical solvers often do far better than the worst-case ratio on real data, so a hardness result is not a reason to stop using a heuristic. The takeaway for your own code: a guarantee on every input is worth more than a lucky average, but check which one your problem needs. See CS-00014.",
+  "title": "Approximation ratios: what 'no 7/8 unless UGC' actually means",
+  "when": "concept"
+}

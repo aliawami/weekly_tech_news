@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-03",
+  "id": "CS-00016",
+  "lang": "en",
+  "n": 16,
+  "order": 7,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.03239",
+      "url": "https://arxiv.org/abs/2612.03239"
+    }
+  ],
+  "summary": "arXiv:2612.03239 (Peng, Sachdeva, Zhang, Zhao) says it settles two questions about sparsifying Eulerian directed graphs: an approximate sparsifier with the optimal O(n·ε^-2) edges exists, and a simple randomised sampling algorithm builds one with O(n·ε^-2·log n) edges in nearly linear time. The abstract says it uses a new graph-partitioning notion based on effective resistance. Preprint; abstract read.",
+  "tags": [
+    "Algorithms",
+    "Graphs"
+  ],
+  "take": "A sparsifier is a much smaller graph that behaves almost the same for the questions you care about, so later algorithms run on less data. For undirected graphs this was solved years ago; directed graphs are harder because flow only goes one way. Eulerian means every node has equal in and out degree. A theory building block, not a library you will import this year.",
+  "title": "Directed graphs can be compressed to near-optimal size, like undirected ones",
+  "when": "2 Dec 2026"
+}

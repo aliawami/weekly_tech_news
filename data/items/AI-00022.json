@@ -1,0 +1,29 @@
+{
+  "confidence": "reported",
+  "edition": "2026-12-03",
+  "human": "Read the actual licence on the model card before any commercial use; I did not open it.",
+  "id": "AI-00022",
+  "lang": "en",
+  "n": 22,
+  "order": 3,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "label": "Business Standard",
+      "url": "https://www.business-standard.com/technology/tech-news/amazon-ergo-enters-open-weight-ai-race-with-1-1-trillion-parameter-model-126120200316_1.html"
+    }
+  ],
+  "summary": "TechCrunch (opened) reports Amazon announced Ergo on 1 December, its first internally developed open-weight model, 1.1 trillion parameters, designed for long-horizon agent tasks. It can be downloaded and served with SGLang or vLLM, but is tuned for Amazon's Trainium3 chips: over 400 output tokens per second on Bedrock, and a turbo mode of about 2,200, per an AWS executive. Other outlets in my search add 55 billion active parameters, a free commercial licence, and Bedrock prices of $1 and $3 per million input and output tokens; I did not confirm those on a primary page.",
+  "tags": [
+    "AI",
+    "Open weights",
+    "AWS"
+  ],
+  "take": "Open-weight means you can download the trained numbers and run them yourself, not that the code or data is open. At 1.1 trillion parameters this is not for a laptop; the realistic use is Amazon's own cloud. The speed claims come from Amazon's own hardware and executive, and benchmark rankings were Amazon's own, so treat them as marketing until independent tests appear. The real signal: the big clouds now want to sell you their own model, not only others'.",
+  "title": "Amazon releases Ergo, a 1.1-trillion-parameter open-weight model for coding agents",
+  "when": "1 Dec 2026"
+}

@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-03",
+  "id": "CS-00013",
+  "lang": "en",
+  "n": 13,
+  "opportunity": "A relearning exercise: implement Dijkstra from every node and measure it on random sparse graphs, then read the paper's heuristics section.",
+  "order": 4,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.03886",
+      "url": "https://arxiv.org/abs/2612.03886"
+    }
+  ],
+  "summary": "arXiv:2612.03886 (Kawarabayashi, Kohara) gives a simple deterministic algorithm that, for a directed graph with n vertices and O(n) edges and arbitrary real weights, either finds a negative-weight cycle or solves all-pairs shortest paths in O(n^2) time. That matches the size of the output, so it is optimal in the comparison-addition model. The abstract also describes variants and heuristics that use fewer comparisons than Dijkstra on sparse random graphs. Preprint; I read the abstract only.",
+  "tags": [
+    "Algorithms",
+    "Graphs"
+  ],
+  "take": "All-pairs shortest paths asks for the distance between every two nodes, like a full route table. Running Dijkstra from every node costs more than n^2 on sparse graphs, so removing that gap is real progress, and 'simple' is the interesting word. 'Comparison-addition model' means the algorithm may only add and compare numbers, so tricks like hashing or bit tricks are excluded. A real road or social graph rarely needs this exactly.",
+  "title": "Report-and-Run: shortest paths between all pairs in sparse graphs in optimal time",
+  "when": "2 Dec 2026"
+}

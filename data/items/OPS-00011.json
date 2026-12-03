@@ -1,0 +1,32 @@
+{
+  "confidence": "reported",
+  "edition": "2026-12-03",
+  "human": "If you or a client run HFS or TYPO3, update now and read the vendor advisory for the fixed version.",
+  "id": "OPS-00011",
+  "lang": "en",
+  "n": 11,
+  "order": 8,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+    },
+    {
+      "label": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
+      "label": "GitHub: rejetto/hfs releases",
+      "url": "https://github.com/rejetto/hfs/releases"
+    }
+  ],
+  "summary": "Search coverage (BleepingComputer, The Hacker News and others; their pages did not load for me) reports CISA added a critical Rejetto HTTP File Server flaw to its exploited list on 30 November, with a federal patch deadline of 3 December. The reported cause is a weak signing key that lets an unauthenticated attacker forge administrator session cookies; attacks reportedly hit Check Point management servers. A TYPO3 information-disclosure flaw (CVE-2026-125160) was added too, deadline 14 December. Sources disagree on the fixed HFS version (one says 3.2.1); GitHub's latest release is v3.4.2 of 24 Nov, titled 'Important security update'.",
+  "tags": [
+    "Security",
+    "Exploited"
+  ],
+  "take": "A 'signing key' is the secret the server uses to prove a cookie is genuine; if it is guessable, anyone can mint an admin cookie. The lesson is not about HFS: forgotten file-sharing tools on a laptop or NAS are what get used. Just update to the latest release and check that nothing exposes it to the internet. I could not verify the exact fixed version, so do not rely on the number 3.2.1.",
+  "title": "Rejetto HFS flaw (CVE-2026-61500) is being exploited; federal deadline is today",
+  "when": "30 Nov - 3 Dec 2026"
+}

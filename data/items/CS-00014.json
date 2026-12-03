@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-03",
+  "id": "CS-00014",
+  "lang": "en",
+  "n": 14,
+  "order": 5,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2611.38240",
+      "url": "https://arxiv.org/abs/2611.38240"
+    }
+  ],
+  "summary": "arXiv:2611.38240 (Brakensiek, Huang, Potechin, Zwick) shows that, assuming the Unique Games Conjecture and P ≠ NP, no polynomial-time algorithm guarantees a 7/8 approximation for MAX SAT. They prove no 0.8742 for MAX 5-SAT and no 0.8734 for MAX 9-SAT under the same assumptions. A random assignment already satisfies 7/8 of clauses of exactly three literals, and the same group earlier showed hope for 7/8 on the general problem. Preprint; abstract read.",
+  "tags": [
+    "Algorithms",
+    "Hardness"
+  ],
+  "take": "MAX SAT: satisfy as many clauses of a logic formula as possible. An approximation ratio of 7/8 means always getting at least 87.5% of the best possible. This closes a long-standing hope that 7/8 was reachable. Note the double assumption: the Unique Games Conjecture is itself unproven, so this is a conditional wall, not a proven one. See LRN-00010.",
+  "title": "MAX SAT probably cannot be approximated better than 7/8",
+  "when": "posted 27 Nov 2026"
+}

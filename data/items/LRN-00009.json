@@ -1,0 +1,20 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-03",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00009",
+  "lang": "en",
+  "n": 9,
+  "order": 9,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "An operation is idempotent if running it twice leaves the same result as running it once. Setting a value to 5 is idempotent; adding 5 is not. Networks drop replies, so clients retry, so servers will see the same request twice. The usual fix is an idempotency key: the client sends a unique ID with the request, and the server remembers it and returns the earlier result.",
+  "tags": [
+    "Learn",
+    "Architecture",
+    "Reliability"
+  ],
+  "take": "Use it for anything that moves money, sends a message or creates a record, and for every queue consumer, because most queues deliver at least once. You already met it in OPS-00010: a longer Lambda timeout is only safe if the job can run twice. In an iOS app, a retry after a timeout must not create a second order. Cheap to build early, painful to add later.",
+  "title": "Idempotency: why doing it twice must be safe",
+  "when": "concept"
+}
