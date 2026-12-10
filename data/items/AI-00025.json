@@ -1,0 +1,26 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-10",
+  "human": "Today: search your apps, servers and CI for gpt-5 and o3, and for gpt-4o and gpt-4.1 before 14 January.",
+  "id": "AI-00025",
+  "lang": "en",
+  "n": 25,
+  "opportunity": "A script that scans repositories for retiring model names across all three vendors is a small, useful open-source project.",
+  "order": 2,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "OpenAI: API deprecations",
+      "url": "https://developers.openai.com/api/docs/deprecations"
+    }
+  ],
+  "summary": "OpenAI's deprecation page lists 11 December shutdowns for gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro, including their dated versions. Suggested replacements are gpt-6.2-sol (for gpt-5, o3 and the pro models, the latter with reasoning.mode: pro in the Responses API), gpt-6.1-terra (for mini) and gpt-6-luna (for nano). On 14 January GPT-4o, GPT-4o mini, GPT-4.1 and 4.1 mini snapshots follow, with gpt-6-luna as the replacement. From 15 December no one can create new self-serve fine-tuning jobs.",
+  "tags": [
+    "AI",
+    "API",
+    "OpenAI"
+  ],
+  "take": "Third forced model change in two weeks, after Claude Sonnet 4.5 and Gemini 2.5 (AI-00019). A model name is a dependency with an expiry date. Keep it in one config value, and keep ten real test prompts you can rerun after any swap.",
+  "title": "OpenAI switches off GPT-5 and o3 in its API tomorrow",
+  "when": "11 Dec 2026"
+}

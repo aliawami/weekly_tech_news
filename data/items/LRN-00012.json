@@ -1,0 +1,20 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-10",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00012",
+  "lang": "en",
+  "n": 12,
+  "order": 11,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "You have two linked keys: a public one anyone may see, and a private one you keep. It is used to agree on a shared secret and to sign things, so you know who you are talking to. Its safety rests on a maths problem that is hard to reverse: factoring huge numbers (RSA) or a problem on elliptic curves (ECC). Post-quantum algorithms such as ML-KEM and ML-DSA rest on different problems that a quantum computer is not known to solve quickly.",
+  "tags": [
+    "Learn",
+    "Security",
+    "Cryptography"
+  ],
+  "take": "Nobody has proved these problems are hard; we trust them because smart people failed to break them for years. That is why AI doing new maths matters here (AI-00026). 'Hybrid' key exchange uses an old and a new method together, so an attacker must break both. Never write your own crypto: use the platform library (CryptoKit on iOS) and keep it updated. 'Harvest now, decrypt later' means traffic recorded today could be read in the future.",
+  "title": "Public-key cryptography, and what 'post-quantum' means",
+  "when": "concept"
+}

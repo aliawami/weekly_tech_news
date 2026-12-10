@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-10",
+  "id": "CS-00018",
+  "lang": "en",
+  "n": 18,
+  "opportunity": "Relearning exercise: write the O(nt) table, then reduce its memory to one row.",
+  "order": 6,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.12790",
+      "url": "https://arxiv.org/abs/2612.12790"
+    }
+  ],
+  "summary": "Masoud Seddighin and Saeed Seddighin claim an algorithm for knapsack in O(n + nt · log log log n / log log n) time, where n is the number of items and t the capacity. The classic dynamic program by Bellman takes O(nt). The authors say this is the first improvement that holds on every instance; earlier ones needed special cases. Preprint, abstract only.",
+  "tags": [
+    "Algorithms",
+    "Dynamic programming"
+  ],
+  "take": "Knapsack: pick items with the highest total value that fit in a bag. The table solution is in every algorithms course, so beating it at all is notable. The gain is a factor of roughly log log n, which is tiny for any real input. Keep writing the simple version. See LRN-00013.",
+  "title": "Knapsack: a claimed speed-up over the textbook algorithm on every input",
+  "when": "8 Dec 2026"
+}

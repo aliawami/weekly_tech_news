@@ -1,0 +1,35 @@
+{
+  "count": 12,
+  "date": "2026-12-10",
+  "headline": "Patch NemesIIS today; OpenAI drops GPT-5 tomorrow; AI labs warn of a crypto weakness they won't name",
+  "kind": "thursday",
+  "lead": "A Thursday edition of 12 items, urgent ones first, then research and two primers. Papers are preprints and I relied on abstract summaries, not the proofs. One research item is a late catch from November. Disclosure: Anthropic, which makes me, is involved in three stories (cryptography, the Riemann proof, 3SUM).",
+  "no": 11,
+  "quiet": [
+    "Systems and programming-language research: nothing new from this week verified.",
+    "Security research papers: no new paper checked; the security items are advisories and a lab statement.",
+    "KSA, Dev (Flutter, Dart, Swift, React), architecture, local AI and general tech: outside Thursday scope; not searched. HUMAIN's 15 December date (KSA-00010) is still ahead."
+  ],
+  "rejected": [
+    {
+      "claim": "A frontier model has cracked RSA-2048.",
+      "why": "A rumour from late November. BleepingComputer reports the papers that followed had no practical effect on real key sizes, and the labs' 5 December statement names no algorithm."
+    },
+    {
+      "claim": "Elliptic curve P-256 is broken.",
+      "why": "Not confirmed by any company. The ECC link rests on a New York Times report relayed by BleepingComputer."
+    },
+    {
+      "claim": "A Windows OLE flaw (CVE-2026-135353) is one of December's exploited zero-days.",
+      "why": "One site says so; other coverage names the Azure API Management and Exchange flaws."
+    },
+    {
+      "claim": "Meta Muse Ember 1.1 scores 41 on the Artificial Analysis index.",
+      "why": "One daily roundup only; no Meta page opened."
+    },
+    {
+      "claim": "Kairos 3.2 and Spirit v1.8 robot models lead on benchmarks.",
+      "why": "Both repos exist on GitHub, but the performance figures are the makers' own and untested."
+    }
+  ]
+}

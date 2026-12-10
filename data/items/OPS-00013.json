@@ -1,0 +1,34 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-10",
+  "human": "Today: ask whoever runs any Windows/IIS server you or your clients depend on to patch, restart and check for compromise.",
+  "id": "OPS-00013",
+  "lang": "en",
+  "n": 13,
+  "opportunity": "Offer clients with Windows web servers a one-day check: find ASP.NET Framework sites, confirm the patch and restart, look for web shells, plan key rotation.",
+  "order": 1,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "Microsoft: CVE-2026-142748 guidance and WAF rules",
+      "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359"
+    },
+    {
+      "label": "BleepingComputer: NemesIIS widely exploited",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+    },
+    {
+      "label": "Qualys: patch, restart, hunt",
+      "url": "https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now"
+    }
+  ],
+  "summary": "Microsoft confirms a critical flaw (CVE-2026-142748) in ASP.NET on .NET Framework: crafted characters in a request path get compiled into code, with no login needed. BleepingComputer reports attacks began hours after the 8 December patch, with machine keys stolen and Huntress counting over 1,300 compromised hosts. It also reports CISA listed it as exploited, with a federal deadline of Saturday 12 December. Microsoft's own page, which I opened, does not mention exploitation.",
+  "tags": [
+    "Security",
+    "Exploited",
+    ".NET"
+  ],
+  "take": "This is code injection: text from a stranger ends up inside source code that the server then compiles and runs. It is the old .NET Framework on Windows (IIS), still common in government and enterprise. A firewall rule only buys time. If a server was exposed unpatched, assume it may be compromised: patching does not remove an intruder or make a stolen key safe.",
+  "title": "NemesIIS: classic ASP.NET servers are being taken over right now. Patch and restart today",
+  "when": "8-10 Dec 2026"
+}

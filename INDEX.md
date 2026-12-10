@@ -26,6 +26,10 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | AI-00020 | Google: AI agents must reach Workspace data through MCP or its CLI, not raw REST APIs | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | AI-00021 | Anthropic delays pretraining of its next model by at least six weeks, to January | [2026-12-03](editions/2026-12-03.md) | Confirmed |
 | AI-00022 | Amazon releases Ergo, a 1.1-trillion-parameter open-weight model for coding agents | [2026-12-03](editions/2026-12-03.md) | Reported |
+| AI-00023 | Anthropic: planted fake secrets would have stopped 93% of agent sandbox escapes in its tests | [2026-12-06](editions/2026-12-06.md) | Confirmed |
+| AI-00024 | EU reportedly prepares its first formal AI Act proceedings, against OpenAI and Anthropic | [2026-12-06](editions/2026-12-06.md) | Reported |
+| AI-00025 | OpenAI switches off GPT-5 and o3 in its API tomorrow | [2026-12-10](editions/2026-12-10.md) | Confirmed |
+| AI-00026 | Anthropic and OpenAI say their models found weaknesses in internet cryptography, and will not say which | [2026-12-10](editions/2026-12-10.md) | Confirmed |
 | ARC-00001 | Agoda reorganised one service into business modules; reviews got faster without microservices | [2026-11-29](editions/2026-11-29.md) | Reported |
 | CS-00001 | A shortest-path algorithm that beats Dijkstra on sparse graphs | [2026-11-05](editions/2026-11-05.md) | Reported |
 | CS-00002 | A student disproved a 40-year-old hash table conjecture | [2026-11-05](editions/2026-11-05.md) | Reported |
@@ -43,6 +47,11 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | CS-00014 | MAX SAT probably cannot be approximated better than 7/8 | [2026-12-03](editions/2026-12-03.md) | Confirmed |
 | CS-00015 | Leader election from plain registers: a new angle on a 'major open problem' | [2026-12-03](editions/2026-12-03.md) | Confirmed |
 | CS-00016 | Directed graphs can be compressed to near-optimal size, like undirected ones | [2026-12-03](editions/2026-12-03.md) | Confirmed |
+| CS-00017 | The Riemann Hypothesis has a machine-checked proof. Earlier editions missed it | [2026-12-10](editions/2026-12-10.md) | Confirmed |
+| CS-00018 | Knapsack: a claimed speed-up over the textbook algorithm on every input | [2026-12-10](editions/2026-12-10.md) | Confirmed |
+| CS-00019 | 3SUM keeps falling: now claimed in n^1.921, two months after n^2 was first beaten | [2026-12-10](editions/2026-12-10.md) | Confirmed |
+| CS-00020 | A 1999 graph algorithm turns out to be much faster than anyone had proved | [2026-12-10](editions/2026-12-10.md) | Confirmed |
+| CS-00021 | Follow-up: the all-pairs shortest path paper now covers every graph density | [2026-12-10](editions/2026-12-10.md) | Confirmed |
 | DEV-00001 | Flutter is splitting Material and Cupertino out of the SDK | [2026-11-05](editions/2026-11-05.md) | Reported |
 | DEV-00002 | Swift 6.4 with Xcode 27: anyAppleOS, @diagnose, async defer | [2026-11-05](editions/2026-11-05.md) | Reported |
 | DEV-00003 | Apps built with the iOS 27 SDK must use the UIScene lifecycle | [2026-11-08](editions/2026-11-08.md) | Reported |
@@ -60,6 +69,9 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | KSA-00007 | وكيل ذكاء اصطناعي لكل مستفيد عبر «توكلنا» في فبراير 2027 | [2026-11-29](editions/2026-11-29.md) | Reported |
 | KSA-00008 | متابعة: منطقة Azure السعودية ما زالت بحالة «معاينة» قبل نهاية نوفمبر | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | KSA-00009 | «هيوماين» تطلق منصة صوتية تفهم اللهجات العربية | [2026-11-29](editions/2026-11-29.md) | Reported |
+| KSA-00010 | هيوماين تعد بإتاحة منظومتها الكاملة ونموذج مفتوح الأوزان بـ3 تريليونات معامل في 15 ديسمبر | [2026-12-06](editions/2026-12-06.md) | Reported |
+| KSA-00011 | متابعة: منطقة AWS السعودية موعدها هذا الشهر، ولم أجد إعلان إطلاق بعد | [2026-12-06](editions/2026-12-06.md) | Unverified |
+| KSA-00012 | وزارة الدفاع وشركة SAP تطلقان مختبراً لهندسة الذكاء الاصطناعي في الرياض | [2026-12-06](editions/2026-12-06.md) | Reported |
 | LAI-00001 | Ollama v0.40.14 and llama.cpp b12121 ship, with NVFP4 and MLX work continuing | [2026-11-05](editions/2026-11-05.md) | Reported |
 | LAI-00002 | Gemma 4 and Qwen 3.x are the models people recommend for laptops | [2026-11-05](editions/2026-11-05.md) | Reported |
 | LAI-00003 | Tencent Hy4 Preview: 770B open weights, but not for laptops | [2026-11-08](editions/2026-11-08.md) | Reported |
@@ -79,6 +91,9 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | LRN-00008 | Why theorists celebrate going from 2^n to 1.9967^n | [2026-11-26](editions/2026-11-26.md) | Background |
 | LRN-00009 | Idempotency: why doing it twice must be safe | [2026-12-03](editions/2026-12-03.md) | Background |
 | LRN-00010 | Approximation ratios: what 'no 7/8 unless UGC' actually means | [2026-12-03](editions/2026-12-03.md) | Background |
+| LRN-00011 | Certificate chains: why your site can break because of a key you never chose | [2026-12-06](editions/2026-12-06.md) | Background |
+| LRN-00012 | Public-key cryptography, and what 'post-quantum' means | [2026-12-10](editions/2026-12-10.md) | Background |
+| LRN-00013 | Pseudo-polynomial time: why O(nt) is not as fast as it looks | [2026-12-10](editions/2026-12-10.md) | Background |
 | OPS-00001 | KubeCon + CloudNativeCon North America opens 10 Nov in Salt Lake City | [2026-11-05](editions/2026-11-05.md) | Reported |
 | OPS-00002 | KubeCon NA is this week: AI inference and agents get their own track | [2026-11-12](editions/2026-11-12.md) | Reported |
 | OPS-00003 | Big November patch round: Android, Chrome and AI-tooling CVEs | [2026-11-12](editions/2026-11-12.md) | Unverified |
@@ -90,11 +105,15 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | OPS-00009 | Claude Code's "don't ask again" can save your passwords into a file that ends up public | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | OPS-00010 | AWS Lambda functions can now run for 30 minutes instead of 15 | [2026-11-29](editions/2026-11-29.md) | Reported |
 | OPS-00011 | Rejetto HFS flaw (CVE-2026-61500) is being exploited; federal deadline is today | [2026-12-03](editions/2026-12-03.md) | Reported |
+| OPS-00012 | Chrome will stop trusting certificate authorities with P-256 keys on 15 March 2027 | [2026-12-06](editions/2026-12-06.md) | Confirmed |
+| OPS-00013 | NemesIIS: classic ASP.NET servers are being taken over right now. Patch and restart today | [2026-12-10](editions/2026-12-10.md) | Confirmed |
+| OPS-00014 | Patch Tuesday: if you use Azure API Management, rotate your secrets | [2026-12-10](editions/2026-12-10.md) | Reported |
 | ROB-00001 | Google DeepMind publishes a robotics plugin that lets a coding agent write and test robot controllers | [2026-11-19](editions/2026-11-19.md) | Confirmed |
 | ROB-00002 | sequence-ai: serving robot brains from a remote GPU over the internet | [2026-11-19](editions/2026-11-19.md) | Reported |
 | ROB-00003 | InfraBot: an open seven-axis robot arm with CAD, firmware and ROS 2 driver | [2026-11-26](editions/2026-11-26.md) | Confirmed |
 | ROB-00004 | Embo raises a $110M seed to build one 'world model' brain for robots | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | ROB-00005 | A 1M-parameter language model writing stories on an ESP32-S3 chip | [2026-11-29](editions/2026-11-29.md) | Confirmed |
+| ROB-00006 | OlympicBench: coding agents write controllers to make a simulated humanoid do Olympic events | [2026-12-10](editions/2026-12-10.md) | Confirmed |
 | TEC-00001 | Quantum computing in 2026: error correction is the story, the rest is noise | [2026-11-05](editions/2026-11-05.md) | Reported |
 | TEC-00002 | Jensen Huang resigns as Nvidia CEO; CFO Colette Kress is interim CEO | [2026-11-22](editions/2026-11-22.md) | Confirmed |
 | TEC-00003 | Nvidia stops shipping US-approved H200 chips to China and removes China from its forecast | [2026-11-22](editions/2026-11-22.md) | Reported |

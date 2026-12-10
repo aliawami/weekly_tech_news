@@ -1,0 +1,34 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-06",
+  "human": "For every public hostname you or a client run (APIs, dashboards, login pages), inspect the full certificate chain and ask the CA or hosting provider which key type each CA in it uses.",
+  "id": "OPS-00012",
+  "lang": "en",
+  "n": 12,
+  "opportunity": "A one-page 'March 15 readiness' check of a client's public hostnames is quick, concrete work to offer government and enterprise clients this quarter.",
+  "order": 1,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "Google: Keeping HTTPS connections safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    },
+    {
+      "label": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
+    },
+    {
+      "label": "SQ Magazine (27.5% figure)",
+      "url": "https://sqmagazine.co.uk/chrome-distrust-p-256-ca-keys-march-2027/"
+    }
+  ],
+  "summary": "Google's Chrome security blog (3 Dec, opened) says that from 15 March 2027 Chrome intends to stop trusting certificate authority (CA) keys that use ECDSA P-256. Sites whose certificate chain includes such a CA will get a full-page warning. Operators should check every certificate in the chain and get a replacement from a CA that does not use P-256, ideally one that is CNSA 1.0 compliant. Google also recommends moving server keys off P-256, enabling hybrid ML-KEM key agreement (X25519MLKEM768), and says Merkle Tree Certificates for post-quantum authentication should be available very early in 2027. Press citing ctlogs.dev says about 27.5% of November's new certificates chain to P-256 CAs; I did not check that figure.",
+  "tags": [
+    "Security",
+    "TLS",
+    "Web"
+  ],
+  "take": "This is the first hard browser deadline driven by post-quantum worry, and Google gives 'increased urgency' as the reason without explaining it. The catch is the word chain: your own server key can be RSA or anything else and you are still hit if an intermediate CA above it uses P-256. Many apps call APIs on hosts they don't control, so a mobile app's web views and backend dashboards are both in scope. Three months is short for big organisations, which is exactly where your B2G clients sit.",
+  "title": "Chrome will stop trusting certificate authorities with P-256 keys on 15 March 2027",
+  "when": "announced 3 Dec 2026; deadline 15 Mar 2027"
+}

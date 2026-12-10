@@ -1,0 +1,19 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-10",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00013",
+  "lang": "en",
+  "n": 13,
+  "order": 12,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "The knapsack table takes O(nt) steps, where t is the capacity. That looks polynomial, but t is a number, and writing it takes only about log t digits. Add one digit to the capacity and the work grows about ten times. So the algorithm is fast when the numbers are small and hopeless when they are huge.",
+  "tags": [
+    "Learn",
+    "Algorithms"
+  ],
+  "take": "This is why knapsack can be NP-hard and still easy in many real apps. Before using a table indexed by a value, ask how big that value gets: a budget in riyals is fine, the same budget in halalas is 100 times more work. Then see CS-00018.",
+  "title": "Pseudo-polynomial time: why O(nt) is not as fast as it looks",
+  "when": "concept"
+}

@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-10",
+  "id": "ROB-00006",
+  "lang": "en",
+  "n": 6,
+  "opportunity": "A free way into robotics: 'pip install olympicbench', then write the long jump controller yourself. No hardware needed.",
+  "order": 10,
+  "prefix": "ROB",
+  "sources": [
+    {
+      "label": "GitHub: reacher-z/OlympicBench",
+      "url": "https://github.com/reacher-z/OlympicBench"
+    }
+  ],
+  "summary": "reacher-z/OlympicBench (created 8 December, 23 stars, Apache-2.0) gives a simulated Unitree G1 humanoid 19 events in the MuJoCo physics engine. A coding agent writes a Python controller, scored against human world records. On the 13 events in its leaderboard, the authors report GPT 6.1 Sol passed 9, GPT 6 Astra 8, Gemini 4 Neon 7 and Gemini 4 Carbon 2; their reference policy passed all 13.",
+  "tags": [
+    "Robotics",
+    "Agents",
+    "Benchmark"
+  ],
+  "take": "A good way to test an agent: physics does the grading, so a confident wrong answer simply falls over. It is a two-day-old repo with few stars, the numbers are the authors' own, and simulated sport says little about real robots. I read the README and did not run it.",
+  "title": "OlympicBench: coding agents write controllers to make a simulated humanoid do Olympic events",
+  "when": "created 8 Dec 2026"
+}

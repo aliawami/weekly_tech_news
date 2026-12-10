@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-10",
+  "id": "CS-00021",
+  "lang": "en",
+  "n": 21,
+  "order": 9,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.10885",
+      "url": "https://arxiv.org/abs/2612.10885"
+    }
+  ],
+  "summary": "A new preprint by Kawarabayashi, Kohara and Masuda says it supersedes last week's Report-and-Run paper (CS-00013). It claims a deterministic algorithm that solves all-pairs shortest paths, or reports a negative cycle, in O(n(n + m)) time in the path-comparison model, where m is the number of edges. The authors say this closes a gap open since 1993.",
+  "tags": [
+    "Algorithms",
+    "Graphs"
+  ],
+  "take": "What changed: last week's result was for sparse graphs; this one is stated for any number of edges. The model matters: the algorithm may only compare lengths of paths, so 'optimal' means optimal under that rule. If you read the first paper, read this one instead.",
+  "title": "Follow-up: the all-pairs shortest path paper now covers every graph density",
+  "when": "7 Dec 2026"
+}

@@ -1,0 +1,27 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-10",
+  "id": "CS-00020",
+  "lang": "en",
+  "n": 20,
+  "order": 8,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.09982",
+      "url": "https://arxiv.org/abs/2612.09982"
+    },
+    {
+      "label": "arXiv:2612.13679",
+      "url": "https://arxiv.org/abs/2612.13679"
+    }
+  ],
+  "summary": "The problem: as edges are added and removed, point each edge so that no node has many outgoing edges. Laxman Dhulipala shows that the simple Brodal-Fagerberg algorithm from 1999 does this in O(log log n) amortised time per update. Two days later Domingues, Erman, Nguyen and Solomon posted bounds for the same algorithm using even more iterated logarithms, trading a larger constant. Preprints, abstracts only.",
+  "tags": [
+    "Data structures",
+    "Graphs"
+  ],
+  "take": "If every node has few outgoing edges, asking 'are A and B connected?' means checking two short lists. 'Amortised' means the average cost over many operations, like a growing array that is occasionally slow to resize. The nice part: nobody invented a new algorithm. The old simple one was better than its proof.",
+  "title": "A 1999 graph algorithm turns out to be much faster than anyone had proved",
+  "when": "6-8 Dec 2026"
+}

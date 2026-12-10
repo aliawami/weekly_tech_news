@@ -1,0 +1,20 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-06",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00011",
+  "lang": "en",
+  "n": 11,
+  "order": 7,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "A browser trusts your site's certificate (the leaf) only because it is signed by an intermediate CA, which is signed by a root CA the browser already trusts. That path is the chain. Each link has its own key type (RSA, ECDSA P-256, P-384). A browser can distrust any link, and then everything below it fails, whatever key your own server uses.",
+  "tags": [
+    "Learn",
+    "Security",
+    "TLS"
+  ],
+  "take": "This is why OPS-00012 matters even if you never picked P-256: your CA or hosting provider chose the intermediate. To look, open the padlock in Chrome and view the certificate path, or run 'openssl s_client -connect host:443 -showcerts'. Mobile developers meet the same idea in certificate pinning: pin the wrong link and a routine CA change breaks your app in production.",
+  "title": "Certificate chains: why your site can break because of a key you never chose",
+  "when": "concept"
+}
