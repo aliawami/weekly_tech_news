@@ -1,0 +1,28 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "human": "If you have your own Mac build scripts, search them for xip.",
+  "id": "DEV-00011",
+  "lang": "en",
+  "n": 11,
+  "order": 7,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Apple: releases",
+      "url": "https://developer.apple.com/news/releases/"
+    },
+    {
+      "label": "Xcode 27.3 RC release notes",
+      "url": "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes"
+    }
+  ],
+  "summary": "Apple posted Xcode 27.3 RC and the iOS 27.3 RC on 7 December. It has Swift 6.4 and needs macOS Tahoe 26.6 or later. The View Body and View Properties instruments are removed in favour of the SwiftUI instrument, Swift Testing can now be used for UI tests, and GitHub Copilot appears in the coding assistant.",
+  "tags": [
+    "iOS",
+    "Xcode"
+  ],
+  "take": "A release candidate is what ships unless a serious bug appears. Small release, one trap: if a CI script downloads and unpacks Xcode as .xip, it needs to learn the new .aea format before the next version.",
+  "title": "Xcode 27.3 release candidate is out; it is the last version shipped as .xip",
+  "when": "7 Dec 2026"
+}

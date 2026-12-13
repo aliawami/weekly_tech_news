@@ -1,0 +1,25 @@
+{
+  "confidence": "reported",
+  "edition": "2026-12-13",
+  "id": "ARC-00002",
+  "lang": "en",
+  "n": 2,
+  "opportunity": "In your next queue consumer, halve concurrency on repeated failures and raise it slowly. It is a few lines.",
+  "order": 14,
+  "prefix": "ARC",
+  "sources": [
+    {
+      "label": "InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/"
+    }
+  ],
+  "summary": "InfoQ reports Canva adjusts how many jobs workers run at once based on failures. In a 32.5-hour incident where a downstream quota was exceeded, 63.3 million messages completed and only 22 reached the dead letter queue, despite about 1.8 million failed attempts. The added code on the normal path is two arithmetic operations.",
+  "tags": [
+    "Architecture",
+    "Queues",
+    "Reliability"
+  ],
+  "take": "This is backpressure: when the service after you is drowning, send less, instead of retrying harder. It pairs with idempotency (LRN-00009), since retried jobs run again. Canva admits the limit: success or failure is the only signal, so it cannot see slowness before errors appear. A dead letter queue is where messages go after repeated failure.",
+  "title": "Canva's queue workers slow themselves down when a dependency struggles",
+  "when": "11 Dec 2026"
+}

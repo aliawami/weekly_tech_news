@@ -1,0 +1,30 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "human": "Read the code before building or running either; both are days old. AGPL means you cannot fold the app code into a closed product.",
+  "id": "LAI-00011",
+  "lang": "en",
+  "n": 11,
+  "opportunity": "Read the tensorfold Swift code for how it streams weights from flash. That idea matters for any on-device iOS AI.",
+  "order": 13,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "GitHub: sudoingX/qwen4-35b-mtp",
+      "url": "https://github.com/sudoingX/qwen4-35b-mtp"
+    },
+    {
+      "label": "GitHub: ThinkOffApp/tensorfold-iphone",
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+    }
+  ],
+  "summary": "sudoingX/qwen4-35b-mtp (32 stars) reports 45% to 71% faster decoding in llama.cpp on the author's three machines with --spec-type draft-mtp --spec-draft-n-max 2. ThinkOffApp/tensorfold-iphone (356 stars, app AGPL-3.0) is a preview that runs the model offline on an iPhone 16 Pro Max at about 4-6 tokens per second, streaming experts from flash storage.",
+  "tags": [
+    "Local AI",
+    "GitHub",
+    "iPhone"
+  ],
+  "take": "MTP is a small extra head that guesses several next tokens; the big model checks them, so right guesses are free speed. Those figures are not from Macs, so measure yours. The iPhone demo is impressive engineering and not yet a product: one phone tested, heat slows it, and it needs a model of about 47 GB on disk.",
+  "title": "Two Qwen4 tricks from the community: a free speed-up, and 35B on an iPhone",
+  "when": "6-9 Dec 2026"
+}

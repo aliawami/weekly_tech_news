@@ -1,0 +1,29 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "human": "Run flutter upgrade, then test one scrolling screen with VoiceOver on a real iOS 27 device.",
+  "id": "DEV-00009",
+  "lang": "en",
+  "n": 9,
+  "order": 4,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Flutter CHANGELOG",
+      "url": "https://github.com/flutter/flutter/blob/stable/CHANGELOG.md"
+    },
+    {
+      "label": "Flutter 3.50.3 tag",
+      "url": "https://github.com/flutter/flutter/releases/tag/3.50.3"
+    }
+  ],
+  "summary": "Flutter 3.50.3 with Dart 3.14.3 came out on 10 December. It fixes VoiceOver swipes that could not move past visible items in scrollable lists on iOS 27+, and Slider-type widgets inside dialogs or pushed routes that could freeze or empty the accessibility tree on iOS, macOS and Windows. It also fixes some Android Impeller crashes and blank images.",
+  "tags": [
+    "Flutter",
+    "Dart",
+    "Accessibility"
+  ],
+  "take": "If users of your app rely on VoiceOver, this is a real bug fix, not housekeeping. The accessibility tree is the second, invisible UI that screen readers and UI tests read. Correction: on 6 December I wrote that there had been no release since 3.50. That was wrong: 3.50.1 (20 November) and 3.50.2 (4 December) were already out.",
+  "title": "Flutter 3.50.3 fixes VoiceOver scrolling on iOS 27 and a frozen accessibility tree",
+  "when": "10 Dec 2026"
+}

@@ -1,0 +1,37 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "human": "Check your Mac's memory before pulling qwen4. With 48 GB or more, try it; with less, stay on Inkling 2 Mini (LAI-00008).",
+  "id": "LAI-00010",
+  "lang": "en",
+  "n": 10,
+  "order": 3,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "Hugging Face model card",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "label": "Ollama library: qwen4 tags",
+      "url": "https://ollama.com/library/qwen4/tags"
+    },
+    {
+      "label": "llama.cpp v1.1.1",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
+    },
+    {
+      "label": "Ollama v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+    }
+  ],
+  "summary": "Alibaba's Qwen4-35B-A3B is Apache 2.0, has 35B parameters with 3B active per token, and a 1,048,576-token context. llama.cpp v1.1.1 and Ollama 0.40.21 added it on 4 December. Ollama 0.40.22 also saves idle MLX conversations to disk and restores them, so a long chat is not reprocessed from the start.",
+  "tags": [
+    "Local AI",
+    "Open weights",
+    "Qwen"
+  ],
+  "take": "'3B active' describes speed, not memory: a mixture-of-experts model computes with a few experts at a time but still has to store all of them. Ollama's library lists the q4 build at 36-37 GB, partly because the model also carries a large 20B lookup table. So it is not for a 32 GB Mac with the default download, whatever blogs say. Smaller third-party quantisations exist; quality at those sizes is for you to test.",
+  "title": "Qwen4-35B-A3B is the new local model, but Ollama's default download is about 37 GB",
+  "when": "4-7 Dec 2026"
+}

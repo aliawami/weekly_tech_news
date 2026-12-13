@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "human": "If your organisation uses Workspace, ask the admin what the agent can access before it switches on.",
+  "id": "AI-00029",
+  "lang": "en",
+  "n": 29,
+  "order": 11,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Google Workspace blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    }
+  ],
+  "summary": "Google says the Gemini agent is gradually reaching new self-service Business Standard and Plus customers first, with other eligible customers phased in over coming weeks. 'Minis', agents set up for a specific team job, start in preview. A desktop app follows later, and extra residency and compliance controls for regulated organisations arrive progressively in early 2027.",
+  "tags": [
+    "AI agents",
+    "Google",
+    "Workspace"
+  ],
+  "take": "This is the other side of the MCP-only rule (AI-00020): Google controls both the door and its own agent behind it. For regulated or government clients, note the order: the agent ships first, the residency controls later. Do not enable it for them on the assumption the controls already exist.",
+  "title": "Google starts rolling out the Gemini agent and 'minis' in Workspace",
+  "when": "10 Dec 2026"
+}

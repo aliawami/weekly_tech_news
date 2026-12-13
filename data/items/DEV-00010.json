@@ -1,0 +1,29 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "id": "DEV-00010",
+  "lang": "en",
+  "n": 10,
+  "opportunity": "Upgrade audits for older React Native apps: list the native modules that still use legacy APIs.",
+  "order": 6,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "React Native 0.89 blog post",
+      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89"
+    },
+    {
+      "label": "GitHub: v0.89.0",
+      "url": "https://github.com/facebook/react-native/releases/tag/v0.89.0"
+    }
+  ],
+  "summary": "New projects now use Swift Package Manager by default; CocoaPods still works with --skip-spm. Many legacy-architecture APIs are removed on iOS and Android, Android targetSdk is 37, and React is 19.3. It adds better iPhone Duo safe-area handling, and 0.86.x is no longer supported.",
+  "tags": [
+    "React Native",
+    "iOS",
+    "Dependencies"
+  ],
+  "take": "This follows the CocoaPods freeze (DEV-00007): the big cross-platform frameworks are moving off it. A package manager is what downloads and links your libraries. If you maintain an older React Native app, the removed bridge APIs are the risk, more than the package manager.",
+  "title": "React Native 0.89: new projects use Swift Package Manager, and old-architecture APIs are gone",
+  "when": "9 Dec 2026"
+}

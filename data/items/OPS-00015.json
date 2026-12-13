@@ -1,0 +1,28 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "human": "Run node -v on servers, CI images and your Mac. Upgrade to 22.24.0, 24.24.0 or 26.15.0, and rebuild Docker images that pin an older one.",
+  "id": "OPS-00015",
+  "lang": "en",
+  "n": 15,
+  "order": 1,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "Node.js: December 2026 security releases",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+    },
+    {
+      "label": "GitHub: Node.js v24.24.0",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.24.0"
+    }
+  ],
+  "summary": "Node.js shipped v22.24.0, v24.24.0 and v26.15.0 on 9 December, covering 17 advisories: 4 high, 12 medium, 1 low. The high ones include a remote crash in HTTP/2, a TLS connection that stays marked as authorized after renegotiation, a certificate check skipped for bracketed IPv6 addresses, and a public-key file that can freeze the event loop. Not every flaw affects every version line.",
+  "tags": [
+    "Security",
+    "Node.js"
+  ],
+  "take": "Node is under more than your backend: build tools, CI and many MCP servers run on it. 'The event loop' is the single thread that serves every request, so anything that blocks it stops the whole server. This is an ordinary patch day, not a panic. Do it this week.",
+  "title": "Node.js security releases: update 22, 24 and 26",
+  "when": "9 Dec 2026"
+}

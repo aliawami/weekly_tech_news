@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "id": "OPS-00016",
+  "lang": "en",
+  "n": 16,
+  "opportunity": "For clients on Enterprise: turning this on and reviewing old logs by hand is a short, concrete security task.",
+  "order": 12,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "GitHub changelog",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+    }
+  ],
+  "summary": "Secret scanning alerts for workflow logs are generally available for Enterprise Cloud customers with Secret Protection or Advanced Security, and the enterprise policy is off by default. Only runs that finish after enabling are scanned. Free scanning of public repositories does not include logs.",
+  "tags": [
+    "Security",
+    "GitHub Actions",
+    "Secrets"
+  ],
+  "take": "Logs are where secrets leak without anyone noticing: a debug print or a verbose curl. Masking only hides values GitHub recognises. An alert does not remove the secret; rotate it. On a free plan, the rule is simple: never print environment variables in CI.",
+  "title": "GitHub now scans Actions logs for leaked secrets, only on paid security plans",
+  "when": "8 Dec 2026"
+}

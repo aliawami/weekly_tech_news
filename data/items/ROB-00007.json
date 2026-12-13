@@ -1,0 +1,26 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-13",
+  "human": "Verify voltages and pins against datasheets before powering anything, especially batteries.",
+  "id": "ROB-00007",
+  "lang": "en",
+  "n": 7,
+  "opportunity": "Use it as a tutor: generate one ESP32 sensor project, then check every pin against the datasheet yourself.",
+  "order": 15,
+  "prefix": "ROB",
+  "sources": [
+    {
+      "label": "GitHub: omninvent/omninvent-open",
+      "url": "https://github.com/omninvent/omninvent-open"
+    }
+  ],
+  "summary": "omninvent/omninvent-open (Apache-2.0, 21 stars) includes a starter skill for Claude Code, Codex and Cursor. From one sentence it produces a wiring table, a parts list, 3D-printable enclosure files and a 3D preview. The repository also has nine example devices and a benchmark.",
+  "tags": [
+    "Hardware",
+    "IoT",
+    "AI agents"
+  ],
+  "take": "A skill is a folder of instructions that teaches an agent one job. This is a good way to learn how sensors and microcontrollers fit together, but a plausible wiring table can still be wrong, and hardware does not have undo. The project is three days old.",
+  "title": "Omninvent Open: describe a gadget, and a coding agent drafts the wiring, parts list and case",
+  "when": "created 10 Dec 2026"
+}
