@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-17",
+  "id": "AI-00031",
+  "lang": "en",
+  "n": 31,
+  "order": 4,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Google: Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+  ],
+  "summary": "Access is limited to vetted partners through a new Fairwind Beacon tier, priced at $6 per million input tokens and $30 output. Google reports 92.2% on SEC-bench Pro, and says five researchers found more than 100 previously unknown flaws in a 48-hour early test; those are in responsible disclosure.",
+  "tags": [
+    "AI",
+    "Google",
+    "Security"
+  ],
+  "take": "All three big labs now sell or gate a security model. Finding bugs is getting cheap faster than fixing them. You probably cannot use this one, so your practical move is boring: fewer dependencies, fast updates. A zero-day is a flaw nobody had a patch for.",
+  "title": "Google announces Gemini Titanium, a cyber-defence model for vetted partners only",
+  "when": "16 Dec 2026"
+}

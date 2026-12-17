@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-17",
+  "human": "If you have not upgraded NGINX yet, go to 1.30.8 or 1.31.10, or turn HTTP/2 off.",
+  "id": "OPS-00017",
+  "lang": "en",
+  "n": 17,
+  "order": 2,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+    }
+  ],
+  "summary": "OpenAI reports that GPT-6 Cyber, reading the target's memory while it ran, reached code execution on CVE-2026-123007 in every trial, including on a loaded Rocky Linux server where the hardcoded exploit stopped every time. It advises defenders to test with AI and raise severity scores where the evidence shows it.",
+  "tags": [
+    "Security",
+    "NGINX",
+    "AI"
+  ],
+  "take": "What changed since OPS-00006: then the demonstrated attack was slow and fragile. A model that adapts as it goes removes much of that comfort. It is a vendor showing off its own model, but the defence is the same either way: patch. 'My server is unusual' is no longer protection.",
+  "title": "Follow-up: OpenAI shows an AI-driven exploit of the NGINX HTTP/2 bug succeeding where a fixed script failed",
+  "when": "15 Dec 2026"
+}

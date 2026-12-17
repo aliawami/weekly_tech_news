@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-17",
+  "id": "CS-00023",
+  "lang": "en",
+  "n": 23,
+  "opportunity": "A small proxy that hashes each tool definition and asks again when it changes is a useful open-source project.",
+  "order": 7,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.25397",
+      "url": "https://arxiv.org/abs/2612.25397"
+    }
+  ],
+  "summary": "Researchers replayed a public log of tool-list changes against approvals stored by tool name. In more than a quarter of the changes they found an argument the old definition rejected and the new one accepts. Real hosts with remembered approval enabled sent such arguments without asking. Preprint; abstract read.",
+  "tags": [
+    "Security",
+    "MCP",
+    "AI agents"
+  ],
+  "take": "You approved a name, not a behaviour. It is like letting an app auto-update its permissions. 'Always allow' on a third-party MCP server is trust in its owner forever. Keep it for servers you control, and pin versions where you can.",
+  "title": "MCP tools can widen what they accept after you approved them, and hosts do not ask again",
+  "when": "15 Dec 2026"
+}

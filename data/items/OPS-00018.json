@@ -1,0 +1,30 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-17",
+  "human": "Check the Next.js version of anything you self-host. If it is below the fixed versions, upgrade today.",
+  "id": "OPS-00018",
+  "lang": "en",
+  "n": 18,
+  "opportunity": "Scan your own and clients' self-hosted Next.js projects for old versions. It is a short job with a clear result.",
+  "order": 1,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "CISA: 22 vulnerabilities added",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "label": "Next.js advisory GHSA-f82v-jwr5-mffw",
+      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw"
+    }
+  ],
+  "summary": "On 16 December CISA added 22 flaws to its actively exploited list. Among them: Next.js CVE-2025-29927, where a request can skip middleware, including its login check, plus older Apache HTTP Server, Tomcat, Grafana, Argo CD, Chromium and Apple flaws. Next.js is fixed in 12.3.5, 13.5.9, 14.2.25 and 15.2.3; if you cannot upgrade, block external requests carrying the x-middleware-subrequest header. Vercel-hosted apps are protected, per the advisory.",
+  "tags": [
+    "Security",
+    "Next.js",
+    "Exploited"
+  ],
+  "take": "This Next.js bug was published in March 2025. It is on the list now because someone is still finding unpatched sites. Self-hosted apps are the risk. CISA gives no reason for the size of the batch, so do not read a single big attack into it.",
+  "title": "CISA adds 22 exploited flaws at once, including an old Next.js middleware bypass",
+  "when": "16 Dec 2026"
+}

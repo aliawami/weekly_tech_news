@@ -1,0 +1,20 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-17",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00014",
+  "lang": "en",
+  "n": 14,
+  "order": 13,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "Middleware is code that runs on a request before your handler, often to redirect users who are not logged in. If it is the only check, anything that skips it reaches your data. Authentication asks who you are; authorization asks whether you may do this to this record. Check authorization again next to the data.",
+  "tags": [
+    "Learn",
+    "Security",
+    "Architecture"
+  ],
+  "take": "The Next.js flaw above is this mistake made expensive. The same applies to mobile: hiding a button in Flutter or SwiftUI protects nothing, because anyone can call your API directly. In Supabase or Firebase, the real lock is the database rules.",
+  "title": "Middleware is a doorman, not the lock",
+  "when": "concept"
+}

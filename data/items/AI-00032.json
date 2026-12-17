@@ -1,0 +1,23 @@
+{
+  "confidence": "unverified",
+  "edition": "2026-12-17",
+  "id": "AI-00032",
+  "lang": "en",
+  "n": 32,
+  "order": 5,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "FinanceFeeds",
+      "url": "https://financefeeds.com/chinese-researcher-uses-openais-gpt-6-3-astra-to-develop-theoretical-attack-on-elliptic-curve-cryptography/"
+    }
+  ],
+  "summary": "Unverified. FinanceFeeds reports that Kaiyi Zhang, a Tsinghua postdoc, released a 37-page preprint claiming the elliptic curve discrete logarithm can be solved in L[1/2] time, developed with GPT-6.3 Astra in Codex. The report says it does not break Bitcoin's 256-bit keys, and Matt Corallo says it is slower than known attacks at real key sizes. I could not find or open the preprint.",
+  "tags": [
+    "AI",
+    "Cryptography"
+  ],
+  "take": "'L[1/2]' means faster growth-rate than the best generic attacks, in theory, for large enough sizes; it says nothing about today's keys by itself. This is a separate thing from the labs' unnamed warning (AI-00026), as far as anyone has shown. Wait for cryptographers. Change nothing except keeping libraries updated.",
+  "title": "A preprint written with GPT-6.3 Astra claims a faster attack on elliptic curve cryptography",
+  "when": "16 Dec 2026"
+}

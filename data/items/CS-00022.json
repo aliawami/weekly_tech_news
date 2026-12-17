@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-17",
+  "id": "CS-00022",
+  "lang": "en",
+  "n": 22,
+  "order": 6,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.27212",
+      "url": "https://arxiv.org/abs/2612.27212"
+    }
+  ],
+  "summary": "For the standard pairing heap the paper claims amortised O(log log n) decrease-key, O(log n) delete-min and O(1) insert and meld. The abstract says the decrease-key bound is tight against Fredman's lower bound. Preprint; abstract read.",
+  "tags": [
+    "Data structures",
+    "Heaps"
+  ],
+  "take": "A pairing heap is a priority queue that is simple to code and fast in practice, but its exact cost stayed unclear for decades. If this holds, theory finally matches what programmers saw. Nothing to change in your code. Robert Tarjan is one of the founders of this field, which raises my trust, but it is not yet peer reviewed. See LRN-00015.",
+  "title": "Pairing heaps: Xu and Tarjan claim the tight bound for decrease-key",
+  "when": "16 Dec 2026"
+}

@@ -1,0 +1,25 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-17",
+  "human": "If you set CLAUDE_CONFIG_DIR or run scheduled or headless jobs, run one by hand after updating.",
+  "id": "AI-00030",
+  "lang": "en",
+  "n": 30,
+  "order": 3,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Claude Code changelog",
+      "url": "https://code.claude.com/docs/en/changelog"
+    }
+  ],
+  "summary": "Disclosure: this is Anthropic, which makes me. From 2.1.347: if CLAUDE_CONFIG_DIR is set, instructions in ~/.claude no longer load. Allow rules such as Bash(rm *) no longer cover commands run through xargs, so these now ask, or are refused in claude -p. TLS rejects trusted root or intermediate certificates not marked as a certificate authority. In 2.1.348, code review on Opus 5.5 and Fable below max effort hides minor findings unless you pass a flag.",
+  "tags": [
+    "Claude Code",
+    "Anthropic",
+    "Security"
+  ],
+  "take": "xargs runs another command with arguments from input, so allowing 'rm' was quietly allowing more than it looked. The fix is right. The silent risk is the config folder change: your agent keeps working but forgets your rules.",
+  "title": "Claude Code 2.1.347 has breaking changes for custom config folders and unattended runs",
+  "when": "14-16 Dec 2026"
+}

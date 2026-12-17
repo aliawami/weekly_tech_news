@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-17",
+  "id": "CS-00026",
+  "lang": "en",
+  "n": 26,
+  "order": 10,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.25051",
+      "url": "https://arxiv.org/abs/2612.25051"
+    }
+  ],
+  "summary": "For graphs too big for memory, Dhulipala, Giliberti and Li give deterministic algorithms for BFS, shortest paths and DFS within logarithmic factors of one scan of the data. The abstract says that for over two decades sparse graphs were stuck far above that. Preprint; abstract read.",
+  "tags": [
+    "Algorithms",
+    "Graphs",
+    "Storage"
+  ],
+  "take": "On disk the cost is the number of blocks you read, not the number of instructions. Normal BFS jumps around memory, which is terrible for storage. The idea to keep for app work: access data in order and in batches, as with database queries.",
+  "title": "Graph search on disk: BFS, shortest paths and DFS claimed near the cost of just reading the graph",
+  "when": "15 Dec 2026"
+}

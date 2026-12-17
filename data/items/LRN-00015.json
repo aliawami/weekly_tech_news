@@ -1,0 +1,19 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-17",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00015",
+  "lang": "en",
+  "n": 15,
+  "order": 14,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "A priority queue always hands you the smallest (or most urgent) item next. A heap is the usual way to build one: a tree where each parent is no larger than its children. 'Decrease-key' means making an item already inside more urgent, which Dijkstra's shortest path does whenever it finds a better route. 'Amortised' cost is the average over a long run of operations.",
+  "tags": [
+    "Learn",
+    "Data structures"
+  ],
+  "take": "In daily code use the library heap, and when a priority improves, just push the item again and skip stale copies when they come out. It is simpler and usually fast enough. You meet this in schedulers, pathfinding and job queues.",
+  "title": "Priority queues, heaps and 'decrease-key'",
+  "when": "concept"
+}
