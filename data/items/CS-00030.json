@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "id": "CS-00030",
+  "lang": "en",
+  "n": 30,
+  "order": 11,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.39046",
+      "url": "https://arxiv.org/abs/2612.39046"
+    }
+  ],
+  "summary": "The paper routes a program's system calls through a gate that attaches a secret token, and a small in-kernel BPF program rejects calls without it. No kernel changes and it runs unmodified binaries. The authors report up to 1.63x speedup for serverless and 3.65x over gVisor's interception. Preprint; abstract read.",
+  "tags": [
+    "Systems",
+    "Security",
+    "Sandbox"
+  ],
+  "take": "Sandboxes are how you let an agent run code without trusting it, and the cost is mostly in checking each request to the operating system. Cheaper checks mean more people will use them. These are the authors' benchmarks. See LRN-00017.",
+  "title": "SBox: cheaper system call filtering for sandboxes that run AI agents",
+  "when": "23 Dec 2026"
+}

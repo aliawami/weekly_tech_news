@@ -1,0 +1,20 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-20",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00016",
+  "lang": "en",
+  "n": 16,
+  "order": 5,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "A server should send its own certificate plus the intermediate certificates up to (not including) the root. Many servers send only their own. Each certificate carries an AIA (Authority Information Access) field with a URL where its issuer can be downloaded. Apple platforms and desktop browsers used that URL to download a missing intermediate and quietly repair the chain; Android's networking and most server-side clients never did.",
+  "tags": [
+    "Learn",
+    "TLS",
+    "Mobile"
+  ],
+  "take": "That is why the same API could work in Safari and on iPhone but fail in an Android app, curl or a Django backend calling it. iOS 27.4 (DEV-00012) removes the safety net, so the server must be fixed properly. If you pin certificates in a mobile app, pin an intermediate or the public key you control, and know which one, or a routine certificate renewal will break your app.",
+  "title": "AIA fetching: why a broken server worked on iPhone and failed on Android",
+  "when": "concept"
+}

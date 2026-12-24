@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "id": "CS-00029",
+  "lang": "en",
+  "n": 29,
+  "order": 10,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.39483",
+      "url": "https://arxiv.org/abs/2612.39483"
+    }
+  ],
+  "summary": "Hajiaghayi and JafariRaviz claim a deterministic test for whether two n-vertex graphs are the same graph with different labels, in n^(o(log n)) time, improving their own earlier n^(O(log n)) bound. Preprint; abstract read.",
+  "tags": [
+    "Algorithms",
+    "Complexity",
+    "Graphs"
+  ],
+  "take": "Graph isomorphism is a famous problem that is neither known to be easy nor believed to be among the hardest. In practice, tools already solve most real cases quickly, so this is about the theoretical limit. Wait for experts before treating it as settled.",
+  "title": "A claimed faster exact algorithm for graph isomorphism",
+  "when": "23 Dec 2026"
+}

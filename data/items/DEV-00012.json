@@ -1,0 +1,34 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-20",
+  "human": "For every backend your apps call, run: openssl s_client -connect api.example.com:443 -showcerts. If only one certificate comes back, ask whoever runs the server to install the full chain before iOS 27.4 ships.",
+  "id": "DEV-00012",
+  "lang": "en",
+  "n": 12,
+  "opportunity": "A quick 'chain check' of every API host behind your and your clients' apps is a one-hour job that prevents a support storm in spring.",
+  "order": 1,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Apple: iOS & iPadOS 27.4 beta release notes",
+      "url": "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_4-release-notes"
+    },
+    {
+      "label": "Apple: macOS 27.4 beta release notes",
+      "url": "https://developer.apple.com/documentation/macos-release-notes/macos-27_4-release-notes"
+    },
+    {
+      "label": "Apple Developer: releases (Xcode 27.3)",
+      "url": "https://developer.apple.com/news/releases/"
+    }
+  ],
+  "summary": "Apple's iOS & iPadOS 27.4 beta release notes say certificate trust evaluation no longer downloads a missing intermediate certificate from the AIA caIssuers URL during TLS handshakes. Servers that relied on clients fetching it 'must serve necessary CA certificates directly'; the root can still be left out. macOS 27.4 makes the same change. Separately, Xcode 27.3 (27C47, Swift 6.4.4) shipped on 14 December and App Store Connect now accepts builds made with it.",
+  "tags": [
+    "iOS",
+    "TLS",
+    "Networking"
+  ],
+  "take": "This is the kind of change that breaks apps without any code change on your side. Android has never fetched missing intermediates, so a misconfigured server often 'works on iPhone, fails on Android'. From 27.4 it fails on both. If a client's API sends only the leaf certificate, every Flutter or native iOS app talking to it will see TLS errors once users update, probably February or March. Pairs with OPS-00012 and LRN-00011 on certificate chains.",
+  "title": "iOS 27.4 beta stops fetching missing intermediate certificates; your app's API server must send the full chain",
+  "when": "Xcode 27.3: 14 Dec; iOS 27.4 beta 1: 15 Dec 2026"
+}

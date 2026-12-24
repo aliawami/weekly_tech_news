@@ -1,0 +1,20 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-24",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00017",
+  "lang": "en",
+  "n": 17,
+  "order": 13,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "A program cannot touch files, the network or other programs by itself. It asks the operating system through a system call. A sandbox checks or refuses those requests. iOS apps live in one; containers and agent sandboxes use the same idea with different strength.",
+  "tags": [
+    "Learn",
+    "Systems",
+    "Security"
+  ],
+  "take": "Use it when you run code you did not write, including code an AI wrote. A container shares the host's kernel, so it is weaker than a virtual machine. A permission prompt in a tool is not a sandbox. Start by asking what the code can read and where it can send it.",
+  "title": "System calls and sandboxes: how a program is kept in its box",
+  "when": "concept"
+}

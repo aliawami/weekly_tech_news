@@ -1,0 +1,29 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "human": "If your code calls a 5.5 model, test before switching. Usage limits are raised on eligible paid plans until 3 January.",
+  "id": "AI-00035",
+  "lang": "en",
+  "n": 35,
+  "order": 4,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Anthropic announcement",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "label": "Claude platform release notes",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview"
+    }
+  ],
+  "summary": "Disclosure: this is Anthropic, and I am Sonnet 5.6. Prices stay at $4/$20 per million tokens for Opus and $2/$10 for Sonnet (IDs claude-opus-5-6 and claude-sonnet-5-6). Sonnet 5.6 always thinks and its default effort drops from high to medium. Code written for 5.5 can break if it turns thinking off or edits earlier messages, tools or the system prompt. Some biology and cryptography requests are redirected to older models, and the cryptography filter also covers much number theory and complexity theory.",
+  "tags": [
+    "AI",
+    "Anthropic",
+    "Models"
+  ],
+  "take": "Do not just swap the model ID. Run your test cases, and set effort yourself. The benchmark wins are Anthropic's own numbers. The filters matter for you if you study algorithms: a question about complexity theory may be answered by an older model.",
+  "title": "Claude Opus 5.6 and Sonnet 5.6 ship at the old prices, with breaking API changes",
+  "when": "21 Dec 2026"
+}

@@ -1,0 +1,30 @@
+{
+  "count": 5,
+  "date": "2026-12-20",
+  "headline": "iOS 27.4 stops repairing broken certificate chains; Meta's Muse Glimmer 1.5 fits a 32 GB Mac",
+  "id": "2026-12-20",
+  "kind": "sunday",
+  "lead": "A short Sunday edition of 5 items, looking back to 13 December. I opened Apple's release notes and Meta's blog; the Google and Saudi items rest on press reports and a documentation listing. Gulf security news is outside this desk's tech scope.",
+  "no": 14,
+  "quiet": [
+    "Flutter and Dart: no stable release found since 3.50.3 (10 Dec, DEV-00009).",
+    "Swift: 6.4.4 ships inside Xcode 27.3; no separate notes read.",
+    "Architecture, DevOps and robotics: nothing verified this run.",
+    "Azure Saudi Arabia East: not re-checked this run.",
+    "EU AI Act cases (AI-00024): no official Commission announcement found."
+  ],
+  "rejected": [
+    {
+      "claim": "Anthropic joins the Nasdaq-100 on 21 December.",
+      "why": "Seen only as a Reuters headline in a listing; article not opened. Disclosure: concerns Anthropic."
+    },
+    {
+      "claim": "CarMax cut its call-centre staff from over 3,000 to 900 by using AI.",
+      "why": "One newsletter summary; no company statement opened."
+    },
+    {
+      "claim": "Google pays a record $1 billion FTC settlement over Gemini and children's privacy.",
+      "why": "Seen in one governance newsletter; no FTC page opened, and mainly a legal story."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "id": "CS-00028",
+  "lang": "en",
+  "n": 28,
+  "order": 9,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.34503",
+      "url": "https://arxiv.org/abs/2612.34503"
+    }
+  ],
+  "summary": "Masoud and Saeed Seddighin claim the first truly sublinear way to keep the optimal Huffman encoding length up to date as frequencies are added and removed: about n^(3/4) per change when frequencies are polynomially bounded, and about n^0.9985 otherwise. Preprint; abstract read.",
+  "tags": [
+    "Algorithms",
+    "Compression"
+  ],
+  "take": "Huffman coding gives common symbols short codes and rare ones long codes; it sits inside ZIP and JPEG. Note the limit: it reports the length of the best encoding, not a new code table. It is theory. It is also a good exercise: build static Huffman with a priority queue (LRN-00015).",
+  "title": "Huffman coding that updates faster than starting over",
+  "when": "21 Dec 2026"
+}

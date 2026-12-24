@@ -1,0 +1,33 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "human": "If you or a client run Keycloak with identity brokering, upgrade and review admin logins.",
+  "id": "OPS-00020",
+  "lang": "en",
+  "n": 20,
+  "order": 3,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "GitHub advisory GHSA-rhfc-r2wr-85hh",
+      "url": "https://github.com/advisories/GHSA-rhfc-r2wr-85hh"
+    },
+    {
+      "label": "Keycloak 26.8.3 release",
+      "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.3"
+    },
+    {
+      "label": "BleepingComputer (not opened)",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    }
+  ],
+  "summary": "CVE-2026-127227: during brokered login (signing in through an outside provider), Keycloak did not record which user finished the step. An attacker with a valid brokered account can log in as any local user without their password or MFA. The fix is in 26.8.3; 26.8.4 is out. BleepingComputer reports it is being exploited with public exploit code; I could not open that article.",
+  "tags": [
+    "Security",
+    "Keycloak",
+    "Login"
+  ],
+  "take": "Keycloak is a ready-made login server. The flaw is a classic state bug: the system remembered that a step was done, but not by whom. Check the same thing in any multi-step login or checkout you write. If you use Keycloak with Google or other sign-in, treat this as urgent.",
+  "title": "Keycloak flaw lets one external login become any local user, including admin",
+  "when": "15-21 Dec 2026"
+}

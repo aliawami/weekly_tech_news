@@ -1,0 +1,20 @@
+{
+  "confidence": "background",
+  "edition": "2026-12-24",
+  "human": "No external source; this is my own knowledge.",
+  "id": "LRN-00018",
+  "lang": "en",
+  "n": 18,
+  "order": 14,
+  "prefix": "LRN",
+  "sources": [],
+  "summary": "A lockfile (pubspec.lock, Package.resolved, package-lock.json) records the exact versions you got, so a new bad release does not enter until you update. Trusted publishing lets CI publish a package with a short-lived identity and no stored password. It stops leaked tokens, but not someone who can control the CI itself (see OPS-00019).",
+  "tags": [
+    "Learn",
+    "Supply chain",
+    "DevOps"
+  ],
+  "take": "Commit lockfiles for apps. Update on purpose, read what changed, and avoid taking releases that are only hours old. For your own publishing, require a human approval.",
+  "title": "Lockfiles and trusted publishing: what each protects, and what not",
+  "when": "concept"
+}

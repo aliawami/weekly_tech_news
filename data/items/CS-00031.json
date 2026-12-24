@@ -1,0 +1,24 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "id": "CS-00031",
+  "lang": "en",
+  "n": 31,
+  "order": 12,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.33756",
+      "url": "https://arxiv.org/abs/2612.33756"
+    }
+  ],
+  "summary": "The eBPF verifier often rejects valid programs. ePass rewrites the bytecode and adds run-time checks where static analysis falls short, keeping the verifier as gatekeeper, with its passes proven in Lean 4. On Linux 6.12 the authors report repairing 182 of 317 false rejections, at 0.5% average overhead. Preprint; abstract read.",
+  "tags": [
+    "Systems",
+    "eBPF",
+    "Verification"
+  ],
+  "take": "A verifier proves a program safe before it runs inside the kernel. When the proof is too hard, you check at run time instead. That trade appears everywhere, including Swift's array bounds checks. Links to LRN-00007.",
+  "title": "ePass rewrites rejected eBPF programs so the Linux verifier accepts them safely",
+  "when": "20 Dec 2026"
+}

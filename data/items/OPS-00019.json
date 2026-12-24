@@ -1,0 +1,30 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "human": "If any of your environments uses Milvus, check with 'pip show pymilvus' (do not import it). If you find 3.0.6 or 3.1.0rc122, remove it, rebuild images and rotate credentials to be safe.",
+  "id": "OPS-00019",
+  "lang": "en",
+  "n": 19,
+  "opportunity": "Add a required human approval to the release workflow of any package or app you publish from CI. It takes minutes.",
+  "order": 2,
+  "prefix": "OPS",
+  "sources": [
+    {
+      "label": "milvus-io/pymilvus issue 4037",
+      "url": "https://github.com/milvus-io/pymilvus/issues/4037"
+    },
+    {
+      "label": "pymilvus v3.0.7 release notes",
+      "url": "https://github.com/milvus-io/pymilvus/releases/tag/v3.0.7"
+    }
+  ],
+  "summary": "Someone used the project's CI bot account to push code to master and publish pymilvus 3.0.6 (and 3.1.0rc122 on TestPyPI). On import it was written to collect environment variables, cloud keys, Git credentials and AI tool folders such as ~/.claude and ~/.codex. Maintainers say a bug stopped it before it could send anything. Both releases were removed the same morning and 3.0.7 is the clean one.",
+  "tags": [
+    "Security",
+    "Supply chain",
+    "Python"
+  ],
+  "take": "This went through the project's normal publishing workflow, so 'it came from the official pipeline' proved nothing. Note the shopping list: AI coding tool folders are now a standard target. Mirrors may still serve the bad file. The fix on their side, a human approval before release, is the one to copy.",
+  "title": "pymilvus 3.0.6 on PyPI carried a credential stealer; move to 3.0.7",
+  "when": "22 Dec 2026"
+}

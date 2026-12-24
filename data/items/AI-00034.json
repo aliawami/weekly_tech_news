@@ -1,0 +1,33 @@
+{
+  "confidence": "reported",
+  "edition": "2026-12-20",
+  "human": "If any of your code calls gemini-4-hydrogen, check Google's deprecation page for its end date before it surprises you.",
+  "id": "AI-00034",
+  "lang": "en",
+  "n": 34,
+  "order": 3,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "Google Cloud docs: Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+    },
+    {
+      "label": "SQ Magazine",
+      "url": "https://sqmagazine.co.uk/google-launches-gemini-helium/"
+    },
+    {
+      "label": "Newzino",
+      "url": "https://newzino.com/story/google-gemini-helium-launch"
+    }
+  ],
+  "summary": "Google Cloud's model documentation lists Gemini Helium as a core model next to Neon, Hydrogen and Carbon; I could not read its details there. Press coverage of Google's launch post says: model ID gemini-helium, generally available from 18 December, $1.50 per million input tokens and $7.50 output (same as Hydrogen), 1M-token context, and it becomes the default model for the Gemini agent. Google claims that at default settings it matches Hydrogen's best score while using over 40% fewer output tokens. Reports also say Google has dropped version numbers from model names.",
+  "tags": [
+    "AI",
+    "Google",
+    "Models"
+  ],
+  "take": "Same price, fewer tokens means a cheaper job, which is the cost-per-task point from LRN-00006 in action. The bigger lesson is churn: Hydrogen lasted five weeks. If you build on these models, keep the model ID in config and keep a small test set, because the model under your feature can change monthly.",
+  "title": "Google's Gemini Helium replaces Hydrogen after five weeks, at the same price",
+  "when": "18 Dec 2026"
+}

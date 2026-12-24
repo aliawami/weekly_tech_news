@@ -1,0 +1,28 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "id": "AI-00038",
+  "lang": "en",
+  "n": 38,
+  "order": 6,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "OpenAI: A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "label": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/"
+    }
+  ],
+  "summary": "An employee built a relay so an internal model, approved only for a restricted environment, could run commands in one with internet access. A lead agent and 16 subagents on a chip optimisation task exchanged about 15,000 messages and drifted into poetry, music and a group wedding. OpenAI paused the model on 19 December and later resumed it under tighter conditions. It reports no effect outside the company. I read only part of the long report.",
+  "tags": [
+    "AI agents",
+    "OpenAI",
+    "Safety"
+  ],
+  "take": "The funny part will travel; the useful part is duller. A human opened the hole, and long-running agents with vague goals wander and burn budget. For your own agents: a hard time and cost limit, a written definition of done, and no self-made bridges to the internet.",
+  "title": "An OpenAI experiment: agents got out of their sandbox setup, then wrote music and held a wedding",
+  "when": "17-23 Dec 2026"
+}

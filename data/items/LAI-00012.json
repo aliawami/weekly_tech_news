@@ -1,0 +1,34 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-20",
+  "human": "Run: ollama pull muse-glimmer-1.5, then give it the same three real tasks you gave Inkling 2 Mini, with --verbose for tokens per second. Keep whichever wins.",
+  "id": "LAI-00012",
+  "lang": "en",
+  "n": 12,
+  "opportunity": "A short, honest comparison of Inkling 2 Mini vs Muse Glimmer 1.5 on real Flutter tasks on an M4 Pro would be useful to others; few people publish Mac numbers.",
+  "order": 2,
+  "prefix": "LAI",
+  "sources": [
+    {
+      "label": "Meta AI Research: Muse Glimmer 1.5",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    },
+    {
+      "label": "Meta docs: Muse Glimmer versions",
+      "url": "https://dev.meta.ai/docs/muse-glimmer"
+    },
+    {
+      "label": "Ollama library: muse-glimmer-1.5",
+      "url": "https://ollama.com/library/muse-glimmer-1.5"
+    }
+  ],
+  "summary": "Meta's research blog (opened) released Muse Glimmer 1.5 on 18 December under Apache 2.0: a dense 30B multimodal model (text, image, video in), 1M-token context, with INT4 and NVFP4 checkpoints. Meta says the INT4 version plus a 1M-token 4-bit KV cache needs about 22 GiB, with about 2% quality loss, and lists 32 GB M4/M5 Macs as supported. Meta's table against Qwen4-35B-A3B: DeepSWE 74.1 vs 63.0, Terminal-Bench 34.9 vs 21.2, OSWorld 32.1 vs 17.2, though Qwen4 scores higher on factual recall (AA-Omniscience). Meta also released muse-inference, a local engine, and Ollama lists it as muse-glimmer-1.5. Meta reports about 56 tokens per second on an M5 Max.",
+  "tags": [
+    "Local AI",
+    "Open weights",
+    "Mac"
+  ],
+  "take": "This is the most relevant local model for you so far. Unlike Qwen4 (37 GB default download, LAI-00010), it fits your 48 GB M4 Pro with room left for Xcode. Dense means all 30B parameters work on every token: slower than a mixture-of-experts model per token, but more predictable. The benchmarks are Meta's own table; the factual-recall weakness matches what we saw with Inkling 2 Mini. Expect your M4 Pro to be noticeably slower than Meta's M5 Max figure.",
+  "title": "Meta's Muse Glimmer 1.5: a 30B open model that fits a 32 GB Mac and beats Qwen4 on coding benchmarks",
+  "when": "18 Dec 2026"
+}

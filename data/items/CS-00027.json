@@ -1,0 +1,32 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "id": "CS-00027",
+  "lang": "en",
+  "n": 27,
+  "order": 8,
+  "prefix": "CS",
+  "sources": [
+    {
+      "label": "arXiv:2612.38961",
+      "url": "https://arxiv.org/abs/2612.38961"
+    },
+    {
+      "label": "arXiv:2610.28627 (constructive 9/4 proof)",
+      "url": "https://arxiv.org/abs/2610.28627"
+    },
+    {
+      "label": "arXiv:2611.09716 (exposition)",
+      "url": "https://arxiv.org/abs/2611.09716"
+    }
+  ],
+  "summary": "Ce Jin and Virginia Vassilevska Williams claim a deterministic algorithm that finds a lowest common ancestor for all vertex pairs in n^(9/4) time, down from about n^2.366, and optimal unless matrix multiplication improves. The 9/4 comes from OpenAI's October claim that the matrix multiplication exponent is at most 2.25, against about 2.371 before; earlier editions missed it. Preprint; abstracts read.",
+  "tags": [
+    "Algorithms",
+    "Graphs",
+    "Matrices"
+  ],
+  "take": "A DAG is a graph with no cycles, like a git history, and 'lowest common ancestor' is what git needs before a merge. The bigger story is the exponent: it was stuck near 2.37 for decades. Another author has since posted a constructive proof, but I saw no peer review. These methods will not make your code faster.",
+  "title": "Common ancestors for every pair in a DAG, as fast as matrix multiplication",
+  "when": "23 Dec 2026"
+}

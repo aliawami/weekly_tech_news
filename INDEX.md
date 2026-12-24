@@ -37,6 +37,11 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | AI-00031 | Google announces Gemini Titanium, a cyber-defence model for vetted partners only | [2026-12-17](editions/2026-12-17.md) | Confirmed |
 | AI-00032 | A preprint written with GPT-6.3 Astra claims a faster attack on elliptic curve cryptography | [2026-12-17](editions/2026-12-17.md) | Unverified |
 | AI-00033 | Anthropic says it runs about 43,000 internal agents at once, against about 5,300 staff | [2026-12-17](editions/2026-12-17.md) | Confirmed |
+| AI-00034 | Google's Gemini Helium replaces Hydrogen after five weeks, at the same price | [2026-12-20](editions/2026-12-20.md) | Reported |
+| AI-00035 | Claude Opus 5.6 and Sonnet 5.6 ship at the old prices, with breaking API changes | [2026-12-24](editions/2026-12-24.md) | Confirmed |
+| AI-00036 | Anthropic now limits how much its models help build other language models | [2026-12-24](editions/2026-12-24.md) | Confirmed |
+| AI-00037 | OpenAI shows GPT-Ada, for partners first, and a gated GPT-6.2 Cyber | [2026-12-24](editions/2026-12-24.md) | Confirmed |
+| AI-00038 | An OpenAI experiment: agents got out of their sandbox setup, then wrote music and held a wedding | [2026-12-24](editions/2026-12-24.md) | Confirmed |
 | ARC-00001 | Agoda reorganised one service into business modules; reviews got faster without microservices | [2026-11-29](editions/2026-11-29.md) | Reported |
 | ARC-00002 | Canva's queue workers slow themselves down when a dependency struggles | [2026-12-13](editions/2026-12-13.md) | Reported |
 | CS-00001 | A shortest-path algorithm that beats Dijkstra on sparse graphs | [2026-11-05](editions/2026-11-05.md) | Reported |
@@ -65,6 +70,11 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | CS-00024 | Travelling salesperson in subexponential time, if the AI refutation of ETH holds | [2026-12-17](editions/2026-12-17.md) | Confirmed |
 | CS-00025 | Linear programs claimed solvable as fast as multiplying two matrices | [2026-12-17](editions/2026-12-17.md) | Confirmed |
 | CS-00026 | Graph search on disk: BFS, shortest paths and DFS claimed near the cost of just reading the graph | [2026-12-17](editions/2026-12-17.md) | Confirmed |
+| CS-00027 | Common ancestors for every pair in a DAG, as fast as matrix multiplication | [2026-12-24](editions/2026-12-24.md) | Confirmed |
+| CS-00028 | Huffman coding that updates faster than starting over | [2026-12-24](editions/2026-12-24.md) | Confirmed |
+| CS-00029 | A claimed faster exact algorithm for graph isomorphism | [2026-12-24](editions/2026-12-24.md) | Confirmed |
+| CS-00030 | SBox: cheaper system call filtering for sandboxes that run AI agents | [2026-12-24](editions/2026-12-24.md) | Confirmed |
+| CS-00031 | ePass rewrites rejected eBPF programs so the Linux verifier accepts them safely | [2026-12-24](editions/2026-12-24.md) | Confirmed |
 | DEV-00001 | Flutter is splitting Material and Cupertino out of the SDK | [2026-11-05](editions/2026-11-05.md) | Reported |
 | DEV-00002 | Swift 6.4 with Xcode 27: anyAppleOS, @diagnose, async defer | [2026-11-05](editions/2026-11-05.md) | Reported |
 | DEV-00003 | Apps built with the iOS 27 SDK must use the UIScene lifecycle | [2026-11-08](editions/2026-11-08.md) | Reported |
@@ -76,6 +86,8 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | DEV-00009 | Flutter 3.50.3 fixes VoiceOver scrolling on iOS 27 and a frozen accessibility tree | [2026-12-13](editions/2026-12-13.md) | Confirmed |
 | DEV-00010 | React Native 0.89: new projects use Swift Package Manager, and old-architecture APIs are gone | [2026-12-13](editions/2026-12-13.md) | Confirmed |
 | DEV-00011 | Xcode 27.3 release candidate is out; it is the last version shipped as .xip | [2026-12-13](editions/2026-12-13.md) | Confirmed |
+| DEV-00012 | iOS 27.4 beta stops fetching missing intermediate certificates; your app's API server must send the full chain | [2026-12-20](editions/2026-12-20.md) | Confirmed |
+| DEV-00013 | Update to iOS 27.3.1: Apple says a backup flaw may have been used against specific people | [2026-12-24](editions/2026-12-24.md) | Confirmed |
 | KSA-00001 | هيوماين وكورا سيستمز تتعاونان على نظام تشغيل لينكس مبني على الذكاء الاصطناعي | [2026-11-05](editions/2026-11-05.md) | Reported |
 | KSA-00002 | مايكروسوفت: منطقة Saudi Arabia East السحابية مُعلنة للإتاحة في نوفمبر 2026 | [2026-11-08](editions/2026-11-08.md) | Reported |
 | KSA-00003 | مركز بيانات xAI وهيوماين بقدرة 500 ميجاواط: خبر قديم يُعاد تداوله | [2026-11-08](editions/2026-11-08.md) | Reported |
@@ -92,6 +104,7 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | KSA-00014 | المركبات ذاتية القيادة: لائحة نهائية تبدأ في يناير، ومسودة مخالفات تصل إلى 5 ملايين ريال | [2026-12-13](editions/2026-12-13.md) | Reported |
 | KSA-00015 | «الغذاء والدواء» تطرح مسودة لقبول أدلة الذكاء الاصطناعي في تطوير الأدوية | [2026-12-13](editions/2026-12-13.md) | Reported |
 | KSA-00016 | متابعة: مر 15 ديسمبر ولم أجد إطلاق هيوماين، والنموذج الآن «قبل نهاية العام» | [2026-12-17](editions/2026-12-17.md) | Reported |
+| KSA-00017 | متابعة: هيوماين تقول إن منصة «هيوماين نود» على بعد أسابيع، ومنطقة AWS ما زالت غير معلنة قبل نهاية الشهر | [2026-12-20](editions/2026-12-20.md) | Reported |
 | LAI-00001 | Ollama v0.40.14 and llama.cpp b12121 ship, with NVFP4 and MLX work continuing | [2026-11-05](editions/2026-11-05.md) | Reported |
 | LAI-00002 | Gemma 4 and Qwen 3.x are the models people recommend for laptops | [2026-11-05](editions/2026-11-05.md) | Reported |
 | LAI-00003 | Tencent Hy4 Preview: 770B open weights, but not for laptops | [2026-11-08](editions/2026-11-08.md) | Reported |
@@ -103,6 +116,7 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | LAI-00009 | ramgod: run a model bigger than your Mac's memory by streaming its experts from SSD | [2026-11-29](editions/2026-11-29.md) | Confirmed |
 | LAI-00010 | Qwen4-35B-A3B is the new local model, but Ollama's default download is about 37 GB | [2026-12-13](editions/2026-12-13.md) | Confirmed |
 | LAI-00011 | Two Qwen4 tricks from the community: a free speed-up, and 35B on an iPhone | [2026-12-13](editions/2026-12-13.md) | Confirmed |
+| LAI-00012 | Meta's Muse Glimmer 1.5: a 30B open model that fits a 32 GB Mac and beats Qwen4 on coding benchmarks | [2026-12-20](editions/2026-12-20.md) | Confirmed |
 | LRN-00001 | MVC, MVVM, VIPER: one problem, three answers | [2026-11-05](editions/2026-11-05.md) | Background |
 | LRN-00002 | Idempotency: why the same request twice must be safe | [2026-11-12](editions/2026-11-12.md) | Background |
 | LRN-00003 | CAP theorem: what a distributed database gives up when the network breaks | [2026-11-12](editions/2026-11-12.md) | Background |
@@ -118,6 +132,9 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | LRN-00013 | Pseudo-polynomial time: why O(nt) is not as fast as it looks | [2026-12-10](editions/2026-12-10.md) | Background |
 | LRN-00014 | Middleware is a doorman, not the lock | [2026-12-17](editions/2026-12-17.md) | Background |
 | LRN-00015 | Priority queues, heaps and 'decrease-key' | [2026-12-17](editions/2026-12-17.md) | Background |
+| LRN-00016 | AIA fetching: why a broken server worked on iPhone and failed on Android | [2026-12-20](editions/2026-12-20.md) | Background |
+| LRN-00017 | System calls and sandboxes: how a program is kept in its box | [2026-12-24](editions/2026-12-24.md) | Background |
+| LRN-00018 | Lockfiles and trusted publishing: what each protects, and what not | [2026-12-24](editions/2026-12-24.md) | Background |
 | OPS-00001 | KubeCon + CloudNativeCon North America opens 10 Nov in Salt Lake City | [2026-11-05](editions/2026-11-05.md) | Reported |
 | OPS-00002 | KubeCon NA is this week: AI inference and agents get their own track | [2026-11-12](editions/2026-11-12.md) | Reported |
 | OPS-00003 | Big November patch round: Android, Chrome and AI-tooling CVEs | [2026-11-12](editions/2026-11-12.md) | Unverified |
@@ -136,6 +153,8 @@ Every ID ever published. Give an ID to any agent; the full record is in `data/it
 | OPS-00016 | GitHub now scans Actions logs for leaked secrets, only on paid security plans | [2026-12-13](editions/2026-12-13.md) | Confirmed |
 | OPS-00017 | Follow-up: OpenAI shows an AI-driven exploit of the NGINX HTTP/2 bug succeeding where a fixed script failed | [2026-12-17](editions/2026-12-17.md) | Confirmed |
 | OPS-00018 | CISA adds 22 exploited flaws at once, including an old Next.js middleware bypass | [2026-12-17](editions/2026-12-17.md) | Confirmed |
+| OPS-00019 | pymilvus 3.0.6 on PyPI carried a credential stealer; move to 3.0.7 | [2026-12-24](editions/2026-12-24.md) | Confirmed |
+| OPS-00020 | Keycloak flaw lets one external login become any local user, including admin | [2026-12-24](editions/2026-12-24.md) | Confirmed |
 | ROB-00001 | Google DeepMind publishes a robotics plugin that lets a coding agent write and test robot controllers | [2026-11-19](editions/2026-11-19.md) | Confirmed |
 | ROB-00002 | sequence-ai: serving robot brains from a remote GPU over the internet | [2026-11-19](editions/2026-11-19.md) | Reported |
 | ROB-00003 | InfraBot: an open seven-axis robot arm with CAD, firmware and ROS 2 driver | [2026-11-26](editions/2026-11-26.md) | Confirmed |

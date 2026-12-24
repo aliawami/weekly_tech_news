@@ -1,0 +1,29 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "human": "Update your iPhone, iPad and Mac today.",
+  "id": "DEV-00013",
+  "lang": "en",
+  "n": 13,
+  "order": 1,
+  "prefix": "DEV",
+  "sources": [
+    {
+      "label": "Apple: security content of iOS 27.3.1",
+      "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+      "label": "CISA KEV alert, 22 Dec",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+  ],
+  "summary": "Apple released iOS and iPadOS 27.3.1 on 21 December with three fixes. One (CVE-2026-145459): a malicious SQLite database processed during backup may run code, and Apple has a report it may have been used in an extremely sophisticated attack on targeted individuals. Another fixes a certificate validation issue in BoringSSL that could let someone in a privileged network position intercept traffic. CISA added the backup flaw to its exploited list on 22 December.",
+  "tags": [
+    "iOS",
+    "Security",
+    "Exploited"
+  ],
+  "take": "You are probably not a target, but updating costs nothing. A database file is input like any other: whoever controls the file can attack the code that reads it. Remember that when your app imports a SQLite or backup file a user hands it. BoringSSL is Google's TLS library; check the date of the Flutter or native networking stack you ship, although this advisory is about Apple's copy.",
+  "title": "Update to iOS 27.3.1: Apple says a backup flaw may have been used against specific people",
+  "when": "21-22 Dec 2026"
+}

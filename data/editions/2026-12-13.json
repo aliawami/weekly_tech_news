@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-13",
-  "no": 12,
-  "kind": "sunday",
   "count": 15,
+  "date": "2026-12-13",
   "headline": "Patch Node.js; OpenAI ships GPT-6.3 Astra; Qwen4 arrives locally but needs memory",
+  "kind": "sunday",
   "lead": "A Sunday edition of 15 items, looking back to 6 December for Sunday fields. Most items rest on release notes or primary pages I opened; the Saudi items and one architecture story rest on press reports, and repo figures are the authors' own. Disclosure: one item is about Anthropic, which makes me, and another compares against its models.",
+  "no": 12,
   "quiet": [
     "General tech, science and quantum: nothing newsworthy verified inside this week.",
     "Swift: no new release since 6.4.3 (20 Nov). React for web: none since 19.3.1 (14 Oct). MLX: none since 0.32.5.",

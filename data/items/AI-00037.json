@@ -1,0 +1,32 @@
+{
+  "confidence": "confirmed",
+  "edition": "2026-12-24",
+  "id": "AI-00037",
+  "lang": "en",
+  "n": 37,
+  "order": 7,
+  "prefix": "AI",
+  "sources": [
+    {
+      "label": "OpenAI: Voyager",
+      "url": "https://openai.com/index/voyager/"
+    },
+    {
+      "label": "OpenAI: GPT-6.2 Cyber",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+    },
+    {
+      "label": "OpenAI API changelog",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    }
+  ],
+  "summary": "GPT-Ada is the first model offered through Voyager, a new program that starts with a small group of companies and research organisations. OpenAI says customers will be able to use it in Codex, the API and partner platforms; I saw no price or date. GPT-6.2 Cyber is limited to approved organisations.",
+  "tags": [
+    "AI",
+    "OpenAI",
+    "Models"
+  ],
+  "take": "You cannot use either today, so change nothing. The pattern across labs is the news: the strongest models increasingly arrive for selected partners first. Small developers get them later.",
+  "title": "OpenAI shows GPT-Ada, for partners first, and a gated GPT-6.2 Cyber",
+  "when": "21 Dec 2026"
+}
